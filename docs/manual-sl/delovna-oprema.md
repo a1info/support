@@ -15,6 +15,9 @@ Modul Delovna oprema zagotavlja celovito evidenco strojev, naprav in orodij ter 
 
 **Dostop:** Glavna navigacija → Delovna oprema
 
+!!! info "Mobilni seznam in stranka"
+    V mobilni aplikaciji je seznam dosegljiv prek kartice **Delovna oprema**. Na vrhu seznama izberite stranko ali **Vse stranke**; privzeto je izbrana aktivna stranka iz prijave. Izbira filtrira samo mobilni seznam in ne spremeni aktivne stranke v spletnem sistemu.
+
 ---
 
 ## Evidenca delovne opreme
@@ -47,7 +50,7 @@ Na detajlnem pogledu opreme so razpoložljive naslednje informacije in operacije
 - **Akcije** – urejanje, odpis, tiskanje QR kode.
 
 !!! info "Datum odpisa"
-    Ko opremi nastavite datum odpisa, sistem jasno označi, da oprema ni več v aktivni uporabi. Vsi pretekli pregledi ostanejo shranjeni za revizijsko sled.
+    Ko opremi nastavite datum odpisa, sistem jasno označi, da oprema ni več v aktivni uporabi. Vsi pretekli pregledi ostanejo shranjeni za revizijsko sled. V mobilni aplikaciji za opremo z datumom odpisa ni mogoče vnesti novega pregleda ali povezati QR štike.
 
 ---
 

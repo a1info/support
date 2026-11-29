@@ -60,7 +60,7 @@ Ko odprete posamezni objekt, imate na voljo naslednje zavihke z evidencami:
 | Evidenca | Opis |
 |----------|------|
 | **Aktivna požarna zaščita (APZ)** | Sistemi aktivne požarne zaščite (javljalniki, sprinklerji itd.). Tipi APZ se upravljajo v **Požarna varnost → Tip APZ**. |
-| **Ročni gasilniki** | Seznam prenosnih in prevoznih gasilnikov z datumi pregledov. Na voljo je uvoz iz datoteke CSV. |
+| **Ročni gasilniki** | Seznam prenosnih in prevoznih gasilnikov z datumi pregledov. Na voljo je uvoz iz datoteke CSV ali Excel; za uvoz sta potrebna izbrana stranka in lokacija ter dovoljenje **manage_vpp**. |
 | **Usposabljanje zaposlenih** | Evidenca povezav na usposabljanja za začetno gašenje in evakuacijo. Tip tečaja nastavite na objektu, izvedba pa poteka v glavnem modulu Usposabljanja. |
 | **Vaje evakuacije** | Prikazano samo kadar ogroženost ≥ 3 IN število oseb ≥ 100. Evidenca letnih vaj z datumom, opisom in priponkami. |
 | **Kurilne in dimne naprave** | Kotli, peči in dimne naprave z datumi čiščenja in pregledov. |
@@ -87,6 +87,24 @@ Pregledi se vnašajo na posameznem gasilniku ali hidrantu, skupni zapisnik pa se
 4. Za podroben vnos vklopite **Podroben pregled**.
 5. Pri vsaki kontrolni postavki izberite rezultat in po potrebi vnesite vrednost ter opombo.
 6. Shranite pregled.
+
+!!! tip "Prvi pregled novega gasilnika"
+    Pri prvem pregledu novega gasilnika je privzeto izbrana vrsta **Prvi pregled**. Pred shranjevanjem preverite, ali ustreza dejansko opravljenemu pregledu.
+
+!!! tip "Terenski vnos in tiskanje nalepke"
+    Gasilnike lahko pregledate tudi v mobilni aplikaciji Optima Prevent. Po shranjevanju pregleda lahko nalepko natisnete neposredno na tiskalniku Zebra ali jo prenesete kot PDF. Postopek je opisan v [priročniku za mobilno aplikacijo](../manual-mobile-sl.md).
+
+### Uvoz ročnih gasilnikov
+
+Uvoz je namenjen hitremu začetnemu vnosu večjega števila gasilnikov.
+
+1. Odprite **Požarna varnost → Ročni gasilniki**.
+2. Izberite stranko in lokacijo.
+3. Kliknite ikono za uvoz in prenesite predlogo.
+4. Izpolnite predlogo ter jo naložite nazaj.
+5. Preverite zaznane stolpce in zaženite uvoz.
+
+Gumb za uvoz je viden uporabnikom z dovoljenjem **manage_vpp**. Uvoz ne ustvari novega objekta požarne varnosti brez izbrane lokacije; če lokacija ni izbrana, sistem prikaže opozorilo.
 
 ### Pregled hidranta
 
@@ -164,6 +182,19 @@ Preden dodate sisteme aktivne požarne zaščite k objektu, morate definirati ti
 ### PDF izvoz
 
 Na vsakem seznamu evidenc (gasilniki, APZ, strelovodi itd.) je na voljo gumb za **izvoz v PDF**. Izpis vsebuje vse ključne podatke zapisov ter glavo z imenom objekta in stranke.
+
+### Nalepke gasilnikov
+
+Nalepka se vedno nanaša na posamezen pregled. V spletnem vmesniku jo prenesete kot PDF, v mobilni aplikaciji pa jo lahko pošljete neposredno v tiskalnik Zebra.
+
+- velikost nalepke je **75 × 55 mm**,
+- nalepka vsebuje QR kodo, podatke o gasilniku, datum pregleda in datum veljavnosti,
+- QR koda vodi v mobilno evidence; za ogled sta potrebna prijava in dovoljenje **view_vpp**,
+- stare nalepke z javno ROA povezavo niso več podprte; nadomestite jih z novimi,
+- v mobilni aplikaciji izberite konkreten pregled in kliknite **Natisni nalepko**,
+- če tiskalnik ni dosegljiv, uporabite **PDF nalepka** in jo natisnite z druge naprave.
+
+Podrobna navodila za pripravo tiskalnika so v [priročniku za mobilno aplikacijo](../manual-mobile-sl.md).
 
 ### Usposabljanja – potrdila
 

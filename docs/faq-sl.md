@@ -81,10 +81,19 @@ Ne. Mobilna aplikacija je PWA in ne potrebuje APK-ja, trgovine Google Play ali A
 Povezavo odprite neposredno v Chromu (Android) ali Safariju (iOS), ne v predogledu druge aplikacije ali zasebnem načinu brskalnika. Če možnosti še vedno ni, uporabite **Dodaj na začetni zaslon**.
 
 ### Ali mobilna aplikacija deluje brez internetne povezave?
-Ne. Aplikacijo lahko odprete, vendar za prijavo, nalaganje podatkov in shranjevanje kontrol potrebujete povezavo s strežnikom. Podatki se ne shranjujejo v čakalno vrsto za kasnejšo sinhronizacijo.
+Ne. Aplikacijo lahko odprete, vendar za prijavo, nalaganje podatkov in shranjevanje pregledov potrebujete povezavo s strežnikom. Podatki se ne shranjujejo v čakalno vrsto za kasnejšo sinhronizacijo.
 
 ### Ali NFC deluje na iPhonu?
 Ne. Web NFC je podprt predvsem v Chromu na Androidu. Na iPhonu/iPadu uporabite QR kodo zaposlenega ali ročni vnos.
+
+### Kako v mobilni aplikaciji izberem stranko?
+Na seznamu **Delovna oprema** ali **Gasilni aparati** uporabite izbirnik **Stranka** na vrhu seznama. Privzeto je izbrana aktivna stranka iz prijave; z izbiro **Vse stranke** prikažete zapise vseh strank. Izbira filtrira samo ta seznam, se zapomni v seji in ne spremeni aktivne stranke v spletnem sistemu.
+
+### Ali lahko na terenu natisnem nalepko gasilnega aparata?
+Da, na Androidu s Chromom in tiskalnikom Zebra. Namestite aplikacijo **Zebra Browser Print**, v njej izberite privzeti tiskalnik, nato pa v mobilni aplikaciji odprite **Tiskalnik**, izberite gonilnik **Zebra Browser Print**, poiščite tiskalnik in ga shranite. Nalepko natisnete na kartici gasilnega aparata. Če tiskalnik ni dosegljiv, uporabite **PDF nalepko**. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md).
+
+### Kateri tiskalniki so podprti?
+Predvidena je uporaba tiskalnikov **Zebra** prek aplikacije Browser Print. Podprta sta Bluetooth in omrežna povezava, odvisno od modela tiskalnika. Za druge modele je treba dodati ustrezen gonilnik; PDF izvoz ostane univerzalna rezerva.
 
 ## Modul VZD
 
@@ -144,7 +153,7 @@ Za vodenje evidence gasilnikov:
 1. Odprite modul "Požarna varnost → Seznam objektov"
 2. Izberite objekt ali dodajte novega
 3. Odprite zavihek "Ročni gasilniki"
-4. Dodajte posamezne gasilnike ali uvozite CSV datoteko
+4. Dodajte posamezne gasilnike ali uvozite CSV/Excel datoteko; za uvoz izberite stranko in lokacijo, gumb pa je viden uporabnikom z dovoljenjem **manage_vpp**
 5. Vodite evidence pregledov in servisiranja
 
 ### Kaj pomeni rezultat »delno ustreza«?

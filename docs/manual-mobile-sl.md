@@ -12,7 +12,9 @@
 Mobilni vmesnik je namenjen predvsem terenskemu delu:
 
 - pregled delovne opreme s QR kodo,
-- vnos kontrole opreme s kontrolnimi točkami in GPS lokacijo,
+- vnos pregleda opreme s kontrolnimi postavkami in GPS lokacijo,
+- pregled gasilnih aparatov in vnos pregleda z nalepko,
+- tiskanje nalepk na terenu prek Android naprave in tiskalnika Zebra,
 - pregled kartice zaposlenega, zdravniških pregledov in usposabljanj,
 - reševanje e-testov,
 - beleženje prihodov in odhodov zaposlenih prek QR kode ali NFC značke.
@@ -66,6 +68,7 @@ Pred namestitvijo preverite:
 - Ko je nameščena kot PWA, se aplikacija odpre brez naslovne vrstice brskalnika. Pri izbiri **Dodaj na začetni zaslon** je lahko prikaz bližnjice drugačen.
 - Prijava ostane v okviru nameščene aplikacije.
 - Aplikacija uporablja obstoječe podatke in pravice uporabnika.
+- Na notranjih straneh je v zgornji vrstici gumb **Nazaj**, ki vrne na prejšnjo stran oziroma na nadzorno ploščo.
 - Novosti se naložijo ob naslednjem odprtju ali osvežitvi, ko je naprava povezana z internetom.
 
 !!! warning "Namestitev ni na voljo v vsakem oknu"
@@ -79,11 +82,11 @@ Po odprtju aplikacije izberite eno od treh področij:
 
 | Področje | Barva | Namen |
 |---|---|---|
-| **Inšpektor / administrator** | modra | prijava, skeniranje QR, pregled opreme in vnos kontrol |
+| **Inšpektor / administrator** | modra | prijava, skeniranje QR, pregled opreme in vnos pregledov |
 | **Zaposleni e-test** | zelena | prijava z e-test podatki in reševanje kviza |
 | **HRM prisotnost** | jantarna | beleženje prihodov in odhodov zaposlenih |
 
-Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvisen od uporabniškega računa in dodeljenih dovoljenj.
+Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvisen od uporabniškega računa in dodeljenih dovoljenj. Kartica **HRM prisotnost** je prikazana po prijavi in samo uporabnikom z dovoljenjem za HRM.
 
 ---
 
@@ -98,48 +101,111 @@ Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvi
 Po prijavi se odpre mobilna nadzorna plošča. Na njej so prikazane bližnjice, do katerih ima vaš račun dostop:
 
 - **Odpri skener** – skeniranje opreme in zaposlenih,
+- **Delovna oprema** – seznam opreme in iskanje po opremi,
+- **Gasilni aparati** – seznam gasilnikov in iskanje po aparatih,
 - **Odpri prisotnost** – HRM terminal, če imate dovoljenje,
 - **Zaposleni e-test** – prehod na e-test prijavo.
 
 Z gumbom **Odjava** v zgornjem delu nadzorne plošče končate sejo.
 
+!!! tip "Izbira stranke na seznamih"
+    Seznama **Delovna oprema** in **Gasilni aparati** imata na vrhu izbirnik stranke. Privzeto je izbrana aktivna stranka iz prijave. Z izbiro **Vse stranke** prikažete zapise vseh strank; sprememba filtrira samo ta seznam in ne spremeni aktivne stranke v spletnem sistemu. Izbira stranke se za ta seznam zapomni v seji, zato ob vrnitvi z kartice zapisa ni treba znova izbirati. Gumba **Nova oprema** in **Nov gasilnik** sta na seznamu in samodejno upoštevata izbrano stranko. Prikažeta se samo uporabnikom z ustreznim dovoljenjem za urejanje.
+
+Seznama sta dosegljiva na `/mobile/device` in `/mobile/extin`.
+
 ### 4.2. Skeniranje QR kode
 
 1. Odprite **Odpri skener**.
 2. Ob prvem skeniranju dovolite dostop do kamere.
-3. Usmerite kamero v QR kodo na opremi ali kartici zaposlenega.
+3. Usmerite kamero v QR kodo na opremi, gasilnem aparatu ali kartici zaposlenega.
 4. Počakajte na potrditev zaznave.
 
 Aplikacija prepozna:
 
-- **delovno opremo** – odpre kartico opreme, zadnjo kontrolo in kontrolne šablone,
+- **delovno opremo** – odpre kartico opreme, zadnji pregled in šablone pregleda,
+- **gasilni aparat** – odpre kartico aparata, zadnji pregled in zgodovino pregledov,
 - **zaposlenega** – odpre kartico zaposlenega z osnovnimi podatki, zdravniškimi pregledi in usposabljanji.
 
 Če kamera ni na voljo ali koda ni zaznana, uporabite polje **Ročni vnos kode**. Vanj prilepite celotno vsebino QR kode ali povezavo, ki jo vsebuje QR koda.
 
-!!! warning "Gasilni aparati v mobilnem vmesniku"
-    Skeniranje gasilnih aparatov v tem mobilnem vmesniku še ni na voljo. Za pregled gasilne opreme uporabite spletni vmesnik Optima Prevent.
+!!! info "Gasilni aparati v mobilnem vmesniku"
+    QR koda gasilnega aparata odpre kartico aparata, zadnji pregled in zgodovino pregledov. Za ogled kartice in zgodovine potrebujete dovoljenje **view_vpp**; za vnos novega pregleda potrebujete **manage_vpp**.
 
-### 4.3. Pregled opreme in nova kontrola
+### 4.3. Pregled opreme in nov pregled
 
-Na kartici opreme so prikazani podatki o opremi, lokacija, serijska številka, veljavnost in zadnja kontrola.
+Na kartici opreme so prikazani podatki o opremi, lokacija, serijska številka, veljavnost in zadnji pregled.
 
-Za novo kontrolo:
+Za nov pregled:
 
-1. Kliknite **Začni kontrolo opreme**.
-2. Preverite datum kontrole in vnesite veljavnost v mesecih.
+1. Kliknite **Dodaj pregled**.
+2. Preverite datum pregleda in vnesite veljavnost v mesecih.
 3. Izberite rezultat **Ustrezno** ali **Neustrezno**.
 4. Po potrebi dopolnite lokacijo, uporabnika, naslov in opombe.
-5. Izpolnite dinamične kontrolne točke, če so za opremo nastavljene.
+5. Izpolnite dinamične kontrolne postavke, če so za opremo nastavljene.
 6. Za sledljivost priporočamo, da kliknete **Zajem trenutne GPS lokacije** in dovolite dostop do lokacije.
-7. Kliknite **Shrani kontrolo**.
+7. Kliknite **Shrani**.
 
-Po uspešnem shranjevanju se prikaže potrditev, kontrola pa se zabeleži v centralno bazo. Če shranjevanje ne uspe, preverite internetno povezavo in poskusite znova.
+Po uspešnem shranjevanju se prikaže potrditev, pregled se zabeleži v centralno bazo. Če shranjevanje ne uspe, preverite internetno povezavo in poskusite znova. Za ogled kartice in vnos pregleda opreme potrebujete dovoljenje **view_mdeviceobj** ali **manage_mdeviceobj**; za urejanje in dodajanje nove opreme je potrebno **manage_mdeviceobj**.
 
-!!! tip "Kontrolne točke"
-    Kontrolne točke se preberejo iz šablone, nastavljene v spletnem sistemu. Vsako točko označite posebej. Če šablona ni prikazana, osvežite stran in preverite, ali je oprema pravilno povezana s šablono.
+!!! tip "Kontrolne postavke"
+    Kontrolne postavke se preberejo iz šablone, nastavljene v spletnem sistemu. Vsako točko označite posebej. Če šablona ni prikazana, osvežite stran in preverite, ali je oprema pravilno povezana s šablono.
 
-### 4.4. Kartica zaposlenega
+### 4.4. Gasilni aparati
+
+Gasilni aparati in z njimi povezani pregledi so v mobilni aplikaciji označeni z **rdečo barvo**. Modra barva ostaja za splošno delovno opremo in ostale mobilne tokove.
+
+Namesto skeniranja lahko odprete seznam **Gasilni aparati** na nadzorni plošči. Na vrhu seznama izberite stranko ali **Vse stranke** in po potrebi uporabite iskanje. Nov gasilnik dodate z gumbom **Nov gasilnik** na seznamu; izbrana stranka se prenese v obrazec. Gumb je viden uporabnikom z dovoljenjem **manage_vpp**.
+
+Pri prvem pregledu novega gasilnika je v obrazcu privzeto izbrana vrsta **Prvi pregled**. Pred shranjevanjem preverite, ali ustreza dejansko opravljenemu pregledu, in jo po potrebi spremenite.
+
+1. Odprite **Odpri skener** in skenirajte QR kodo gasilnega aparata. Kodo lahko vnesete tudi ročno v polje **Ročni vnos kode**.
+2. Preverite podatke o aparatu, lokacijo, zadnji pregled in zgodovino pregledov.
+3. Kliknite **Dodaj pregled**.
+4. Izberite vrsto pregleda. Pri vrsti **Tlačni preizkus** je izbira dovoljena samo za aparate CO₂.
+5. Vnesite datum, rezultat **Ustreza / Ne ustreza**, veljavnost in izvajalca.
+6. Izpolnite kontrolne postavke, če so za kategorijo aparata nastavljene.
+7. Kliknite **Shrani**.
+
+Po shranjevanju se odprejo podrobnosti aparata. Za zadnji ali izbrani pregled lahko uporabite:
+
+- **Natisni nalepko** – pošlje nalepko v nastavljeni tiskalnik,
+- **PDF nalepka** – prenese obstoječo PDF različico za ročno tiskanje.
+
+Če je pregled neustrezen, sistem ne izračuna datuma veljavnosti. Neustrezen pregled obravnavajte skladno s svojim postopkom za izločitev ali popravilo aparata.
+
+!!! tip "Nalepka je vezana na pregled"
+    Nalepko natisnite iz konkretnega pregleda, ne zgolj iz zadnjega zapisa. Tako se na nalepki prikažejo datum, veljavnost in vrsta pregleda, ki pripadajo izbranem pregledu.
+
+### 4.5. Tiskanje nalepk na terenu
+
+Terensko tiskanje je predvideno za **Android + Chrome** in tiskalnike **Zebra** prek aplikacije **Zebra Browser Print**. Aplikacija je ločena od mobilne PWA in mora biti nameščena na istem telefonu ali tablici. Podprt je Android 7 ali novejši s Chrome.
+
+#### Priprava tiskalnika
+
+1. Namestite aplikacijo [Zebra Browser Print](https://www.zebra.com/us/en/support-downloads/software/printer-software/browser-print.html) na Android napravo.
+2. Odprite aplikacijo, sprejmite pogoje in pustite, da deluje v ozadju.
+3. Vklopite **Bluetooth Discovery** ali **Network Discovery**, glede na način povezave tiskalnika.
+4. V aplikaciji Browser Print odprite **Discover Printers**, izberite tiskalnik in ga nastavite kot privzetega.
+5. Ko mobilna aplikacija prvič zahteva dostop do tiskalnika, izberite **Allow**. Spletno mesto se doda med **Accepted Hosts**.
+
+#### Nastavitev v mobilni aplikaciji
+
+1. Prijavite se v Optima Prevent Mobile in odprite **Tiskalnik** na nadzorni plošči.
+2. Izberite gonilnik **Zebra Browser Print**.
+3. Kliknite **Poišči tiskalnike** in izberite svoj tiskalnik.
+4. Izberite ločljivost, ki jo podpira tiskalnik: **203 dpi** ali **300 dpi**.
+5. Kliknite **Shrani tiskalnik**.
+6. Kliknite **Testno tiskanje** in preverite testno nalepko.
+
+Nato odprite gasilni aparat, izberite pregled in kliknite **Natisni nalepko**. Če tiskalnik ni dosegljiv, uporabite **PDF nalepka** in natisnite datoteko z druge naprave.
+
+!!! warning "Tiskanje ni mišljeno za iPhone/iPad"
+    Browser Print in neposredno tiskanje v mobilni PWA sta podprta na Androidu s Chromom. Na iPhonu/iPadu uporabite PDF nalepko ali spletni vmesnik.
+
+!!! note "Nastavitve so lokalne"
+    Izbrani tiskalnik, gonilnik in ločljivost se shranijo v brskalnik na tej napravi. Če uporabljate več telefonov, tiskalnik nastavite na vsakem posebej.
+
+### 4.6. Kartica zaposlenega
 
 Skeniranje QR kode zaposlenega prikaže:
 
@@ -236,6 +302,12 @@ Po uspešnem beleženju se prikaže:
 | Prikazana je stara različica | Zaprite aplikacijo in jo znova odprite. Počakajte, da se posodobitev naloži. Po večji posodobitvi pomaga tudi osvežitev strani. |
 | Podatki se ne shranijo | Preverite internetno povezavo in poskusite znova. Če se napaka ponovi, posredujte čas dogodka in opis podpori. |
 | Stran se ne odpre | Preverite, ali je naslovu dodan `/mobile` in ali je spletno mesto dostopno prek HTTPS. |
+| V nastavitvah ni najdenega tiskalnika | Preverite, da aplikacija **Browser Print** teče v ozadju, da je vklopljeno iskanje Bluetooth ali omrežja in da je tiskalnik v aplikaciji nastavljen kot privzeti. Preverite tudi, da je spletno mesto med **Accepted Hosts**. |
+| Chrome blokira povezavo do tiskalnika | Dovolite dostop do lokalnega omrežja oziroma do tiskalnika, ko Chrome prikaže opozorilo. Zaprite in znova odprite mobilno aplikacijo ter poskusite znova. |
+| Testno tiskanje ne uspe | Preverite, da je tiskalnik vklopljen, poln in povezan. Pri Bluetooth povezavi preverite, da tiskalnik ni povezan z drugo napravo. Poskusite znova odpreti Browser Print in nato osvežiti stran. |
+| Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena nalepka **75 × 55 mm**, da je izbrana prava ločljivost (203 ali 300 dpi) in da je tiskalnik kalibriran. |
+| Šumniki se ne natisnejo | Preverite nastavitve znakovnega nabora na tiskalniku. Če tiskalnik ne podpira znakov č, š in ž, uporabite **PDF nalepko** ali se obrnite na podporo za nastavitev slikovnega izpisa. |
+| Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Tiskalnik** in zaženite **Testno tiskanje**. |
 
 !!! tip "Namestitev na skupno napravo"
     Na skupni ali javni napravi se po končanem delu vedno odjavite. Ne puščajte odprte seje in ne shranjujte prijavnih QR kod na javno dostopnem mestu.
@@ -248,7 +320,8 @@ Po uspešnem beleženju se prikaže:
 - Preverite, da je povezava **HTTPS** in da brskalnik ne prikazuje opozorila o certifikatu.
 - Ne namestite aplikacije s povezave, ki je prejela po e-pošti ali sporočilu, če je ne pričakujete.
 - QR koda zaposlenega in prijavna QR koda e-testa sta osebna podatka; ne delite ju.
-- Dostop do kamere in lokacije uporabljajte samo med skeniranjem oziroma vnosom kontrole.
+- QR nalepka gasilnega aparata vodi v mobilno evidence in ni javna stran. Za ogled kartice in pregledov morate biti prijavljeni ter imeti dovoljenje **view_vpp**. Stari javni ROA prikaz gasilnikov ni več na voljo; obstoječe nalepke z staro povezavo je treba nadomestiti z novimi.
+- Dostop do kamere in lokacije uporabljajte samo med skeniranjem oziroma vnosom pregleda.
 - Za delo brez povezave aplikacija ni namenjena; podatki se shranijo šele, ko je povezava vzpostavljena.
 
 ---
@@ -256,6 +329,7 @@ Po uspešnem beleženju se prikaže:
 ## 9. Povezana navodila
 
 - [Prijava v spletni sistem](manual-sl/prijava.md)
+- [Požarna varnost in gasilni aparati](manual-sl/pozarna-varnost.md)
 - [Delovna oprema in QR kode](manual-sl/delovna-oprema.md)
 - [Usposabljanje in e-testi](manual-sl/usposabljanje.md)
 - [HRM – upravljanje kadrov](manual-sl/hrm.md)
