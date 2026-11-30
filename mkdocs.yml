@@ -114,7 +114,9 @@ nav:
       - Urejanje predlog: manual-sl/urejanje-podlog.md
       - Legenda spremenljivk: manual-sl/variables-sl.md
     - Mobilna aplikacija (PWA): manual-mobile-sl.md
-    - API in integracije: manual-api.md
+    - API in integracije:
+      - Pregled: manual-api.md
+      - Tehnični pregled integracij: manual-sl/integracije-tehnicni-pregled.md
   - Pogosta vprašanja (FAQ): faq-sl.md
   - Podpora:
     - Prijavi napako: https://github.com/a1info/support/issues/new?template=bug_report.yml

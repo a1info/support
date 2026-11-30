@@ -57,8 +57,13 @@ Ko je v zgornjem meniju izbrana **aktivna stranka**, seznam prikazuje samo zapos
 | Telefon | Besedilo | Ne | Kontaktna telefonska številka |
 | Delovno mesto | Izbor | Da | Tipično delovno mesto (TDM) — osnova za ocene tveganja |
 | Poslovna enota | Izbor | Da | Lokacija oz. enota, kjer je zaposleni razporejen |
+| Oddelek | Izbor | Ne | Organizacijska enota znotraj poslovne enote; določa tudi odgovorno osebo |
+| Obrat | Izbor | Ne | Obrat oziroma proizvodna lokacija |
 | Aktiven | Da/Ne | — | Status zaposlenega; privzeto: Da |
 | Delovni status | Izbor | Ne | Trenutno delovno stanje zaposlenega (Aktiven, Bolniški dopust, Porodniški dopust, Starševski dopust, Izobraževalni dopust, Neplačani dopust); privzeto: Aktiven |
+| Zunanji ID | Besedilo | Ne | Ključ zapisa v zunanjem sistemu (npr. kadrovskem); osnova za integracijo |
+| Šifra DM | Besedilo | Ne | Šifra delovnega mesta iz kadrovskega sistema |
+| Stroškovno mesto | Besedilo | Ne | Šifra in naziv stroškovnega mesta |
 | Specifični dejavniki tveganja | Besedilo | Ne | Posebnosti zaposlenega (alergije, kronične bolezni …), ki se prenašajo v zdravniške preglede |
 
 ### Delovno mesto (TDM)
@@ -72,6 +77,11 @@ Polje **Delovno mesto** poveže zaposlenega s **tipičnim delovnim mestom (TDM)*
 
 !!! info "Pomembno"
     Pravilna dodelitev delovnega mesta je ključna za avtomatsko predlaganje usposabljanj in zdravniških pregledov pri posameznemu zaposlenemu.
+
+!!! note "Integracija s kadrovskim sistemom"
+    Za povezavo z zunanjim kadrovskim sistemom so namenjena polja **Zunanji ID**,
+    **Šifra DM**, **Stroškovno mesto**, **Oddelek** in **Obrat**. Podrobnosti:
+    [Integracije – tehnični pregled](integracije-tehnicni-pregled.md#kadrovski-sistem-hris).
 
 ### Preverjanje podvojenih zapisov
 
@@ -187,16 +197,15 @@ Za masovni vnos zaposlenih (npr. pri novi stranki) uporabite **uvoz iz Excel dat
 
 ### Postopek uvoza
 
-
-    - Prenesite predlogo tplImportCustemployee.xlsx,
-    . Odprite v LibreOffice Calc (priporočeno),
-    - Vnesite ali prilepite podatke pod naslovno vrstico,
-    - Preverite, da naslovna vrstica ostane nespremenjena,
-    - Shranite datoteko v formatu UTF-8,
-    - V OP5 izberite aktivno stranko (zgornji meni),
-    - Pojdite na Zaposleni → ikona za uvoz (ob gumbu Dodaj),
-    - Naložite datoteko in potrdite uvoz,
-    - Preglejte rezultat (uspešno / neuspešno uvožene vrstice)
+1. Prenesite predlogo `tplImportCustemployee.xlsx`.
+2. Odprite jo v LibreOffice Calc (priporočeno).
+3. Vnesite ali prilepite podatke pod naslovno vrstico.
+4. Preverite, da naslovna vrstica ostane nespremenjena.
+5. Shranite datoteko v formatu UTF-8.
+6. V OP5 izberite aktivno stranko (zgornji meni).
+7. Pojdite na **Zaposleni → ikona za uvoz** (ob gumbu Dodaj).
+8. Naložite datoteko in potrdite uvoz.
+9. Preglejte rezultat (uspešno / neuspešno uvožene vrstice).
 
 
 !!! important "UTF-8 kodiranje"
@@ -207,3 +216,7 @@ Za masovni vnos zaposlenih (npr. pri novi stranki) uporabite **uvoz iz Excel dat
 
 !!! note "Aktivna stranka"
     Pred uvozom preverite, da je v zgornjem meniju izbrana **pravilna aktivna stranka**. Uvoženi zaposleni bodo dodeljeni izbrani stranki in izbrani poslovni enoti.
+
+!!! tip "Samodejna sinhronizacija namesto uvoza"
+    Če se podatki o zaposlenih spreminjajo v drugem sistemu, uvoz ni edina
+    možnost. Povezava je opisana v [Integracije – tehnični pregled](integracije-tehnicni-pregled.md#kadrovski-sistem-hris).

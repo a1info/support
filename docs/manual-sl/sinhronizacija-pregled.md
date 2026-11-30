@@ -11,6 +11,9 @@ Povezavi uporabljata skupno varno jedro za sporočila, ponovne poskuse in
 revizijsko sled, vendar ostaneta poslovno ločeni. ERP sinhronizacija ne pošilja
 zdravstvenih podatkov, Partner Sync pa ne ustvarja finančnih dokumentov.
 
+Tehnične podrobnosti (avtentikacija, pogostost, polja, omejitve) za oba tipa
+povezave so v [Integracije – tehnični pregled](integracije-tehnicni-pregled.md).
+
 ---
 
 ## Partner Sync
@@ -63,3 +66,5 @@ Podrobnosti: [ERP Sync z Business Central](erp-sinhronizacija.md).
 6. Potrditev računovodstva in odgovornih oseb za produkcijo.
 
 Do zaključka testov uporabljajte sandbox oziroma testne podatke.
+
+Tehnični pregled za IT: [Integracije – tehnični pregled](integracije-tehnicni-pregled.md).

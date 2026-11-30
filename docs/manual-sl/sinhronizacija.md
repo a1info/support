@@ -333,6 +333,11 @@ ponovno.
   meritve.
 - Stranke se ne sinhronizirajo; potrebna je enaka davčna številka na obeh
   straneh.
+- Privzeti pošiljatelj zaposlenih pošlje ime, priimek, datum rojstva, EMŠO,
+  delovno mesto in poslovno enoto; delovnega statusa in zastavice aktivnosti ne
+  pošilja, deaktivacija se ne prenese (prenese se samo brisanje).
+- Nadrejeni ni polje zaposlenega; odgovorna oseba je določena na organizacijski
+  enoti.
 - Pred produkcijsko uporabo preverite celoten tok na testnih podatkih: povezavo,
   dodelitev, eno spremembo, brisanje in zgodovinski prenos.
 
@@ -341,6 +346,7 @@ ponovno.
 ## Povezana dokumentacija
 
 - [Sinhronizacija – pregled](sinhronizacija-pregled.md)
+- [Integracije – tehnični pregled](integracije-tehnicni-pregled.md)
 - [ERP – Ponudbe, pogodbe in finance](erp.md)
 - [ERP – Sinhronizacija z Business Central](erp-sinhronizacija.md)
 - [Sistemske nastavitve](sistemske-nastavitve.md)

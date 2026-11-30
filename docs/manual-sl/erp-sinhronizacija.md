@@ -172,12 +172,9 @@ povezavo in ročni pregled.
 
 ---
 
-## Trenutno stanje in omejitve
+## Pred produkcijsko uvedbo
 
-To je **prva različica za nadzorovan sandbox test**, ne še produkcijska
-izdaja.
-
-Pred produkcijo je treba dokončati in preveriti:
+Pred vklopom produkcijskega pošiljanja preverite:
 
 - preverjanje dejanskega API vedenja v izbranem Business Central okolju,
 - potrditev davčnih skupin, valut in plačilnih pogojev s strani računovodstva,
@@ -185,7 +182,9 @@ Pred produkcijo je treba dokončati in preveriti:
 - podpis pravilnika o obdelavi podatkov in dogovor o odgovornosti za napake,
 - uspešen celoten sandbox test in pisno potrditev za produkcijo.
 
-Do zaključka teh točk ERP sinhronizacijo uporabljajte samo v sandboxu.
+Prvi prenos izvedite na eni testni stranki in eni ponudbi; celoten potek je
+opisan v razdelku
+[Priporočeni vrstni red testiranja](#priporoceni-vrstni-red-testiranja).
 
 ---
 
@@ -207,6 +206,7 @@ Do zaključka teh točk ERP sinhronizacijo uporabljajte samo v sandboxu.
 ## Povezana dokumentacija
 
 - [Sinhronizacija – pregled](sinhronizacija-pregled.md)
+- [Integracije – tehnični pregled](integracije-tehnicni-pregled.md)
 - [ERP – Ponudbe, pogodbe in finance](erp.md)
 - [Sinhronizacija med namestitvami](sinhronizacija.md)
 - [Sistemske nastavitve](sistemske-nastavitve.md)
