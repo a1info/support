@@ -58,6 +58,13 @@ Administrator sistema lahko doda nove uporabnike v modulu "Upravljanje uporabnik
 2. Izberite "Uporabniki"
 3. Kliknite "Dodaj uporabnika"
 4. Izpolnite potrebne podatke in določite vlogo
+5. Za prijavo z Microsoft računom vnesite še **Microsoft Entra ID (object id)**
+
+### Ali se lahko prijavim z Microsoft računom?
+Da, če je v **Sistem → Nastavitve → Prijava** omogočena prijava z Microsoft 365 in je vaš uporabnik povezan z Entra ID. Na prijavni strani uporabite gumb **Prijava z Microsoft 365**; prijava z geslom ostane na voljo.
+
+### Zakaj mi prijava z Microsoft računom ne uspe?
+Najpogostejši vzroki so: uporabnik v aplikaciji ni povezan (polje **Microsoft Entra ID** v Sistem → Uporabniki), uporabnik je onemogočen, ali je potekel *client secret*. Skrbnik stanje preveri v **Sistem → Nastavitve → Prijava** (gumb **Preveri povezavo** in seznam zadnjih poskusov prijave).
 
 ### Ali lahko omejim dostop do določenih modulov?
 Da, sistem omogoča podrobno upravljanje dovoljenj. Administratorji lahko določijo, do katerih modulov in funkcij ima posamezni uporabnik dostop.

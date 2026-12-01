@@ -32,6 +32,8 @@ Vmesnik je odziven (responsive) in se prilagaja mobilnim napravam. Za popoln pri
 
 Za dostop potrebujete IP ali domeno strežnika, kjer je nameščena aplikacija. Prvi prikaz ob obisku je prijavna stran. Prijava: e-poštni naslov in geslo. Po prijavi je uporabnik preusmerjen na nadzorno ploščo (Dashboard), prilagojeno tipu uporabnika.
 
+Če je v sistemskih nastavitvah omogočena prijava z Microsoft 365, je pod obrazcem gumb **Prijava z Microsoft 365**. Uporabnik se prijavi z obstoječim službenim računom Microsoft in ne vnaša gesla v aplikacijo. Povezava uporabnika z računom je opisana v razdelku [Prijava z Microsoft 365 (SSO)](#prijava-z-microsoft-365-sso).
+
 Do nadzorne plošče dostopate s klikom na logotip Optima Prevent v zgornjem levem kotu.
 
 ## Navigacija in skupne akcije
@@ -81,6 +83,8 @@ V razdelku »Moduli« upravljate izbirne sistemske module in vnašate pridobite 
 
 E-poštne račune (SMTP, pošiljatelj, Reply-To) upravljate v zavihku **E-poštni računi**, vsebino sporočil pa v **Sistem → Predloge → E-poštne predloge**. Starih SMTP polj v zavihku Podjetje ni več.
 
+V zavihku **Prijava** omogočite in nastavite prijavo z Microsoft 365 (SSO). Podrobnosti so v razdelku [Prijava z Microsoft 365 (SSO)](#prijava-z-microsoft-365-sso).
+
 ### Nastavitve modulov in matrika ocenjevanja tveganj
 V razdelku za konfiguracijo modulov (gumb nastavitve pri aktivnem modulu) lahko skrbniki prilagodijo delovanje posameznih sklopov aplikacije. 
 Pri modulu **Ocene tveganj (Rass)** je omogočena konfiguracija **dinamične formule za izračun tveganja**.
@@ -107,6 +111,33 @@ Potrebno je dodati novi vnos tipa digitalni podpis, izbere se P12 datoteka in pr
 
 Po tem bodo vsi PDF dokumenti samodejno digitalno podpisani in vidni uporabnikom strank po prijavi.
 
+### Prijava z Microsoft 365 (SSO)
+
+Dostop: Sistem → Nastavitve → zavihek **Prijava**
+
+Namestitev lahko poleg prijave z geslom omogoči prijavo z Microsoft računom (Microsoft Entra ID). Uporabnik na prijavni strani klikne **Prijava z Microsoft 365** in se prijavi z obstoječim službenim računom; gesla v aplikaciji ne vnaša.
+
+Nastavitve v zavihku Prijava:
+- **Omogoči prijavo z Microsoft 365** – vklop ali izklop gumba na prijavni strani.
+- **Tenant ID** – ID najemnika iz Entra ID (GUID ali domena, npr. `podjetje.onmicrosoft.com`).
+- **Client ID** – ID aplikacije iz Entra ID (App registration).
+- **Client secret** – skrivnost aplikacije. Shranjena je šifrirano; če polje pustite prazno, se obstoječa vrednost ne spremeni.
+- **Redirect URI** – prikazan naslov, ki ga v Entra ID vnesete kot Redirect URI tipa *Web*. Uporabite gumb za kopiranje.
+
+Gumb **Preveri povezavo** preveri, ali je najemnik dosegljiv in ali se vneseni ID ujema. Spodaj je seznam zadnjih poskusov prijave (uspešni in neuspešni), kar pomaga pri odkrivanju napak.
+
+!!! warning "Prijava z geslom ostane omogočena"
+    Če je SSO napačno nastavljen ali Microsoft ni dosegljiv, se lahko uporabniki še vedno prijavijo z e-pošto in geslom. Prijave z geslom ne ukinjajte, dokler SSO ne deluje zanesljivo.
+
+Povezava uporabnika: v **Sistem → Uporabniki** pri posameznem uporabniku v polje **Microsoft Entra ID (object id)** vnesite *Object ID* uporabnika iz Entra ID (Users → izbrani uporabnik → Object ID). Brez te povezave prijava z Microsoft računom ni mogoča, tudi če je SSO omogočen.
+
+Opombe:
+- Sistem uporabnikov ne ustvarja samodejno; uporabnik mora v aplikaciji obstajati in biti povezan.
+- Onemogočen uporabnik se ne more prijaviti niti prek Microsofta.
+- Odjava je lokalna: uporabnik se odjavi iz aplikacije, seja v Microsoftu ostane odprta.
+- Mobilni vmesnik (`/mobile`) za zdaj uporablja prijavo z e-pošto in geslom.
+- Vrednosti, shranjene v tem zavihku, prevladajo nad morebitnimi vrednostmi v datoteki `.env`.
+
 ## Uporabniki
 
 ### Sistemski uporabniki
@@ -124,6 +155,8 @@ Pravice:
 - Uporabniki: dostop do lastnih in skupinskih podatkov; brez pravic nad sistemskimi nastavitvami.
 - Operaterji: vpogled v vse podatke, delo v tujem imenu; brez pravic nad sistemskimi nastavitvami.
 - Administratorji: polne pravice pregleda in urejanja.
+
+Pri urejanju uporabnika je na voljo polje **Microsoft Entra ID (object id)**, ki uporabnika poveže z računom Microsoft za prijavo prek SSO. Polje je neobvezno; prazno pomeni, da se uporabnik prijavi z geslom. Podrobnosti so v razdelku [Prijava z Microsoft 365 (SSO)](#prijava-z-microsoft-365-sso).
 
 ### Povezava uporabnikov z zaposlenimi (HRM integracija)
 Ob ustvarjanju ali urejanju uporabniškega računa je omogočena samodejna povezava profila z evidenco zaposlenega (HRM). 
