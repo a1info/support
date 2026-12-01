@@ -20,6 +20,18 @@
   --op-hero-heading: var(--md-primary-fg-color--light);
 }
 
+/* Širši delovni prostor na namiznih zaslonih */
+@media screen and (min-width: 76.25em) {
+  .md-grid {
+    max-width: min(96rem, calc(100% - 2rem));
+  }
+
+  /* Na domači strani ne potrebujemo leve navigacije ali desnega kazala. */
+  .md-main__inner:has(.md-sidebar--primary .md-nav__link--active[href="."]) > .md-sidebar {
+    display: none;
+  }
+}
+
 /* HERO SEKCIJA (očiščena in optimizirana) */
 .op-hero {
   background: var(--op-hero-bg);
