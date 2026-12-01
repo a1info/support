@@ -1,19 +1,19 @@
 # Optima Prevent — Portal dokumentacije in podpore
 
 <div class="op-hero">
-  <h2>Celovita rešitev za VZD, PV, HR in varstvo okolja</h2>
-  <p>Optima Prevent je napredni EHS sistem, prilagojen slovenski zakonodaji in mednarodnim standardom (OHSAS, ISO). Na enem mestu združuje dokumentacijo, procese, analitiko in upravljanje kadrov (HRM).</p>
+  <h2>EHS, HRM in poslovanje na enem mestu</h2>
+  <p>Optima Prevent povezuje VZD, požarno varnost, varstvo okolja, kadrovske evidence in poslovne procese. Podpira spletno in mobilno delo, portale za stranke in zdravnike ter integracije z ERP in drugimi sistemi.</p>
   <div class="op-cta">
     <a class="md-button" href="#podpora">Potrebujem podporo</a>
-    <a class="md-button" href="manual-sl/prijava/">Priročnik - Splet</a>
-    <a class="md-button md-button--secondary" href="manual-mobile-sl/">Priročnik - Mobilna aplikacija (PWA)</a>
-    <a class="md-button md-button--secondary" href="manual-api/">API in integracije</a>
+    <a class="md-button md-button--primary" href="manual-sl/prijava/">Spletni priročnik</a>
+    <a class="md-button" href="manual-mobile-sl/">Mobilna aplikacija (PWA)</a>
+    <a class="md-button" href="manual-api/">API in integracije</a>
   </div>
 </div>
 
 ## Kaj je Optima Prevent
 
-Optima Prevent je celovit EHS (Environmental Health and Safety) sistem, ki je posebej prilagojen slovenski zakonodaji in mednarodnim standardom (OHSAS, ISO). Namenjen je organizacijam in strokovnim službam, ki se ukvarjajo z varnostjo in zdravjem pri delu (VZD), požarno varnostjo (PV), upravljanjem kadrov (HR) in varstvom okolja.
+Optima Prevent je celovit sistem za EHS in HRM, ki je posebej prilagojen slovenski zakonodaji in mednarodnim standardom. Namenjen je organizacijam in strokovnim službam, ki se ukvarjajo z varnostjo in zdravjem pri delu (VZD), požarno varnostjo (PV), upravljanjem kadrov (HR) in varstvom okolja.
 
 Sistem omogoča celovito in enostavno vodenje procesov ter popoln nadzor nad kompleksnimi zahtevami zakonodaje na področju varnosti in zdravja pri delu. Z Optima Prevent lahko vaša organizacija:
 
@@ -23,6 +23,10 @@ Sistem omogoča celovito in enostavno vodenje procesov ter popoln nadzor nad kom
 - Zagotovi skladnost z zakonodajo in standardi.
 - Izboljša dostopnost informacij in analitike.
 - Poenostavi komunikacijo med deležniki.
+- Poveže spletno in mobilno delo, portale ter zunanje sisteme.
+- Podpira dokumentni tok, obveščanje in poslovne procese.
+
+Dokumentacija pokriva spletni sistem, mobilno aplikacijo (PWA), portale za stranke in zdravnike, dokumentni tok, CRM/ERP ter API in integracije. Navodila za vsakodnevno delo, administracijo in povezane sisteme so zbrana na enem mestu.
 
 ## Arhitektura sistema
 
@@ -39,98 +43,88 @@ Optima Prevent temelji na moderni, večplastni arhitekturi, ki zagotavlja visoko
 
 ## Moduli sistema
 
-Sistem Optima Prevent vključuje naslednje glavne module:
+Sistem Optima Prevent pokriva naslednja področja. Kliknite naslov kartice ali povezave za odpiranje navodil.
 
 <div class="op-grid">
   <div class="op-card">
-    <h3>Zaposleni in usposabljanja</h3>
-    <p>Upravljanje kadrov, tečajev in preverjanja znanja.</p>
+    <h3><a href="manual-sl/zaposleni/">Zaposleni in usposabljanja</a></h3>
+    <p>Kadrovske evidence, usposabljanja, preverjanja znanja in potrdila.</p>
     <ul>
-      <li>Evidenca zaposlenih</li>
-      <li>Organizacija usposabljanj</li>
-      <li>E-testi in oddaljeno usposabljanje</li>
-      <li>Avtomatska potrdila in zapisniki</li>
+      <li><a href="manual-sl/usposabljanje/">Usposabljanje in e-testi</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>HRM (Kadrovska evidenca)</h3>
-    <p>Upravljanje odsotnosti, časa in zaposlovanja.</p>
+    <h3><a href="manual-sl/hrm/">HRM</a></h3>
+    <p>Dopusti, delovni čas, kadrovski razpisi in baza kandidatov.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-sl/delovna-oprema/">Delovna oprema in evidence</a></h3>
+    <p>Oprema, periodični pregledi, QR dostop in dodatne evidence.</p>
     <ul>
-      <li>Dopusti in kvote</li>
-      <li>Registracija delovnega časa (Terminal/NFC)</li>
-      <li>Kadrovski razpisi</li>
-      <li>Baza kandidatov in prijav</li>
+      <li><a href="manual-sl/delovna-oprema-statusi/">Statusi in poročila</a></li>
+      <li><a href="manual-sl/evidence/">Evidence</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>Delovna oprema</h3>
-    <p>Evidenca in pregledi delovne opreme.</p>
+    <h3><a href="manual-sl/ocene-tveganj/">Ocene tveganj</a></h3>
+    <p>TDM, matrike tveganj, ukrepi ter ocene telesnih in kemičnih obremenitev.</p>
     <ul>
-      <li>Evidenca opreme in inventarja</li>
-      <li>Periodični pregledi na terenu</li>
-      <li>QR kode za hitri in mobilni dostop</li>
-      <li>Digitalno podpisani zapisniki in poročila</li>
+      <li><a href="manual-sl/rassl/">Ocene telesnih obremenitev (RASSL)</a></li>
+      <li><a href="manual-sl/rassc/">Ocene kemičnih snovi (RASSC)</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>Ocene tveganj</h3>
-    <p>Ocenjevanje in dokumentiranje tveganj.</p>
+    <h3><a href="manual-sl/vzd-eko-meritve/">VZD/EKO meritve</a></h3>
+    <p>Meritve delovnega okolja, hrupa, električne varnosti in strelovodov.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-sl/pozarna-varnost/">Požarna varnost</a></h3>
+    <p>Evidence, gasilna oprema, hidranti in vaje evakuacije.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-sl/crm/">CRM in ERP</a></h3>
+    <p>Naloge, kampanje, ponudbe, pogodbe in sinhronizacija z Business Central.</p>
     <ul>
-      <li>Tipična delovna mesta (TDM)</li>
-      <li>Prilagodljive formule za izračun tveganj in dinamične matrike</li>
-      <li>Ukrepi in odgovorne osebe</li>
-      <li>Povezava z drugimi moduli (usposabljanja, OVO, pregledi)</li>
+      <li><a href="manual-sl/erp/">ERP in finance</a></li>
+      <li><a href="manual-sl/erp-sinhronizacija/">ERP sinhronizacija</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>VZD/EKO meritve</h3>
-    <p>Meritve delovnega okolja in ostale meritve.</p>
+    <h3><a href="manual-sl/dokumentni-tok/">Dokumenti in obveščanje</a></h3>
+    <p>Potrjevanje, izdani dokumenti in periodično obveščanje.</p>
     <ul>
-      <li>Meritve delovnega okolja</li>
-      <li>Meritve hrupa</li>
-      <li>Električne meritve</li>
-      <li>Strelovodi in druge meritve</li>
+      <li><a href="manual-sl/izdani-dokumenti/">Izdani dokumenti</a></li>
+      <li><a href="manual-sl/sistem-obvescanja/">Sistem obveščanja</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>Požarna varnost</h3>
-    <p>Evidence in dokumenti požarne varnosti.</p>
+    <h3><a href="manual-sl/portal-za-stranke/">Portali in mobilna aplikacija</a></h3>
+    <p>Portal za stranke in zdravnike, izmenjava napotnic ter mobilno delo.</p>
     <ul>
-      <li>Evidence požarne zaščite</li>
-      <li>Gasilna oprema</li>
-      <li>Vaje evakuacije</li>
-      <li>Odgovorne osebe za PV</li>
+      <li><a href="manual-sl/portal-za-zdravnike/">Portal za zdravnike</a></li>
+      <li><a href="manual-sl/medic-exchange/">Medic Exchange</a></li>
+      <li><a href="manual-mobile-sl/">Mobilna aplikacija (PWA)</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>ERP in Finance</h3>
-    <p>Ponudbe, pogodbe in pregled dokumentov, projektov ter delovnih nalogov za finančno obdelavo.</p>
+    <h3><a href="manual-sl/analitika/">Analitika in poročila</a></h3>
+    <p>Koledar periodike, realizacija in poročila po dejavnosti.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-api/">Integracije</a></h3>
+    <p>API, sinhronizacija med namestitvami in tehnični pregled integracij.</p>
     <ul>
-      <li>Storitve in cenik po strankah</li>
-      <li>Ponudbe in pogodbe</li>
-      <li>Finance – dokumenti, projekti in naloge</li>
-      <li>Pregled za finančno obdelavo</li>
+      <li><a href="manual-sl/sinhronizacija/">Sinhronizacija med namestitvami</a></li>
+      <li><a href="manual-sl/integracije-tehnicni-pregled/">Tehnični pregled</a></li>
     </ul>
   </div>
   <div class="op-card">
-    <h3>Analitika in poročila</h3>
-    <p>Pregledi in poročila poslovanja.</p>
+    <h3><a href="manual-sl/uporabniki/">Administracija</a></h3>
+    <p>Uporabniki, pravice, sistemske nastavitve in predloge.</p>
     <ul>
-      <li>Koledar periodike</li>
-      <li>Pregled realizacije</li>
-      <li>Izdani dokumenti</li>
-      <li>Poročila po dejavnosti</li>
-      <li>Poročila za stranke</li>
-    </ul>
-  </div>
-  <div class="op-card">
-    <h3>Ostale evidence</h3>
-    <p>Dodatne evidence in funkcionalnosti.</p>
-    <ul>
-      <li>Zdravniški pregledi</li>
-      <li>Osebna varovalna oprema (OVO)</li>
-      <li>Delovne nezgode</li>
-      <li>Nevarne snovi</li>
+      <li><a href="manual-sl/sistemske-nastavitve/">Sistemske nastavitve</a></li>
+      <li><a href="manual-sl/urejanje-podlog/">Urejanje predlog</a></li>
+      <li><a href="manual-sl/variables-sl/">Legenda spremenljivk</a></li>
     </ul>
   </div>
 </div>
@@ -150,6 +144,8 @@ Po začetni nastavitvi bo sistem pripravljen za redno uporabo. Za optimalne rezu
 
 Optima Prevent omogoča tudi dostop za uporabnike strank, ki lahko pregledujejo in po potrebi urejajo podatke svoje organizacije. To zagotavlja večjo transparentnost in sodelovanje med ponudniki storitev VZD/PV in njihovimi strankami. Uporabniki strank dostopajo do sistema preko posebnega URL naslova in imajo prilagojen vmesnik, ki prikazuje samo podatke njihove organizacije.
 
+Za zdravnike je na voljo tudi [portal za zdravnike](manual-sl/portal-za-zdravnike.md) z izmenjavo napotnic in izvidov. Podrobnosti so v poglavjih [Portal za stranke](manual-sl/portal-za-stranke.md) in [Medic Exchange](manual-sl/medic-exchange.md).
+
 ## Podpora
 
 ### Prijava napak in predlogov
@@ -168,12 +164,12 @@ Optima Prevent omogoča tudi dostop za uporabnike strank, ki lahko pregledujejo 
     <p class="op-muted">Navedite poslovni primer, pričakovano vedenje in prednost.<br><em>Potrebujete GitHub račun.</em></p>
   </div>
   <div class="op-card">
-    <h3>Uradni Priročniki</h3>
+    <h3>Uradni priročniki</h3>
     <p>Odgovori na najpogostejša vprašanja in uradna navodila za module.</p>
     <ul>
-      <li><a href="manual-sl/prijava/">Priročnik - Spletni sistem</a></li>
-      <li><a href="manual-mobile-sl/">Priročnik - Mobilna aplikacija (PWA)</a></li>
-      <li><a href="manual-api/">Priročnik - API in integracije</a></li>
+      <li><a href="manual-sl/prijava/">Spletni priročnik</a></li>
+      <li><a href="manual-mobile-sl/">Mobilna aplikacija (PWA)</a></li>
+      <li><a href="manual-api/">API in integracije</a></li>
       <li><a href="faq-sl/">FAQ in reševanje težav</a></li>
       <li>Kontakt za podporo: <a href="mailto:svetovanje@optima-prevent.eu">svetovanje@optima-prevent.eu</a></li>
     </ul>

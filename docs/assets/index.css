@@ -10,12 +10,14 @@
   /* Optimizacija za hero sekcijo */
   --op-hero-bg: linear-gradient(180deg, #f8fbff 0%, #eef5ff 100%);
   --op-hero-text: #1f2a37;
+  --op-hero-heading: #2e5eaa;
 }
 
 /* Prilagoditve za temno temo */
 [data-md-color-scheme="slate"] {
   --op-hero-bg: linear-gradient(180deg, #1e2530 0%, #11141a 100%);
   --op-hero-text: #e1e5eb;
+  --op-hero-heading: var(--md-primary-fg-color--light);
 }
 
 /* HERO SEKCIJA (očiščena in optimizirana) */
@@ -24,16 +26,17 @@
   color: var(--op-hero-text);
   border: 1px solid var(--md-default-bg-color--lighter);
   border-radius: 12px;
-  padding: 3rem 2rem;
+  padding: clamp(1.75rem, 4vw, 3rem) clamp(1rem, 4vw, 2rem);
   margin: 2rem 0;
   text-align: center;
   box-shadow: var(--md-shadow-z1);
 }
 
 .op-hero h2 {
-  color: var(--md-primary-fg-color);
+  color: var(--op-hero-heading);
   font-weight: 800;
-  font-size: 2.2rem;
+  font-size: clamp(1.65rem, 4vw, 2.2rem);
+  line-height: 1.2;
   margin-top: 0;
   margin-bottom: 1rem;
 }
@@ -53,7 +56,98 @@
   flex-wrap: wrap;
 }
 
-/* Odstranjeni so .op-grid in .op-card, ker bomo uporabili nativne grid kartice! */
+/* Kartice modulov in podpore */
+.op-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1rem;
+  margin: 1.5rem 0 2.5rem;
+}
+
+.op-card {
+  display: flex;
+  flex-direction: column;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 0.65rem;
+  padding: 1.15rem 1.2rem;
+  box-shadow: var(--md-shadow-z1);
+  transition: border-color 160ms ease, box-shadow 160ms ease, transform 160ms ease;
+}
+
+.op-card:hover {
+  border-color: var(--md-accent-fg-color);
+  box-shadow: var(--md-shadow-z2);
+  transform: translateY(-2px);
+}
+
+.op-card h3 {
+  margin: 0 0 0.45rem;
+  font-size: 1.05rem;
+  line-height: 1.35;
+}
+
+.op-card h3 a {
+  color: var(--md-default-fg-color);
+  text-decoration: none;
+}
+
+.op-card h3 a:hover,
+.op-card h3 a:focus-visible {
+  color: var(--md-accent-fg-color);
+}
+
+.op-card h3 a:focus-visible {
+  outline: 2px solid var(--md-accent-fg-color);
+  outline-offset: 0.15rem;
+  border-radius: 0.15rem;
+}
+
+.op-card p {
+  margin: 0 0 0.65rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.op-card ul {
+  margin: 0.2rem 0 0;
+  padding-left: 1.15rem;
+}
+
+.op-card li {
+  margin: 0.22rem 0;
+}
+
+.op-card li a {
+  text-decoration: none;
+}
+
+.op-card li a:hover {
+  text-decoration: underline;
+}
+
+.op-muted {
+  color: var(--md-default-fg-color--light);
+}
+
+@media screen and (max-width: 44em) {
+  .op-hero {
+    margin: 1.25rem 0;
+  }
+
+  .op-card {
+    padding: 1rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .op-card {
+    transition: none;
+  }
+
+  .op-card:hover {
+    transform: none;
+  }
+}
 
 /* Pomožni razredi */
 .text-center { text-align: center; }

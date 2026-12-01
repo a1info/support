@@ -233,7 +233,7 @@ Težave lahko prijavite na več načinov:
 ### Kako lahko predlagam novo funkcionalnost?
 Predloge za nove funkcionalnosti lahko podate:
 1. Preko GitHub Issues: [Predlog funkcionalnosti](https://github.com/a1info/support/issues/new?template=feature_request.yml)
-2. V razdelku Discussions na GitHub
+2. Po e-pošti: [svetovanje@optima-prevent.eu](mailto:svetovanje@optima-prevent.eu)
 3. Neposredno vašemu skrbniku
 
 ### Kako poteka nadgradnja sistema?

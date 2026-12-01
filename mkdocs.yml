@@ -54,15 +54,6 @@ extra_css:
 plugins:
   - search
 
-extra:
-  alternate:
-    - name: Slovenščina
-      link: /
-      lang: sl
-    - name: English
-      link: /en/
-      lang: en
-
 markdown_extensions:
   - admonition
   - pymdownx.details
@@ -121,6 +112,5 @@ nav:
   - Podpora:
     - Prijavi napako: https://github.com/a1info/support/issues/new?template=bug_report.yml
     - Predlagaj izboljšavo: https://github.com/a1info/support/issues/new?template=feature_request.yml
-    - Pogovori (Discussions): https://github.com/a1info/support/discussions
     - Kontakt: mailto:svetovanje@optima-prevent.eu
   - Pogoji uporabe: terms-sl.md
