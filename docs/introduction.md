@@ -27,6 +27,12 @@ Optima Prevent temelji na moderni, večplastni arhitekturi, ki zagotavlja visoko
 - **GDPR skladnost**: Obravnava osebnih podatkov je v skladu z uredbo GDPR
 - **Odziven vmesnik**: Prilagojen za uporabo na različnih napravah, od računalnikov do tablic
 
+### Tehnični sklad
+
+- PHP 8, MVC (Laravel 12.x), Livewire/Alpine na uporabniškem vmesniku
+- Podatkovni sloj podpira PostgreSQL in Oracle
+- Različica 5, licenca a1-tech v2
+
 ## Glavni moduli
 
 Optima Prevent vključuje naslednje ključne module:

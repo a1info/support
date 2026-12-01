@@ -105,6 +105,34 @@ Sistem ima rezervirane scenarije pošiljanja: `system`, `transactional`, `campai
 
 Geslo SMTP in API ključ sta shranjena z reverzibilnim šifriranjem, ker ju SMTP oziroma API potrebuje za dejansko prijavo. Enosmerni hash (na primer bcrypt) za to ni primeren, ker bi onemogočil pošiljanje. Skrivnosti se ne izpisujejo v dnevnikih; razkrije jih lahko samo superadmin.
 
+## Prijava z Microsoft 365 (SSO)
+
+Namestitev lahko poleg prijave z geslom omogoči prijavo z Microsoft računom (Microsoft Entra ID). Uporabnik na prijavni strani klikne **Prijava z Microsoft 365** in se prijavi z obstoječim službenim računom; gesla v aplikaciji ne vnaša.
+
+Zavihek je viden samo uporabnikom s skupino **superadmin**.
+
+| Polje | Opis |
+|---|---|
+| **Omogoči prijavo z Microsoft 365** | Vklop ali izklop gumba na prijavni strani. |
+| **Tenant ID** | ID najemnika iz Entra ID (GUID ali domena, npr. `podjetje.onmicrosoft.com`). |
+| **Client ID** | ID aplikacije iz Entra ID (App registration). |
+| **Client secret** | Skrivnost aplikacije, shranjena šifrirano. Če polje pustite prazno, se obstoječa vrednost ne spremeni. |
+| **Redirect URI** | Prikazan naslov; v Entra ID ga vnesete kot Redirect URI tipa *Web*. Uporabite gumb za kopiranje. |
+
+Gumb **Preveri povezavo** preveri, ali je najemnik dosegljiv in ali se vneseni Tenant ID ujema z izdajateljem. Pod obrazcem je seznam zadnjih poskusov prijave (uspešni in neuspešni), kar pomaga pri odkrivanju napak.
+
+!!! warning "Prijava z geslom ostane omogočena"
+    Če SSO ni pravilno nastavljen ali Microsoft ni dosegljiv, se uporabniki še vedno prijavijo z e-pošto in geslom. Prijave z geslom ne ukinjajte, dokler SSO ne deluje zanesljivo.
+
+Povezava uporabnika: v [Uporabniki](uporabniki.md#dodajanje-in-urejanje-uporabnika) pri posameznem uporabniku vnesite **Microsoft Entra ID (object id)** – *Object ID* iz Entra ID (Users → izbrani uporabnik → Object ID).
+
+Opombe:
+- Sistem uporabnikov ne ustvarja samodejno; uporabnik mora v aplikaciji obstajati in biti povezan.
+- Onemogočen uporabnik se ne more prijaviti niti prek Microsofta.
+- Odjava je lokalna: uporabnik se odjavi iz aplikacije, seja v Microsoftu ostane odprta.
+- Mobilni vmesnik (`/mobile`) uporablja prijavo z e-pošto in geslom.
+- Vrednosti, shranjene v tem zavihku, prevladajo nad morebitnimi vrednostmi v datoteki `.env`.
+
 ## E-poštne predloge
 
 Vsebino e-poštnih sporočil urejate v **Sistem → Predloge → E-poštne predloge**. Predloge ne določajo pošiljateljskega računa – ta je vedno izbran v **E-poštni računi** – določajo pa zadevo in telo sporočila. Kampanje uporabljajo predloge iz modula **Kampanje** in izbrani poštni račun; potek pošiljanja je opisan v poglavju [CRM → Kampanje](crm.md#kampanje).

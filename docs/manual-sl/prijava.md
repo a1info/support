@@ -31,6 +31,15 @@ Na strani za prijavo izpolnite naslednji polji:
 
 Po uspešni prijavi vas sistem preusmeri na **nadzorno ploščo (Dashboard)**, ki je prilagojena glede na vašo vlogo in tip uporabnika.
 
+### Prijava z Microsoft 365 (SSO)
+
+Če je v sistemskih nastavitvah omogočena prijava z Microsoft 365, je pod obrazcem gumb **Prijava z Microsoft 365**. Uporabnik se prijavi z obstoječim službenim računom Microsoft in v aplikacijo ne vnaša gesla.
+
+Prijava z e-pošto in geslom ostane na voljo, zato je to rezervna pot, če Microsoft ni dosegljiv.
+
+!!! note "Povezava računa"
+    Uporabnik mora biti v aplikaciji povezan z računom Microsoft (polje **Microsoft Entra ID (object id)** v Sistem → Uporabniki). Nastavitve so opisane v [Sistemskih nastavitvah](sistemske-nastavitve.md#prijava-z-microsoft-365-sso).
+
 ### Vrnitev na nadzorno ploščo
 
 Kadarkoli med delom v aplikaciji se na nadzorno ploščo vrnete s klikom na logotip **Optima Prevent** v zgornjem levem kotu zaslona.

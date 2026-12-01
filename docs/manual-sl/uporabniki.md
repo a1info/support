@@ -52,6 +52,7 @@ Nov uporabnik se doda s klikom na gumb **Dodaj** (+) v seznamu sistemskih uporab
 | **Ime in priimek** | — | Polno ime, ki se prikazuje v sistemu in poročilih. |
 | **Strokovni naziv** | — | Neobvezno (npr. mag., inž., dr.). Prikazuje se v podpisu poročil. |
 | **Aktivno** | — | Če potrditveno polje ni označeno, se uporabnik **ne more prijaviti**. |
+| **Microsoft Entra ID (object id)** | — | Poveže uporabnika z računom Microsoft za prijavo prek SSO. Prazno pomeni prijavo z geslom. Glej [Prijava z Microsoft 365 (SSO)](sistemske-nastavitve.md#prijava-z-microsoft-365-sso). |
 | **Povezava z zaposlenim (HRM)** | — | Poveže račun s HR profilom zaposlenega. Glej razdelek [HRM integracija](#povezava-uporabnikov-z-zaposlenimi-hrm-integracija). |
 | **Podpis** | — | Naložite sliko podpisa (prikazuje se v izpisanih poročilih). |
 | **Zadana stranka** | — | Stranka, ki se ob prijavi samodejno nastavi kot aktivna. |
