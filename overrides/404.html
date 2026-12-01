@@ -1,0 +1,34 @@
+{% extends "main.html" %}
+
+{% block htmltitle %}
+  <title>Stran ni najdena – {{ config.site_name }}</title>
+{% endblock %}
+
+{% block extrahead %}
+  {{ super() }}
+  <meta name="robots" content="noindex">
+{% endblock %}
+
+{% block content %}
+  <h1>Stran ni najdena</h1>
+  <p class="op-muted">Iskana stran ne obstaja ali je bila premaknjena.</p>
+
+  <h2>Kje lahko nadaljujete?</h2>
+
+  <div class="op-grid">
+    <div class="op-card">
+      <h3><a href="{{ config.site_url }}">Domov</a></h3>
+      <p>Vrnite se na začetno stran dokumentacije in podpore.</p>
+    </div>
+    <div class="op-card">
+      <h3><a href="{{ config.site_url }}manual-sl/prijava/">Spletni priročnik</a></h3>
+      <p>Nadaljujte s prijavo, navigacijo in navodili za delo v sistemu.</p>
+    </div>
+    <div class="op-card">
+      <h3><a href="{{ config.site_url }}faq-sl/">Pogosta vprašanja</a></h3>
+      <p>Preverite odgovore na pogosta vprašanja in rešitve težav.</p>
+    </div>
+  </div>
+
+  <p>Uporabite iskanje zgoraj ali <a href="mailto:svetovanje@optima-prevent.eu">pišite podpori</a>, če povezava ne deluje.</p>
+{% endblock %}

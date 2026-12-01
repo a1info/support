@@ -9,6 +9,7 @@ edit_uri: edit/main/docs/
 
 theme:
   name: material
+  custom_dir: overrides
   language: sl
   logo: media/logos/op-logo.png
   favicon: media/logos/op-logo-blue.png
@@ -37,10 +38,9 @@ theme:
   features:
     - navigation.instant
     - navigation.sections
-    - navigation.expand
     - navigation.tabs
     - navigation.tabs.sticky
-    - toc.integrate
+    - navigation.top
     - search.suggest
     - search.highlight
     - search.share
@@ -53,6 +53,11 @@ extra_css:
 
 plugins:
   - search
+  - git-revision-date-localized:
+      type: date
+      locale: sl
+      timezone: Europe/Ljubljana
+      fallback_to_build_date: true
 
 markdown_extensions:
   - admonition
@@ -72,42 +77,46 @@ markdown_extensions:
 nav:
   - Domov: index.md
   - Dokumentacija:
-    - Priročnik:
+    - Začetek:
       - Prijava in vmesnik: manual-sl/prijava.md
       - Navigacija: manual-sl/navigacija.md
       - Začetna nastavitev: manual-sl/zacetna-nastavitev.md
       - Stranke in poslovne enote: manual-sl/stranke.md
-      - Portal za stranke: manual-sl/portal-za-stranke.md
-      - Portal za zdravnike: manual-sl/portal-za-zdravnike.md
+    - Zaposleni in oprema:
       - Zaposleni: manual-sl/zaposleni.md
-      - Uporabniki in pravice: manual-sl/uporabniki.md
-      - Analitika: manual-sl/analitika.md
       - Usposabljanje: manual-sl/usposabljanje.md
       - Delovna oprema: manual-sl/delovna-oprema.md
       - Statusi delovne opreme in poročila: manual-sl/delovna-oprema-statusi.md
       - Evidence: manual-sl/evidence.md
+    - Varnost in ocene:
       - VZD / EKO meritve: manual-sl/vzd-eko-meritve.md
       - Ocene tveganj: manual-sl/ocene-tveganj.md
       - Ocene telesnih obremenitev (RASSL): manual-sl/rassl.md
       - Ocene tveganj kemičnih snovi (RASSC): manual-sl/rassc.md
       - Požarna varnost: manual-sl/pozarna-varnost.md
-      - HRM - Upravljanje kadrov: manual-sl/hrm.md
-      - CRM - Naloge, kampanje in prospekti: manual-sl/crm.md
-      - Sinhronizacija – pregled: manual-sl/sinhronizacija-pregled.md
-      - ERP - Ponudbe, pogodbe in finance: manual-sl/erp.md
-      - ERP - Sinhronizacija z Business Central: manual-sl/erp-sinhronizacija.md
+    - Poslovanje in dokumenti:
+      - HRM – Upravljanje kadrov: manual-sl/hrm.md
+      - CRM – Naloge, kampanje in prospekti: manual-sl/crm.md
+      - ERP – Ponudbe, pogodbe in finance: manual-sl/erp.md
+      - ERP – Sinhronizacija z Business Central: manual-sl/erp-sinhronizacija.md
       - Dokumentni tok in potrjevanje: manual-sl/dokumentni-tok.md
       - Izdani dokumenti in različice: manual-sl/izdani-dokumenti.md
-      - Sistemske nastavitve: manual-sl/sistemske-nastavitve.md
-      - Sinhronizacija med namestitvami: manual-sl/sinhronizacija.md
+      - Analitika: manual-sl/analitika.md
+    - Portali in mobilna uporaba:
+      - Portal za stranke: manual-sl/portal-za-stranke.md
+      - Portal za zdravnike: manual-sl/portal-za-zdravnike.md
       - Medic Exchange – izmenjava napotnic in izvidov: manual-sl/medic-exchange.md
       - Sistem obveščanja: manual-sl/sistem-obvescanja.md
+      - Mobilna aplikacija (PWA): manual-mobile-sl.md
+    - Integracije in administracija:
+      - Sinhronizacija – pregled: manual-sl/sinhronizacija-pregled.md
+      - Sinhronizacija med namestitvami: manual-sl/sinhronizacija.md
+      - API in integracije: manual-api.md
+      - Tehnični pregled integracij: manual-sl/integracije-tehnicni-pregled.md
+      - Uporabniki in pravice: manual-sl/uporabniki.md
+      - Sistemske nastavitve: manual-sl/sistemske-nastavitve.md
       - Urejanje predlog: manual-sl/urejanje-podlog.md
       - Legenda spremenljivk: manual-sl/variables-sl.md
-    - Mobilna aplikacija (PWA): manual-mobile-sl.md
-    - API in integracije:
-      - Pregled: manual-api.md
-      - Tehnični pregled integracij: manual-sl/integracije-tehnicni-pregled.md
   - Pogosta vprašanja (FAQ): faq-sl.md
   - Podpora:
     - Prijavi napako: https://github.com/a1info/support/issues/new?template=bug_report.yml
