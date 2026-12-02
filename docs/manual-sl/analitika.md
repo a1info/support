@@ -4,7 +4,9 @@ Modul **Analitika** omogoča celovit pregled in analizo podatkov o veljavnostih,
 
 ---
 
-## Periodika (Pregled veljavnosti)
+## Periodika
+
+Zaslon odgovarja na vprašanje **»Kaj je potrebno opraviti?«** – prikazuje roke in veljavnost evidenc. Ob naslovu zaslona je značka **Za opraviti**, po kateri ga ločite od zaslona **Pregled realizacije** (ta prikazuje, kaj je bilo že opravljeno).
 
 Poročilo omogoča spremljanje veljavnosti različnih evidenc: usposabljanja zaposlenih, pregledi delovne opreme, meritve delovnega okolja, požarna varnost, zdravniški pregledi in ostale evidence. Rezultati so prikazani v ločenih zavihkih z možnostjo iskanja, filtriranja, razvrščanja in izvoza.
 
@@ -16,22 +18,37 @@ Poročilo omogoča spremljanje veljavnosti različnih evidenc: usposabljanja zap
 
 | Polje | Opis |
 |-------|------|
-| **Tip iskanja** | Izberite enega ali več tipov veljavnosti (Usposabljanja, Delovna oprema, Tehnična varnost, Meritve, Požarna varnost, Zdravniški pregledi, Ostale evidence). Vsak izbrani tip se prikaže kot barvna značka. |
-| **Obdobje** | Časovno obdobje za filtriranje datumov poteka veljavnosti. |
+| **Tip iskanja** | Izberite enega ali več tipov veljavnosti (Usposabljanja, Delovna oprema, Tehnična varnost, Meritve, Požarna varnost, Zdravniški pregledi, Ostale evidence). Vsak izbrani tip se prikaže kot barvna značka in določi, kateri zavihki ter kateri filtrirni sklopi se prikažejo. |
+| **Datum od / Datum do** | Obdobje, v katerem mora pasti datum poteka veljavnosti. |
+| **Hitri gumbi** | Pod datumoma: **Naslednji mesec**, **Naslednji 3 meseci**, **Naslednjih 6 mesecev** in **vse** (počisti obdobje). |
 | **Vključi poteklo** | Ko je označeno, so v rezultatih prikazani tudi že potekli zapisi. |
 | **Poslovna enota** | Filter po poslovni enoti izbrane stranke (prikaže se samo, kadar je aktivna stranka). |
-| **Delovni status** | Filter po delovnem statusu zaposlenega (npr. samo aktivno delujoči zaposleni). Velja za zavihka **Usposabljanja** in **Zdravniški pregledi**. |
-| **Skrbnik** | Filter po uporabniku, ki je zapis ustvaril ali nazadnje urejal. |
 | **Tip stranke** | Kadar ni aktivne stranke, filtrirajte po tipu stranke. |
+| **Skrbnik** | Filter po skrbniku stranke. |
 
-Po nastavitvi kriterijev kliknite **Najdi**.
+Vsi filtri se uveljavijo šele ob kliku na **Najdi** – med izbiranjem se rezultati ne osvežujejo.
+
+### Filtrirni sklopi
+
+Pod obrazcem so filtrirni sklopi (kartice). Prikažejo se samo tisti, ki pripadajo izbranemu **Tipu iskanja**:
+
+| Sklop | Polja | Velja za zavihke |
+|-------|-------|------------------|
+| **Zaposleni** | Delovni status | Usposabljanje, Zdravniški pregledi |
+| **Usposabljanje** | Tip usposabljanja | Usposabljanje |
+| **Delovna oprema** | Tip opreme, Status pregleda | Delovna oprema |
+| **Zdravniški pregledi** | Tip pregleda (Predhodni, Obdobni, Izredni, JAR / ATCO.MED, XRF) | Zdravniški pregledi |
+| **Eko meritve** | Tip meritve | Meritve |
+| **Ostale evidence** | Kategorija | Ostale evidence |
+| **Požarna varnost** | Sistemi APZ, Gasilniki | Požarna varnost (podzavihka APZ in gasilniki) |
+
+Vsak sklop ima v glavi števec izbranih vrednosti, v telesu pa kratek podnaslov, na katere zavihke vpliva. Zavihek **Tehnična varnost** nima lastnega filtrirnega sklopa.
 
 ### Prikaz rezultatov
 
 Rezultati so organizirani v zavihke glede na izbrane tipe veljavnosti. Vsak zavihek vsebuje:
 
 - **Hitro iskanje** – filtriranje vrstic z vpisom ključne besede v iskalno polje,
-- **Filter tipa** – spustni seznam za filtriranje po podtipu (npr. tip tečaja, kategorija opreme),
 - **Delovni status** – stolpec z značko delovnega statusa zaposlenega (zavihka Usposabljanja in Zdravniški pregledi),
 - **Razvrščanje** – klik na glavo stolpca razvrsti podatke naraščajoče ali padajoče,
 - **Izvoz v Excel** – pogovorno okno za izbiro stolpcev, ki jih vključite v izvoz; datoteka se prenese samodejno,
@@ -50,7 +67,7 @@ Rezultati so organizirani v zavihke glede na izbrane tipe veljavnosti. Vsak zavi
 | **Meritve** | Meritve delovnega okolja, hrupa, elektrike, pretoka zraka itd. |
 | **Zdravniški pregledi** | Evidence zdravniških pregledov zaposlenih. Zaposleni brez opravljenega pregleda so prikazani z oznako **Ni pregledov**. |
 | **Ostale evidence** | Druge evidence (npr. oddaja osebne varovalne opreme – OVO). |
-| **Požarna varnost** | Združeni zavihek s **podzavihki** za: sistemi APZ, gasilniki, hidrantni listi, strelovodi, kurilne naprave, vaje evakuacije. Vsak podzavihek ima lasten filter in iskanje. |
+| **Požarna varnost** | Združeni zavihek s **podzavihki** za: sistemi APZ, gasilniki, hidrantni listi, strelovodi, kurilne naprave, vaje evakuacije. Podzavihka APZ in gasilniki imata dodaten filter po kategoriji (sklop **Požarna varnost**), vsi podzavihki pa hitro iskanje. |
 
 ### Koledarski pogled
 
@@ -86,6 +103,8 @@ Naloga se shrani v privzeti CRM koledar in je samostojna; periodična evidenca o
 
 ## Pregled realizacije
 
+Zaslon odgovarja na vprašanje **»Kaj je bilo opravljeno?«** – prikazuje opravljeno delo v izbranem obdobju. Ob naslovu zaslona je značka **Opravljeno**, po kateri ga ločite od zaslona **Periodika** (ta prikazuje, kaj je še potrebno opraviti).
+
 Poročilo prikazuje število in strukturo opravljenih aktivnosti v izbranem obdobju, združenih po strankah in izvajalcih.
 
 ### Dostop
@@ -96,13 +115,28 @@ Poročilo prikazuje število in strukturo opravljenih aktivnosti v izbranem obdo
 
 | Polje | Opis |
 |-------|------|
-| **Datum od** | Začetni datum obdobja. |
-| **Datum do** | Končni datum obdobja. |
-| **Stranka** | Neobvezno – omeji rezultate na določeno stranko. |
-| **Uporabnik** | Neobvezno – omeji rezultate na aktivnosti, ki jih je opravil določen uporabnik. |
-| **Skupina usposabljanj** | Neobvezno – omeji usposabljanja na izbrano skupino tipov usposabljanj. |
+| **Tip** | Vrsta poročila (celoten pregled ali posamezna vrsta). |
+| **Datum od / Datum do** | Obdobje opravljenih aktivnosti. |
+| **Hitri gumbi** | **Ta mesec**, **Prejšnji mesec**, **Letos**, **Lani** in **vse** (počisti obdobje). |
+| **Poslovna enota** | Omeji na poslovne enote (izbirnih je lahko več). |
+| **Obrat** | Omeji na obrate. |
+| **Oddelek** | Omeji na oddelke. |
+| **Skrbnik** | Omeji na skrbnike strank. |
 
-Kliknite **Najdi** za prikaz poročila.
+### Filtrirni sklopi
+
+Pod obrazcem so filtrirni sklopi (kartice), ki jih odprete s klikom na naslov:
+
+| Sklop | Polja |
+|-------|-------|
+| **Usposabljanje** | Skupina, Tip usposabljanja |
+| **Delovna oprema** | Tip pregleda, Status pregleda |
+| **Eko meritve** | Tip |
+| **Zdravniški pregledi** | Tip pregleda, Status |
+
+Vse izbire (tudi v sklopih) se uveljavijo šele ob kliku na **Najdi**.
+
+Ob gumbu **Najdi** so še **Natisni**, **PDF** (poročilo o realizaciji) in **Excel**.
 
 ### Rezultati
 

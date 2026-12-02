@@ -252,7 +252,7 @@ Zunanji dogodki:
 
 ### Periodika in veljavnosti
 
-Opomniki iz evidenc z veljavnostjo (usposabljanja, pregledi, meritve) **niso** del koledarjev CRM. Prikazujejo se v ločenem pregledu **Poročila → Veljavnosti** in so namenjeni samo branju. Ne urejajte jih ročno – ob naslednji posodobitvi se prepišejo.
+Opomniki iz evidenc z veljavnostjo (usposabljanja, pregledi, meritve) **niso** del koledarjev CRM. Prikazujejo se v ločenem pregledu **Analitika → Periodika** in so namenjeni samo branju. Ne urejajte jih ročno – ob naslednji posodobitvi se prepišejo.
 
 V koledarju veljavnosti lahko iz posamezne pojavitve ustvarite CRM nalogo: kliknite ikono **i** in izberite **Dodaj nalogo**. Obrazec se predizpolni s stranko, začetkom, nazivom in lokacijo; izberete lahko izvajalca, projekt in storitve. Naloga se shrani v privzeti CRM koledar, periodična evidenca pa ostane nespremenjena. Če za pojavitev že obstaja aktivna CRM naloga, sistem ne ustvari dvojnika.
 

@@ -9,7 +9,7 @@ Stran **Izdani dokumenti** je osrednji arhiv vseh dokumentov, ki jih sistem ustv
 
 ## Dostop in pravice
 
-**Glavni meni → Poročila → Izdani dokumenti**
+**Analitika → Izdani dokumenti**
 
 Stran je na voljo uporabnikom z vlogo **admin** ali **superadmin** ter uporabnikom z dovoljenjem `view_erp_finance` ali `manage_erp_finance`.
 

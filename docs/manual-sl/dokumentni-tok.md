@@ -125,7 +125,7 @@ Finance prikazuje dokumente, ki so potrjeni in pripravljeni za finančno obdelav
 
 ## Izdani dokumenti in različice
 
-Vsi ustvarjeni dokumenti so zbrani v pregledu **Poročila → Izdani dokumenti**. Tam lahko pooblaščeni uporabniki:
+Vsi ustvarjeni dokumenti so zbrani v pregledu **Analitika → Izdani dokumenti**. Tam lahko pooblaščeni uporabniki:
 
 - iščejo po dokumentu, stranki, prejemniku, vrsti, statusu, formatu in datumu;
 - pregledajo aktivne različice ali vklopijo **Vse različice** za zgodovino;
@@ -172,7 +172,7 @@ Ne. Potrjevalec lahko dokument potrdi tudi ob odprtih komentarjih. Pripombe osta
 V trenutni različici ne. Finance prikazuje potrjene dokumente ter ločen pregled projektov in delovnih nalogov; omogoča označevanje statusa (**Odprto / Narejeno / Preklicano**). Izdelava računov je predvidena v naslednji fazi.
 
 ### Kje najdem izdane dokumente in različice?
-V **Poročila → Izdani dokumenti** so prikazani vsi ustvarjeni dokumenti, aktivne različice in status objave. Podrobnosti so v poglavju [Izdani dokumenti in različice](izdani-dokumenti.md).
+V **Analitika → Izdani dokumenti** so prikazani vsi ustvarjeni dokumenti, aktivne različice in status objave. Podrobnosti so v poglavju [Izdani dokumenti in različice](izdani-dokumenti.md).
 
 ### Zakaj dokumenta ne vidim v portalu za stranko?
 Portal prikaže samo **potrjene, aktivne PDF** datoteke, ki so označene kot **Vidno stranki**. Dokument mora biti potrjen, datoteka PDF, različica aktivna, uporabnik stranke pa mora imeti dostop do dokumentov. DOCX se v portal ne objavi.

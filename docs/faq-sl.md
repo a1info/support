@@ -189,16 +189,16 @@ Za dokumentiranje vaj evakuacije:
 
 ### Kako spremljam roke veljavnosti?
 Za spremljanje rokov veljavnosti:
-1. Odprite modul "Analitika → Periodika"
+1. Odprite modul "Analitika → Periodika" (ob naslovu je oznaka **Za opraviti**)
 2. Preglejte tabelo s pregledi, katerim se izteka veljavnost
-3. Filtrirajte po stranki, tipu ali časovnem obdobju
+3. Filtre nastavite v obrazcu in v filtrirnih sklopih (Zaposleni, Usposabljanje, Delovna oprema, Zdravniški pregledi …), nato kliknite **Najdi**
 4. Za celovit pregled uporabite koledarski pogled
 
 ### Kako pripravim letno poročilo?
 Za pripravo letnega poročila:
-1. Odprite modul "Analitika → Pregled realizacije"
+1. Odprite modul "Analitika → Pregled realizacije" (ob naslovu je oznaka **Opravljeno**)
 2. Nastavite časovno obdobje (npr. 1.1.2025 - 31.12.2025)
-3. Izberite želene parametre
+3. Izberite želene parametre v obrazcu in v filtrirnih sklopih, nato kliknite **Najdi**
 4. Generirajte poročilo v obliki tabele ali grafa
 5. Izvozite v PDF ali Excel za nadaljnjo uporabo
 
