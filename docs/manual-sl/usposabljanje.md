@@ -79,21 +79,34 @@ Zavihek **eUsposabljanje** omogoči oddaljeno izobraževanje za ta tečaj:
 
 **Dostop:** obrazec tečaja → **Uredi seznam udelež.**
 
-Seznam prikaže zaposlenega, delovno mesto, TDM, poslovno enoto, veljavnost, datum poteka, praktični del, uspešnost in številko potrdila.
+Seznam prikaže zaposlenega, delovno mesto (koda in naziv), TDM (koda in naziv), datum rojstva, datum vnosa, poslovno enoto, veljavnost in datum poteka. Po zaključitvi tečaja se prikažejo še praktični del, uspešnost in številka potrdila. Prikazanih je **100 zaposlenih na stran**, s števcem **Prikazanih: X / N** in gumbi za prejšnjo/naslednjo stran.
 
 | Dejanje | Pomen |
 |---|---|
+| **Iskanje po zaposlenem** | Iskalnik pod stolpcem **Zaposleni** išče po imenu in priimku. |
+| **TDM** | Filtrira tabelo po tipu delovnega mesta; spustni seznam je v glavi tabele. |
+| **Poslovna enota** | Filtrira tabelo po poslovni enoti; spustni seznam je v glavi tabele. |
+| **Prikaži izbrane (N)** | Prikaže samo udeležence, ki so že izbrani; nad tabelo se prikaže obvestilo **Prikazani so samo izbrani.** z ukazom **Prikaži vse**. Številka N je skupno število izbranih. |
+| **Dodaj vse filtrirane (N)** | Doda vse zaposlene, ki ustrezajo trenutnim filtrom in še niso udeleženci; pred dejanjem prikaže število in zahteva potrditev. |
+| **Počisti vse (N)** | Odstrani vse udeležence tečaja; pred dejanjem prikaže število in zahteva potrditev. |
 | **Vnesi datum za vse** | Vsem udeležencem hkrati vpiše isti datum. |
-| **Počisti datume** | Počisti vnesene datume. |
-| **Zaključi tečaj** | Zaključi tečaj: dodeli številke potrdil, označi uspešnost in izračuna veljavnost. Gumb **Zapisnik** se prikaže šele po zaključitvi. |
+| **Počisti datume** | Počisti vnesene datume; zahteva potrditev. |
+| **Zaključi tečaj** | Zaključi tečaj: dodeli številke potrdil, označi uspešnost in izračuna veljavnost. Gumb **Zapisnik** se prikaže šele po zaključitvi. Brez udeležencev je gumb onemogočen, namig pa pokaže **Izberite udeležence**. |
+
+- Potrditveno polje pri zaposlenem takoj doda ali odstrani udeleženca. Izbrane vrstice so obarvane, polja pa so večja za lažje klikanje.
+- **Prikaži izbrane (N)** upošteva trenutno iskanje in filtra TDM/poslovna enota. Za prikaz vseh izbranih počistite iskanje/filtre; za vrnitev na celoten seznam uporabite **Prikaži vse**, ki počisti tudi iskanje/filtre in izklopi prikaz izbranih.
+- Izbor se ne izgubi ob premikanju po straneh ali filtriranju; ostane vezan na tečaj.
 
 ### Dodajanje udeležencev
 
-Po vnosu osnovnih podatkov tečaja dodate udeležence iz tabele zaposlenih:
+1. V tabeli poiščite zaposlenega z iskalnikom **Zaposleni** ali zožite seznam s filtroma **TDM** in **Poslovna enota**.
+2. Označite potrditveno polje pri zaposlenem. Sprememba se shrani takoj; za množično dodajanje kliknite **Dodaj vse filtrirane (N)** in potrdite.
+3. Za odstranitev posameznika odkljukajte polje; za odstranitev vseh uporabite **Počisti vse (N)** in potrdite.
+4. Za pregled samo izbranih vklopite **Prikaži izbrane (N)**. Z **Prikaži vse** se vrnete na celoten seznam.
+5. Tečaj zaključite z **Zaključi tečaj**. Brez udeležencev gumb ni aktiven.
 
-1. Uporabite **hitri filter** za iskanje po imenu, oddelku ali delovnem mestu.
-2. Označite posamezne zaposlene ali izberite vse filtrirane.
-3. Kliknite **Dodaj udeležence**.
+!!! danger "Udeleženci so zaklenjeni po zaključitvi"
+    Med trajanjem odprtega tečaja lahko udeležence dodajate in odstranjujete. Ko tečaj zaključite z **Zaključi tečaj**, je seznam udeležencev zaklenjen; takrat so na voljo le še pregled ter urejanje datumov, uspešnosti in potrdil. Pred zaključitvijo natančno preverite seznam.
 
 ### Veljavnost po udeležencu
 
@@ -104,12 +117,9 @@ V seznamu udeležencev je na voljo stolpec **Velja (mes)**, v katerem lahko za v
 - Datum poteka posameznika se izračuna kot **datum začetka tečaja + njegovi meseci** in se upošteva pri preverjanju veljavnosti, obvestilih, izvozih in potrdilih.
 - Vrednost lahko kadar koli popravite – tudi pri že zaključenem tečaju (stolpci: **Velja (mes)**, **Praktično usp.**, **Uspešno**, **Št. potrdila**).
 
-!!! danger "Udeleženci so zaklenjeni po shranitvi"
-    Ko je tečaj enkrat shranjen, **dodajanje ali odstranjevanje udeležencev ni več mogoče**. Preden shranite, natančno preverite seznam. Če je prišlo do napake, morate ustvariti nov tečaj.
-
 ### Zaključitev tečaja in prehod na zapisnik
 
-1. Na seznamu udeležencev kliknite **Zaključi tečaj** (zahteva potrditev).
+1. Na seznamu udeležencev kliknite **Zaključi tečaj** (zahteva potrditev). Gumb je onemogočen, dokler ni izbran noben udeleženec; ob prehodu miške pokaže namig **Izberite udeležence**.
 2. Sistem dodeli **številke potrdil**, označi udeležence kot **uspešne** (pri e-testu ostanejo negativni do opravljenega testa) in izračuna **veljavnost**.
 3. Zaslon se preklopi v pogled zaključenega tečaja; prikaže se gumb **Zapisnik**, ki odpre nov ali obstoječi zapisnik s tem tečajem.
 4. Tečajev z **e-testom** ali **pošiljanjem e-pošte** sistem ne zaključi samodejno – zaključiti jih je treba ročno, ker se ob zaključitvi pošljejo vabila.
@@ -118,7 +128,7 @@ V seznamu udeležencev je na voljo stolpec **Velja (mes)**, v katerem lahko za v
 
 ## Udeleženci
 
-Udeleženci se dodajajo **izključno med ustvarjanjem tečaja** (pred prvo shranjenjem). Po shranitvi je seznam udeležencev zaklenjen.
+Udeležence urejate med trajanjem **odprtega tečaja** na zaslonu **Uredi seznam udelež.**. Ko tečaj zaključite, je seznam zaklenjen; takrat so na voljo le še pregled ter urejanje datumov, uspešnosti in potrdil.
 
 ### Sledenje statusu
 

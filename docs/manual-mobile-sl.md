@@ -180,6 +180,9 @@ Po shranjevanju se odprejo podrobnosti aparata. Za zadnji ali izbrani pregled la
 
 Terensko tiskanje je predvideno za **Android + Chrome** in tiskalnike **Zebra** prek aplikacije **Zebra Browser Print**. Aplikacija je ločena od mobilne PWA in mora biti nameščena na istem telefonu ali tablici. Podprt je Android 7 ali novejši s Chrome.
 
+!!! note "Nalepke za ZD621 12D"
+    Za tiskalnik **Zebra ZD621 12D** uporabite nalepke **76,2 × 50,8 mm** (76 × 51 mm) in ločljivost **300 dpi**.
+
 #### Priprava tiskalnika
 
 1. Namestite aplikacijo [Zebra Browser Print](https://www.zebra.com/us/en/support-downloads/software/printer-software/browser-print.html) na Android napravo.
@@ -193,7 +196,7 @@ Terensko tiskanje je predvideno za **Android + Chrome** in tiskalnike **Zebra** 
 1. Prijavite se v Optima Prevent Mobile in odprite **Tiskalnik** na nadzorni plošči.
 2. Izberite gonilnik **Zebra Browser Print**.
 3. Kliknite **Poišči tiskalnike** in izberite svoj tiskalnik.
-4. Izberite ločljivost, ki jo podpira tiskalnik: **203 dpi** ali **300 dpi**.
+4. Izberite ločljivost tiskalnika: za **ZD621 12D 300 dpi**, za 203-dpi model pa **203 dpi**.
 5. Kliknite **Shrani tiskalnik**.
 6. Kliknite **Testno tiskanje** in preverite testno nalepko.
 
@@ -300,12 +303,13 @@ Po uspešnem beleženju se prikaže:
 | NFC ne dela | Uporabite Android + Chrome, vklopite NFC in preverite, ali naprava podpira NFC. Na iPhonu uporabite QR ali ročni vnos. |
 | Prijava ne uspe | Preverite točen naslov namestitve, uporabniško ime in geslo ter pravice računa. |
 | Prikazana je stara različica | Zaprite aplikacijo in jo znova odprite. Počakajte, da se posodobitev naloži. Po večji posodobitvi pomaga tudi osvežitev strani. |
+| Po posodobitvi je nalepka še vedno napačne velikosti ali obrnjena | V **Tiskalnik** znova izberite **300 dpi** in shranite tiskalnik; stara shranjena nastavitev se ne spremeni samodejno. Zaprite in znova odprite PWA, da se naloži nova različica. |
 | Podatki se ne shranijo | Preverite internetno povezavo in poskusite znova. Če se napaka ponovi, posredujte čas dogodka in opis podpori. |
 | Stran se ne odpre | Preverite, ali je naslovu dodan `/mobile` in ali je spletno mesto dostopno prek HTTPS. |
 | V nastavitvah ni najdenega tiskalnika | Preverite, da aplikacija **Browser Print** teče v ozadju, da je vklopljeno iskanje Bluetooth ali omrežja in da je tiskalnik v aplikaciji nastavljen kot privzeti. Preverite tudi, da je spletno mesto med **Accepted Hosts**. |
 | Chrome blokira povezavo do tiskalnika | Dovolite dostop do lokalnega omrežja oziroma do tiskalnika, ko Chrome prikaže opozorilo. Zaprite in znova odprite mobilno aplikacijo ter poskusite znova. |
 | Testno tiskanje ne uspe | Preverite, da je tiskalnik vklopljen, poln in povezan. Pri Bluetooth povezavi preverite, da tiskalnik ni povezan z drugo napravo. Poskusite znova odpreti Browser Print in nato osvežiti stran. |
-| Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena nalepka **75 × 55 mm**, da je izbrana prava ločljivost (203 ali 300 dpi) in da je tiskalnik kalibriran. |
+| Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena nalepka **76,2 × 50,8 mm** (76 × 51 mm), da je izbrana prava ločljivost (za ZD621 12D **300 dpi**) in da je tiskalnik kalibriran. |
 | Šumniki se ne natisnejo | Preverite nastavitve znakovnega nabora na tiskalniku. Če tiskalnik ne podpira znakov č, š in ž, uporabite **PDF nalepko** ali se obrnite na podporo za nastavitev slikovnega izpisa. |
 | Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Tiskalnik** in zaženite **Testno tiskanje**. |
 

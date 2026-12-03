@@ -187,7 +187,7 @@ Na vsakem seznamu evidenc (gasilniki, APZ, strelovodi itd.) je na voljo gumb za 
 
 Nalepka se vedno nanaša na posamezen pregled. V spletnem vmesniku jo prenesete kot PDF, v mobilni aplikaciji pa jo lahko pošljete neposredno v tiskalnik Zebra.
 
-- velikost nalepke je **75 × 55 mm**,
+- velikost nalepke je **76,2 × 50,8 mm** (76 × 51 mm),
 - nalepka vsebuje QR kodo, podatke o gasilniku, datum pregleda in datum veljavnosti,
 - QR koda vodi v mobilno evidence; za ogled sta potrebna prijava in dovoljenje **view_vpp**,
 - stare nalepke z javno ROA povezavo niso več podprte; nadomestite jih z novimi,
