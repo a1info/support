@@ -181,7 +181,7 @@ Po shranjevanju se odprejo podrobnosti aparata. Za zadnji ali izbrani pregled la
 Terensko tiskanje je predvideno za **Android + Chrome** in tiskalnike **Zebra** prek aplikacije **Zebra Browser Print**. Aplikacija je ločena od mobilne PWA in mora biti nameščena na istem telefonu ali tablici. Podprt je Android 7 ali novejši s Chrome.
 
 !!! note "Nalepke za ZD621 12D"
-    Za tiskalnik **Zebra ZD621 12D** uporabite nalepke **76,2 × 50,8 mm** (76 × 51 mm) in ločljivost **300 dpi**.
+    Za tiskalnik **Zebra ZD621 12D** uporabite kartice **55 × 75 mm** in ločljivost **300 dpi**. Vsebina je natisnjena z **3 mm varnostnega odmika** od roba, zato majhna odstopanja dimenzij ne odrežejo podatkov.
 
 #### Priprava tiskalnika
 
@@ -309,7 +309,7 @@ Po uspešnem beleženju se prikaže:
 | V nastavitvah ni najdenega tiskalnika | Preverite, da aplikacija **Browser Print** teče v ozadju, da je vklopljeno iskanje Bluetooth ali omrežja in da je tiskalnik v aplikaciji nastavljen kot privzeti. Preverite tudi, da je spletno mesto med **Accepted Hosts**. |
 | Chrome blokira povezavo do tiskalnika | Dovolite dostop do lokalnega omrežja oziroma do tiskalnika, ko Chrome prikaže opozorilo. Zaprite in znova odprite mobilno aplikacijo ter poskusite znova. |
 | Testno tiskanje ne uspe | Preverite, da je tiskalnik vklopljen, poln in povezan. Pri Bluetooth povezavi preverite, da tiskalnik ni povezan z drugo napravo. Poskusite znova odpreti Browser Print in nato osvežiti stran. |
-| Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena nalepka **76,2 × 50,8 mm** (76 × 51 mm), da je izbrana prava ločljivost (za ZD621 12D **300 dpi**) in da je tiskalnik kalibriran. |
+| Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena kartica **55 × 75 mm**, da je izbrana prava ločljivost (za ZD621 12D **300 dpi**) in da je tiskalnik kalibriran. Vsebina ima 3 mm varnostnega odmika od roba. |
 | Šumniki se ne natisnejo | Preverite nastavitve znakovnega nabora na tiskalniku. Če tiskalnik ne podpira znakov č, š in ž, uporabite **PDF nalepko** ali se obrnite na podporo za nastavitev slikovnega izpisa. |
 | Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Tiskalnik** in zaženite **Testno tiskanje**. |
 
