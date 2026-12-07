@@ -31,6 +31,20 @@ Na strani za prijavo izpolnite naslednji polji:
 
 Po uspešni prijavi vas sistem preusmeri na **nadzorno ploščo (Dashboard)**, ki je prilagojena glede na vašo vlogo in tip uporabnika.
 
+### Izbira jezika
+
+Prijavna stran je privzeto v slovenščini. V zgornjem desnem kotu obrazca je izbirnik **SL / EN**:
+
+- **SL** – slovenščina (privzeto),
+- **EN** – angleščina.
+
+Izbira se shrani v brskalniku in se uporabi ob naslednji prijavi. Če je uporabniku že shranjen jezik, se ob prijavi uporabi ta; če jezik izrecno spremeni na prijavnem obrazcu, se nova izbira shrani v njegov profil.
+
+Enak izbirnik je na voljo tudi na prijavni strani portala za stranke.
+
+!!! note "Angleški vmesnik"
+    Angleški prevod pokriva prijavne strani, glavni meni in osnovne oznake vmesnika. Vsebina, ki jo vnesejo uporabniki (nazivi strank, opreme, besedila predlog), ostane v jeziku, v katerem je bila vnesena.
+
 ### Prijava z Microsoft 365 (SSO)
 
 Če je v sistemskih nastavitvah omogočena prijava z Microsoft 365, je pod obrazcem gumb **Prijava z Microsoft 365**. Uporabnik se prijavi z obstoječim službenim računom Microsoft in v aplikacijo ne vnaša gesla.

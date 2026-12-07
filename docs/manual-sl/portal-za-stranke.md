@@ -53,6 +53,9 @@ Stranke do portala dostopajo preko posebne prijavne strani.
 !!! info "Prilagojen izgled (White-label)"
     Prijavni zaslon za stranke je prilagodljiv. Glede na vašo domeno ali blagovno znamko se lahko prikaže vaš lasten logotip, prilagojeno ozadje in barvna shema (npr. podprte so specifične teme za G.A. d.o.o., Varnost.net, VZDplus, Zagros ipd.).
 
+!!! tip "Jezik prijave"
+    Prijavna stran portala ima izbirnik **SL / EN**. Slovenščina je privzeta, izbira pa se shrani v brskalniku in uporabi ob naslednji prijavi. Tako lahko stranka portal uporablja tudi v angleščini.
+
 Stranka se prijavi s svojim e-poštnim naslovom in geslom.
 
 ---

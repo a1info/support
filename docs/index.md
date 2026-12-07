@@ -40,6 +40,7 @@ Optima Prevent temelji na moderni, večplastni arhitekturi, ki zagotavlja visoko
 - **Varnost**: Vsi sloji dostopa do podatkov so šifrirani (SQL baza, datotečni sistem, omrežni prenos preko SSL/VPN). Avtomatsko digitalno podpisovanje PDF (P12).
 - **GDPR skladnost**: Obravnava osebnih podatkov je v skladu z uredbo GDPR. Sledenje spremembam (Audit log) omogoča pregledno zgodovino urejanja zapisov.
 - **Odziven vmesnik**: Prilagojen za uporabo na različnih napravah, od računalnikov do tablic.
+- **Dvojezični vmesnik**: slovenski in angleški prijavni zaslon ter meni z izbiro jezika ob prijavi.
 
 ## Moduli sistema
 

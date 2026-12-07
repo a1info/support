@@ -10,6 +10,9 @@ Uporabniški vmesnik aplikacije Optima Prevent je razdeljen na več ključnih na
 - **Zgornji uporabniški meni** – desno zgoraj se nahajajo ikone za obvestila (zvonček), interna sporočila (ovojnica), meni profila in odjava.
 - **Izbirnik aktivne stranke** – nahaja se v zgornjem desnem delu zaslona in je **ključen za delovanje aplikacije**.
 
+!!! info "Jezik menija"
+    Meni in osnovne oznake vmesnika so na voljo v slovenščini in angleščini. Jezik izberete na prijavni strani z izbirnikom **SL / EN**; izbira se zapomni in uporabi ob naslednji prijavi.
+
 ### Aktivna stranka
 
 Izbirnik aktivne stranke določa kontekst za vse vnose in prikaze podatkov v aplikaciji. Ko izberete aktivno stranko:

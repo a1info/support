@@ -52,6 +52,9 @@ Posodobitve izvajamo redno:
 ### Pozabil/a sem geslo. Kaj naj storim?
 Na prijavni strani kliknite "Pozabljeno geslo" in sledite navodilom za ponastavitev. Če težava ni odpravljena, kontaktirajte administratorja sistema v vašem podjetju ali našo podporo.
 
+### Kako spremenim jezik vmesnika?
+Na prijavni strani izberite **SL** ali **EN**. Slovenščina je privzeta. Izbira se zapomni in uporabi ob naslednji prijavi. Če želite jezik spremeniti med delom, se odjavite, na prijavni strani izberite drug jezik in se znova prijavite. Enako velja za portal za stranke.
+
 ### Kako dodam novega uporabnika?
 Administrator sistema lahko doda nove uporabnike v modulu "Upravljanje uporabnikov":
 1. Odprite meni "Sistemske nastavitve"
