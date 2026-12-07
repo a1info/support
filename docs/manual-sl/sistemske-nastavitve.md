@@ -75,7 +75,7 @@ Administratorji lahko račune dodajajo in urejajo. Samo **superadmin** lahko s g
 | **Ime pošiljatelja** | Prikazno ime pošiljatelja. |
 | **Odgovori na** | Naslov Reply-To; če je prazen, se uporabi pošiljateljev naslov. |
 | **Povratna pot** | Neobvezna povratna pot (Return-Path). |
-| **Dnevna omejitev** | Zgornja meja dnevnega pošiljanja (privzeto 30). Uporablja se pri CRM kampanjah; preflight upošteva nižjo od omejitve kampanje in tega računa. |
+| **Dnevna omejitev** | Zgornja meja dnevnega pošiljanja (privzeto 30). Uporablja se pri CRM kampanjah; preflight upošteva nižjo od omejitve kampanje in tega računa. Ob doseženi omejitvi se nov paket ne pošlje; počakajte na naslednji dan ali omejitev dvignite. |
 | **Aktiven** | Vklopi ali izklopi račun. |
 | **Privzet** | Označi privzeti račun. |
 

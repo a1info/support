@@ -110,11 +110,12 @@ Predloge uporabljajo samodejna obvestila, e-test vabila in opomniki ter CRM kamp
 | **Nadomestna zadeva (A/B)** | Neobvezna druga zadeva za poznejše A/B preizkuse. |
 | **Telo (tekst)** | Besedilna različica sporočila; priporočena je za zanesljivo dostavo. |
 | **Telo (HTML)** | Neobvezna obogatena različica. Če je prazna, se uporabi besedilna različica. |
+| **Brez povezave za odjavo** | Samo za kampanje: izklopi samodejno dodajanje povezave za odjavo. Za marketinške kampanje odsvetovano. |
 | **Opombe** | Interne opombe, ki se ne pošljejo. |
-| **Aktivna** | Neaktivna predloga se ne uporabi; sistem uporabi privzeto vsebino, če ta obstaja. |
+| **Aktivna** | Neaktivna predloga se ne uporabi; pri kampanji preflight javi napako. |
 
 !!! info "Jezik predloge"
-    Predloga nima več ločenega polja za jezik. Sporočilo se sestavi v jeziku aplikacije oziroma uporabnika; prevod vsebine dodate tako, da za posamezni jezik ustvarite ločeno predlogo z isto kodo.
+    V obrazcu ni ločenega polja za jezik; nova predloga se shrani v jeziku aplikacije oziroma privzeto `sl`. Prevod vsebine trenutno ni nastavljiv prek tega obrazca.
 
 !!! info "Kako izberem dogodek"
     V polje **Dogodek** vnesite kodo iz sistemskega kataloga. Ko začnete tipkati, se prikažejo razpoložljive kode z opisom; prazno polje pomeni splošno predlogo. Če koda ni v katalogu, je shranjevanje zavrnjeno. Za kampanje izberite modul **Kampanje**; polje Dogodek je pri njih skrito, ker predlogo izbere kampanja.
@@ -136,7 +137,7 @@ Pod poljem **Telo (tekst)** je razdelek **Zamenljivke** – klik na spremenljivk
 | `${course}`, `${courseStart}`, `${courseEnd}`, `${username}`, `${password}`, `${link}` | Podatki e-testa (samo modul E-test); začetek in konec tečaja oziroma potek e-testa. |
 | `${expiryDate}`, `${daysLeft}` | Rok veljavnosti in število preostalih dni (e-test). |
 | `${previousSubject}` | Zadeva prejšnjega sporočila (kampanje). |
-| `${unsubscribeUrl}` | Povezava za odjavo. Pri kampanjah jo sistem doda samodejno, če je v sporočilu ni. |
+| `${unsubscribeUrl}` | Povezava za odjavo. Pri kampanjah se privzeto doda samodejno, razen če je v predlogi vklopljeno **Brez povezave za odjavo** ali je povezava že v telesu. |
 
 ### Glava e-pošte in znamke
 
@@ -155,7 +156,10 @@ Skupna glava e-pošte prikaže logotip, naziv, slogan ter naslov in kontaktne po
 4. Shranite predlogo. Izbrišete jo lahko z ikono koša; predloga, ki jo uporablja kampanja, najprej preverite.
 
 !!! tip "Kampanjske predloge"
-    Za kampanje izberite modul **Kampanje**. Predlogo nato izberete v koraku **Predloga** pri posamezni kampanji. Dogodek ni potreben, povezava za odjavo pa se doda samodejno, tudi če v predlogi ni `${unsubscribeUrl}`.
+    Za kampanje izberite modul **Kampanje**. Predlogo nato izberete v koraku **Predloga** pri posamezni kampanji. Dogodek ni potreben, povezava za odjavo pa se privzeto doda samodejno, tudi če v predlogi ni `${unsubscribeUrl}`. Izklopite jo lahko s stikalom **Brez povezave za odjavo**; za marketinške kampanje to ni priporočljivo.
+
+!!! info "Sprememba vsebine in odobritev kampanje"
+    Urejanje vsebine obstoječe predloge ne prekliče odobritve kampanje; nova različica se uporabi pri naslednjem pošiljanju. Če na kampanji zamenjate predlogo, se odobritev prekliče in jo je treba ponoviti.
 
 !!! note "Predloga ne določa pošiljatelja"
     Če želite spremeniti From, Reply-To ali strežnik, uredite [E-poštni račun](sistemske-nastavitve.md#e-postni-racuni). Predloga določa samo vsebino sporočila.

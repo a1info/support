@@ -31,9 +31,11 @@ V meniju CRM so **Naloge**, **Projekti**, **Kontakti**, **Časovnica**, **Intera
 - Izpis delovnih nalogov (PDF)
 - Samodejno generiranje periodičnih opomnikov
 - Ločen seznam prospektov z uvozom, segmentacijo in sledenjem soglasja
+- Zaznavanje podvojenih in neveljavnih e-poštnih naslovov ter prikaz kampanj, v katerih je prospekt uporabljen
 - E-poštne kampanje za stranke, kontakte in prospekte
 - Izbira znamke e-pošte za posamezno kampanjo (logotip, naziv, slogan, naslov in kontaktni podatki)
 - Preverjanje pred pošiljanjem, pošiljanje v paketih in sledenje odzivom
+- Osvežitev posnetka prejemnika iz prospekta oziroma kontakta in ponovno pošiljanje izbranim prejemnikom
 - Beleženje telefonskih klicev in samodejno ustvarjanje nalog za nadaljnje stike
 - Globalni seznam odjav in blokad prejemnikov
 
@@ -321,10 +323,30 @@ Prospekt je potencialna stranka, ki še ni v šifrantu strank. Prospekte vodite 
 
 ### Seznam in urejanje
 
-- Seznam prikazuje naziv, kontaktno osebo, e-pošto, segment in status.
-- **Nov prospekt** odpre obrazec v desnem stranskem oknu; klik na obstoječi zapis odpre urejanje.
-- Iskalnik išče po nazivu, e-pošti in davčni številki, filter po statusu pa zoži seznam.
+Seznam prikazuje:
+
+- naziv podjetja in davčno številko,
+- kontaktno osebo in telefon,
+- e-pošto z opozorili (neveljaven naslov, podvojen naslov),
+- segment,
+- **Kampanje** – število kampanj, zadnjo kampanjo s povezavo ter status in datum zadnjega prejemnika,
+- status.
+
+Upravljanje:
+
+- **Nov prospekt** odpre obrazec v desnem stranskem oknu; za urejanje kliknite ikono **Uredi** v vrstici.
+- Iskalnik išče po nazivu, e-pošti, davčni številki in kontaktni osebi.
+- Filtri: kontakt, e-pošta, segment, status, tip, prioriteta, **Vse kampanje / Uporabljeni / Neuporabljeni** in **Samo podvojeni e-maili**.
+- S kljukicami izberete več vrstic; **Izbriši izbrane** izbriše izbrane prospekte.
 - Gumba **Uredi** in **Izbriši** sta na koncu vsake vrstice.
+
+### Podvojeni in neveljavni e-maili
+
+- Podvojen e-mail je prikazan z rumeno značko **×N**; klik na značko filtrira seznam na ta naslov.
+- Stikalo **Samo podvojeni e-maili** prikaže samo prospekte, katerih e-pošta se ponovi. Številka ob stikalu pove, koliko različnih e-poštnih naslovov je podvojenih.
+- Primerjava ne razlikuje velikih in malih črk ter ne upošteva presledkov na začetku in koncu naslova.
+- Neveljaven e-mail (npr. `none`) je označen z rdečo ikono; kampanja takšnega naslova ne pošlje in ga prikaže kot izpuščenega.
+- Podvojene ali neveljavne naslove lahko počistite z urejanjem ali brisanjem prospektov; seznam in značke se osvežijo ob nalaganju.
 
 ### Polja prospekta
 
@@ -338,7 +360,7 @@ Prospekt je potencialna stranka, ki še ni v šifrantu strank. Prospekte vodite 
 | **SKD** | Šifra dejavnosti. |
 | **Naslov**, **Pošta**, **Kraj**, **Regija** | Naslov in geografska razvrstitev. |
 | **Kontaktna oseba** | Oseba, s katero komunicirate. |
-| **E-pošta** | Naslov za kampanje; shrani se v malih črkah. |
+| **E-pošta** | En primarni naslov za kampanje; shrani se v malih črkah. Neveljaven naslov je na seznamu označen z rdečo ikono, podvojen pa z rumeno značko. |
 | **Telefon** | Telefon za klicanje. |
 | **Zaposleni** | Število zaposlenih. |
 | **Prihodek** | Letni prihodek. |
@@ -348,6 +370,9 @@ Prospekt je potencialna stranka, ki še ni v šifrantu strank. Prospekte vodite 
 | **Datum soglasja** | Datum pridobitve soglasja. |
 | **Status** | Trenutna faza obdelave. |
 | **Opomba** | Interna opomba. |
+
+!!! warning "En primarni e-poštni naslov"
+    Vsak prospekt ima en primarni e-poštni naslov. Za več oseb ali naslovov istega podjetja uporabite kontakte stranke, ko je podjetje v šifrantu strank, oziroma ločene zapise. Več naslovov v enem polju (npr. `info@podjetje.si; direktor@podjetje.si`) ni podprtih; tak naslov je neveljaven. Pri prospektu odjava enega naslova označi celoten prospekt kot **Odjavljen**.
 
 ### Statusi prospekta
 
@@ -373,6 +398,9 @@ V kartici **Uvozi prospekte** lahko naložite datoteko **CSV**, **XLSX** ali **X
 - **Preizkus** prebere datoteko in prikaže rezultat, ne da bi karkoli shranil. Za dejanski uvoz počistite kljukico **Preizkus** in kliknite **Uvozi**.
 - Podvojeni zapisi se prepoznajo po **davčni številki ali e-pošti**. Prazna polja v datoteki ne prepišejo obstoječih podatkov.
 - Po uvozu so prikazani števci **Prebrano**, **Ustvarjeno**, **Posodobljeno** in **Izpuščeno** ter morebitne napake po vrsticah.
+
+!!! warning "Uvoz več e-poštnih naslovov"
+    Vsaka vrstica naj vsebuje en e-poštni naslov. Dve vrstici z isto davčno številko in različnima e-poštnima naslovoma se obravnavata kot posodobitev istega prospekta; druga vrstica **prepiše** e-pošto prve. Za več naslovov istega podjetja uporabite kontakte stranke oziroma ločene zapise.
 
 ---
 
@@ -413,13 +441,13 @@ Kampanjo ustvarite z gumbom **+** na seznamu kampanj. Obrazec je razdeljen na tr
 Izberite **vir občinstva**:
 
 - **Stranke in kontakti** – obstoječe aktivne stranke in njihovi kontaktni naslovi.
-- **Prospekti** – zapisi iz zavihka **Prospekti**; pretvorjeni, blokirani in odjavljeni prospekti niso vključeni.
+- **Prospekti** – zapisi iz zavihka **Prospekti**; pretvorjeni, blokirani in odjavljeni prospekti niso vključeni. Upošteva se en primarni e-poštni naslov na prospekt.
 
 Pri viru **Stranke in kontakti**:
 
 | Filter | Opis |
 |--------|------|
-| **Kategorije strank** | Če ni izbrana nobena, so vključene vse aktivne stranke. |
+| **Kategorije strank** | Izbor kategorij aktivnih strank. |
 | **Kategorije kontaktov** | Dodaten, neobvezen filter po kategoriji kontakta. |
 
 Pri obeh virih:
@@ -440,6 +468,9 @@ Pri viru **Prospekti** so na voljo še:
 | **Zaposleni od / do** | Spodnja in zgornja meja števila zaposlenih. |
 | **Prihodek od / do** | Spodnja in zgornja meja letnega prihodka. |
 
+!!! warning "Vsaj en filter občinstva"
+    Kampanje ni mogoče shraniti ali nadaljevati brez vsaj enega filtra občinstva. Prazno občinstvo je zavrnjeno, da se kampanja ne bi pomotoma poslala vsem v občinstvu.
+
 Sproti se izračunava **število prejemnikov**. Šteje unikatne e-poštne naslove; blokirani kontakti in odjave so izključeni, neveljavne naslove pa sistem izloči pri pošiljanju.
 
 #### 3. Povzetek
@@ -451,6 +482,8 @@ Preglejte naziv, predlogo, vir občinstva, filtre in število prejemnikov. S kli
 Po shranjevanju kampanje odprite njen podrobni pogled in kliknite **Generiraj prejemce**.
 
 - Sistem iz trenutnega občinstva ustvari **posnetek prejemnikov** in jih doda v kampanjo.
+- Prejemniki so **posnetek** ob generiranju. Poznejše spremembe prospekta ali kontakta (ime, e-pošta, soglasje) se ne prenesejo samodejno; za izbrane prejemnike jih posodobite z **Osveži iz vira** v pregledu kampanje.
+- Pri viru **Prospekti** ima vsak prospekt en primarni e-poštni naslov, zato je ustvarjen največ en prejemnik na prospekt.
 - Če občinstvo spremenite, je treba prejemnike znova generirati; preflight do takrat pošiljanje blokira.
 - Ob ponovnem generiranju se prejemniki, ki niso več v občinstvu in še niso bili poslani, označijo kot **Izpuščeno**; naslovi, ki se vrnejo v občinstvo, se znova aktivirajo.
 - Že poslani in odgovorjeni prejemniki ostanejo nespremenjeni.
@@ -474,15 +507,20 @@ Preveri:
 
 Napake preprečijo odobritev; opozorila (na primer manjkajoča pravna podlaga ali dosežena dnevna omejitev) so prikazana, vendar same po sebi ne blokirajo odobritve.
 
+!!! warning "Dnevna omejitev"
+    Preflight dnevno omejitev prikaže kot opozorilo, vendar **Pošlji paket** ob doseženi omejitvi ne odpošlje novega paketa; prikaže sporočilo, da je omejitev kampanje ali računa dosežena. Počakajte na naslednji dan ali dvignite omejitev kampanje in poštnega računa.
+
 ### Odobritev in pošiljanje
 
 Po uspešnem preflightu lahko **administrator ali superadmin** klikne **Odobri pošiljanje**. Šele s tem se kampanja lahko pošlje prek aplikacije.
 
-- Sprememba predloge, občinstva, poštnega računa, pošiljatelja, znamke e-pošte ali naslovov **Od e-pošte**, **Ime pošiljatelja** in **Odgovori na** po odobritvi prekliče odobritev. Preflight in odobritev je treba ponoviti.
-- **Pošlji paket** doda v čakalno vrsto naslednji paket prejemnikov.
-- Pošiljanje poteka v paketih; dnevna omejitev kampanje in poštnega računa se upošteva skupaj.
-- Med pošiljanjem je na voljo **Pavza**. Zaustavljena kampanja se ne nadaljuje samodejno; kliknite **Nadaljuj pošiljanje**, nato znova **Pošlji paket**.
-- Ko ni več prejemnikov v čakanju ali z napako, sistem kampanjo zaključi.
+- Zamenjava izbrane predloge, občinstva, poštnega računa, pošiljatelja, znamke e-pošte ali naslovov **Od e-pošte**, **Ime pošiljatelja** in **Odgovori na** po odobritvi prekliče odobritev. Preflight in odobritev je treba ponoviti.
+- Urejanje **vsebine iste predloge** odobritve ne prekliče; nova različica predloge se uporabi pri naslednjem pošiljanju. Če želite prejemnikom poslati popravljeno vsebino, uredite predlogo in po potrebi ponovno pošljite.
+- **Pošlji paket** odpošlje največ en paket prejemnikov (do dnevne omejitve). Sistem paketov ne nadaljuje samodejno; za nadaljevanje znova kliknite **Pošlji paket** naslednji dan oziroma po dvigu omejitve.
+- Pošiljanje poteka v paketih; dnevna omejitev kampanje in poštnega računa se upošteva skupaj. Ob doseženi omejitvi gumb prikaže opozorilo in ne odpošlje ničesar.
+- Med pošiljanjem je na voljo **Pavza**. Zaustavljena kampanja se ne nadaljuje samodejno; kliknite **Nadaljuj pošiljanje**, nato znova **Pošlji paket**. Paket, ki je takrat že v izvajanju, se lahko dokonča.
+- Ko ni več prejemnikov v čakanju ali z napako, sistem kampanjo zaključi. Prejemnike z napako najprej vrnite v čakalno vrsto s **Ponovno v čakalno vrsto**.
+- Če je kampanja **Zaključena**, ima pa prejemnike znova v čakalni vrsti, jo **Pošlji paket** ponovno odpre.
 - Brez aktivnega SMTP računa se kampanja ne pošlje, tudi če je odobrena.
 
 ### Statusi kampanje
@@ -494,7 +532,7 @@ Po uspešnem preflightu lahko **administrator ali superadmin** klikne **Odobri p
 | **Ročno pošiljanje** | Uporabnik je prejemnike označil kot ročno poslane; kampanja je v ročnem sledenju. |
 | **Pošiljanje** | Pošiljanje je v teku. |
 | **Zaustavljena** | Pošiljanje je začasno ustavljeno. Nadaljujete ga ročno z **Nadaljuj pošiljanje**. |
-| **Zaključena** | Vsi čakajoči prejemniki so obdelani. |
+| **Zaključena** | Vsi čakajoči prejemniki so obdelani in ni prejemnikov z napako. |
 
 ### Znamke e-pošte
 
@@ -520,7 +558,7 @@ Znamka e-pošte določa videz skupne glave kampanjskih sporočil. Na posamezni k
 
 ### Sledenje prejemnikom
 
-V pregledu kampanje lahko filtrirate po statusu, iščete po prejemnikih in označite več vrstic. Statusi prejemnikov so:
+V pregledu kampanje lahko filtrirate po vseh statusih, iščete po imenu ali e-pošti in označite več vrstic. Filter statusa je v vrstici z iskalnikom in vključuje tudi **Napaka**, **Klik**, **Zavrnjeno** in **Izpuščeno**. Status posameznega prejemnika lahko popravite tudi v vrstici.
 
 | Status | Pomen |
 |--------|-------|
@@ -536,11 +574,26 @@ V pregledu kampanje lahko filtrirate po statusu, iščete po prejemnikih in ozna
 
 Množične akcije:
 
-- **Označi kot poslano** – ustvari odhodno interakcijo in nalogo za nadaljnji klic.
+- **Označi kot poslano** – označi izbrane kot poslane; pri kontaktih zabeleži odhodno interakcijo, nato ustvari nalogo za nadaljnji klic.
 - **Odgovoril** – zabeleži odgovor.
 - **Ni odgovora** – označi neuspešen stik.
 - **Odjava** – doda naslov na seznam odjav in posodobi prejemnike.
-- **Ne kontaktirati** – trajna ali časovno omejena blokada izbranih kontaktov; po izteku datuma se kontakt samodejno vrne v občinstvo.
+- **Osveži iz vira** – iz povezanega prospekta ali kontakta posodobi ime, e-pošto in podatke o soglasju, kadar so na voljo. Če se e-pošta spremeni, omogoči nov poskus pošiljanja. Preskoči odjavljene, manjkajoče izvore, neveljavne naslove in naslove, ki v kampanji že pripadajo drugemu prejemniku.
+- **Ponovno v čakalno vrsto** – izbrane prejemnike s statusom **Poslano**, **Odgovoril**, **Klik**, **Ni odgovora**, **Napaka** ali **Izpuščeno** vrne v čakanje, počisti datum poslanega, odgovora, klika in zavrnitve ter razlog izključitve in napako; ne pošlje takoj. Preskoči že čakajoče in odjavljene.
+- **Ne kontaktirati** – pri kontaktu trajna ali časovno omejena blokada; pri prospektu trajna blokada (status **Blokiran**). Datum velja samo za kontakte; prospekt se ne vrne samodejno.
+
+### Popravek prejemnika in ponovno pošiljanje
+
+1. Popravite prospekt ali kontakt (e-pošta, ime, soglasje).
+2. V pregledu kampanje izberite prejemnike in kliknite **Osveži iz vira**.
+3. Izberite jih znova in kliknite **Ponovno v čakalno vrsto**.
+4. Preverite dnevno omejitev in kliknite **Pošlji paket**.
+
+- **Osveži iz vira** ne pošlje sporočila; samo posodobi posnetek prejemnika.
+- **Ponovno v čakalno vrsto** ne pošlje sporočila; samo vrne prejemnika v čakanje.
+- Ponovno pošiljanje se šteje kot nov poskus; stari dnevnik pošiljanja ostane za zgodovino.
+- Osvežitev **ne ustvari drugega prejemnika**: če se e-pošta spremeni, se v vrstici zamenja stari naslov. Če morata prejeti oba naslova, to v tem modelu ni podprto; uporabite ločene prejemnike oziroma novo kampanjo.
+- Če naj novi e-poštni naslov uporabi šele naslednja kampanja, starega prejemnika v tej kampanji ne osvežujte; uredite prospekt in ustvarite novo kampanjo.
 
 ### Klicanje prejemnikov
 
@@ -556,16 +609,19 @@ Ob prejemniku kliknite ikono **telefona**. V obrazcu za klic izberite izid in po
 | **Pridobljeno** | Zabeleži pridobljeno stranko oziroma posel. |
 | **Izgubljeno** | Zabeleži izgubljen posel. |
 
-Klici se zabeležijo v interakcijah; za **Pokliči kasneje** in **Dogovorjen sestanek** sistem ustvari nalogo v osebnem koledarju izvajalca.
+Klici se zabeležijo v interakcijah, kadar je prejemnik povezan s kontaktom stranke; za **Pokliči kasneje** in **Dogovorjen sestanek** sistem ustvari nalogo v osebnem koledarju izvajalca.
 
 ### Odjave in blokade
 
-Vsako kampanjsko sporočilo vsebuje povezavo za odjavo. Če je predloga ne vsebuje, jo sistem doda samodejno.
+Privzeto vsako kampanjsko sporočilo vsebuje povezavo za odjavo. Če je predloga ne vsebuje, jo sistem doda samodejno. V e-poštni predlogi (modul **Kampanje**) lahko vklopite **Brez povezave za odjavo**, da se povezava ne doda; za marketinške kampanje to ni priporočljivo in je lahko v nasprotju z zakonodajo. Če je povezava že v posameznem telesu (besedilo ali HTML), sistem v tem telesu ne doda druge.
 
 - Klik na povezavo odpre javno stran za potrditev odjave; prijava ni potrebna.
 - Po potrditvi se naslov doda na globalni seznam **Odjave**, vsi prejemniki s tem naslovom pa dobijo status **Odjavljen**.
 - Na zavihku **Odjave** lahko naslove dodate tudi ročno (razlog: odjava, zavrnjeno, ročno, pritožba) in jih po potrebi izbrišete.
-- Odjava velja za vse prihodnje kampanje; za ponovno privolitev je treba naslov odstraniti s seznama odjav in urediti status prospekta oziroma kontakta.
+- Odjava velja za vse prihodnje kampanje; za ponovno privolitev je treba naslov odstraniti s seznama odjav in po potrebi urediti prospekt oziroma kontakt.
+
+!!! warning "Odjava pri prospektu"
+    Pri prospektu odjava enega naslova označi celoten prospekt kot **Odjavljen**. Za več e-poštnih naslovov istega podjetja uporabite kontakte stranke, kjer odjava velja za posamezni naslov.
 
 !!! info "Samodejne posodobitve"
     Če je na poštnem računu nastavljen MailerSend webhook, sistem samodejno obdela odjavo, trdi bounce in pritožbo. Mehki bounce se zabeleži, vendar naslova ne doda na trajni seznam odjav.
