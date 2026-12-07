@@ -1,5 +1,8 @@
 # Ocene tveganj kemičnih snovi (RASSC)
 
+!!! tip "Samodejno shranjevanje"
+    Med izpolnjevanjem se obrazec samodejno shranjuje kot osnutek. Če se stran zapre ali seja poteče, ga ob vrnitvi obnovite. Podrobnosti: [Samodejno shranjevanje in osnutki](samodejno-shranjevanje.md).
+
 ## Pregled modula
 
 Modul **RASSC** (Ocene tveganj kemičnih snovi) omogoča izdelavo ocene tveganja zaradi izpostavljenosti delavcev kemičnim snovem na delovnem mestu. Dopolnjuje modula **Ocene tveganj** (splošna OTV) in **RASSL** (telesne obremenitve).

@@ -4,6 +4,9 @@ Ocena tveganja je **osrednji dokument varnostnih politik stranke** in mora biti 
 
 Sistem omogoča pripravo ocen z uporabo **prilagodljive dinamične matrike**, katere formulo nastavi skrbnik v konfiguraciji modula.
 
+!!! tip "Samodejno shranjevanje"
+    Med izpolnjevanjem se obrazec samodejno shranjuje kot osnutek. Če se stran zapre ali seja poteče, ga ob vrnitvi obnovite. Podrobnosti: [Samodejno shranjevanje in osnutki](samodejno-shranjevanje.md).
+
 **Dostop:** Glavni meni → Ocene tveganj
 
 ---

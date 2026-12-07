@@ -79,6 +79,14 @@ Podatke lahko izvozite v različnih formatih (PDF, Excel, CSV):
 3. Izberite želeni format
 4. Potrdite izvoz
 
+## Shranjevanje in osnutki
+
+### Ali se moje delo samodejno shrani?
+V glavnih obrazcih za RASSL, RASSC, ocene tveganj, VPP objekte ter zdravniške preglede, delovne nezgode in ostale evidence (Recot) da. Med vnosom se shranjuje osnutek; pri obrazcih s predlogo se vsako polje predloge shrani ob spremembi. Podrobnosti so na strani [Samodejno shranjevanje in osnutki](manual-sl/samodejno-shranjevanje.md). V drugih obrazcih je treba podatke shraniti z gumbom **Shrani**.
+
+### Kaj naj naredim, če program javi, da je zapis spremenil drug uporabnik?
+To pomeni, da je nekdo drug med vašim delom shranil isti zapis. Vaš osnutek je shranjen. Osvežite stran, kliknite **Nadaljuj z osnutkom**, preglejte razlike in nato znova shranite. Podrobnosti: [Samodejno shranjevanje in osnutki](manual-sl/samodejno-shranjevanje.md).
+
 ## Mobilna aplikacija (PWA)
 
 ### Kako namestim mobilno aplikacijo?

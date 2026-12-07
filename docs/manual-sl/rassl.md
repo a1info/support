@@ -2,6 +2,9 @@
 
 Ocena poteka po **šestih kategorijah** telesnih obremenitev. Za vsako kategorijo se izvede **presejalni test (B)**, po potrebi pa še podrobna **ocena MKK (C)**.
 
+!!! tip "Samodejno shranjevanje"
+    Med izpolnjevanjem se obrazec samodejno shranjuje kot osnutek. Če se stran zapre ali seja poteče, ga ob vrnitvi obnovite. Podrobnosti: [Samodejno shranjevanje in osnutki](samodejno-shranjevanje.md).
+
 ## Pregled modula
 
 Modul **RASSL** (Ocene telesnih obremenitev) omogoča sistematično ocenjevanje ergonomskih obremenitev delavcev na delovnih mestih. Dopolnjuje modul **Ocene tveganj** z namensko ergonomsko analizo telesnih obremenitev.

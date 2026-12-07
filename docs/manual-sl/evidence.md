@@ -9,6 +9,9 @@ Modul **Evidence** je zbirno mesto za različne vrste evidenc, ki jih zahteva za
 - delovne nezgode,
 - ostale evidence po meri.
 
+!!! tip "Samodejno shranjevanje"
+    Obrazci za zdravniške preglede, delovne nezgode in ostale evidence (Recot) se med izpolnjevanjem samodejno shranjujejo kot osnutek. Pri obrazcih, ki se izpolnjujejo prek predloge, se vsako polje predloge shrani ob spremembi oziroma ko zapustite polje. Podrobnosti: [Samodejno shranjevanje in osnutki](samodejno-shranjevanje.md).
+
 **Dostop:** Glavni meni → Evidence
 
 ---

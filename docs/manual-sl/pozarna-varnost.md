@@ -2,6 +2,9 @@
 
 Modul **Požarna varnost** omogoča celovito vodenje evidenc požarne varnosti v skladu z načrtom požarne varnosti posameznega objekta.
 
+!!! tip "Samodejno shranjevanje"
+    Med izpolnjevanjem se obrazec samodejno shranjuje kot osnutek. Če se stran zapre ali seja poteče, ga ob vrnitvi obnovite. Podrobnosti: [Samodejno shranjevanje in osnutki](samodejno-shranjevanje.md).
+
 ---
 
 ## Pregled modula
