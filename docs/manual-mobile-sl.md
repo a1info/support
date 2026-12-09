@@ -156,6 +156,8 @@ Gasilni aparati in z njimi povezani pregledi so v mobilni aplikaciji označeni z
 
 Namesto skeniranja lahko odprete seznam **Gasilni aparati** na nadzorni plošči. Na vrhu seznama izberite stranko ali **Vse stranke** in po potrebi uporabite iskanje. Nov gasilnik dodate z gumbom **Nov gasilnik** na seznamu; izbrana stranka se prenese v obrazec. Gumb je viden uporabnikom z dovoljenjem **manage_vpp**.
 
+V obrazcu novega gasilnika je polje **Model** iskalnik po šifrantu. Vpišite del proizvajalca, modela ali iskalnega ključa in izberite zadetek; seznam se po izbiri zapre. Če modela ni v šifrantu, kliknite **Nov model** in vnesite osnovne podatke (proizvajalec, model, iskalni ključ, gasilo, polnitev, požarni razred). Nov model se takoj doda in izbere. Če modela ne poznate, ga pustite prazen; podatki ostanejo prazni in sistem ne ustvari lažnega modela.
+
 Pri prvem pregledu novega gasilnika je v obrazcu privzeto izbrana vrsta **Prvi pregled**. Pred shranjevanjem preverite, ali ustreza dejansko opravljenemu pregledu, in jo po potrebi spremenite.
 
 1. Odprite **Odpri skener** in skenirajte QR kodo gasilnega aparata. Kodo lahko vnesete tudi ročno v polje **Ročni vnos kode**.

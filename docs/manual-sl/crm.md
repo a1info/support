@@ -433,7 +433,7 @@ Kampanjo ustvarite z gumbom **+** na seznamu kampanj. Obrazec je razdeljen na tr
 | **Poštni račun** | Račun, s katerega se pošilja. Prazno pomeni privzeti kampanjski oziroma sistemski račun. |
 | **Znamka e-pošte** | Znamka, katere logotip, naziv, slogan, naslov in kontaktni podatki se prikažejo v glavi sporočila. Prazno pomeni privzeto znamko. |
 | **Izvajalec** | Uporabnik, ki mu sistem dodeli naloge za nadaljnje klice. Prazno pomeni ustvarjalca kampanje. |
-| **Dnevna omejitev** | Največje število sporočil na dan za to kampanjo. Upošteva se tudi omejitev izbranega poštnega računa. |
+| **Dnevna omejitev** | Največje število sporočil na dan za to kampanjo. Upošteva se tudi omejitev izbranega poštnega računa; dejanska omejitev je nižja od obeh. Dvig samo kampanjske omejitve ne zviša dejanske omejitve, če je račun nižji. |
 | **Od e-pošte**, **Ime pošiljatelja**, **Odgovori na** | Neobvezne vrednosti, ki preglasijo podatke poštnega računa. |
 
 #### 2. Občinstvo
@@ -522,6 +522,17 @@ Po uspešnem preflightu lahko **administrator ali superadmin** klikne **Odobri p
 - Ko ni več prejemnikov v čakanju ali z napako, sistem kampanjo zaključi. Prejemnike z napako najprej vrnite v čakalno vrsto s **Ponovno v čakalno vrsto**.
 - Če je kampanja **Zaključena**, ima pa prejemnike znova v čakalni vrsti, jo **Pošlji paket** ponovno odpre.
 - Brez aktivnega SMTP računa se kampanja ne pošlje, tudi če je odobrena.
+
+### Testno sporočilo
+
+Na zaslonu kampanje kliknite **Pošlji testno sporočilo**, vnesite naslov in kliknite **Pošlji test**.
+
+- Sporočilo se sestavi iz trenutne predloge, znamke in poštnega računa ter se pošlje takoj na vneseni naslov.
+- Kampanje ni treba odobriti; test lahko pošljete že iz osnutka.
+- Test se ne zabeleži med prejemnike ali v statistiko kampanje in ne upošteva dnevne omejitve.
+- Pošlje se tudi na naslov, ki je na seznamu odjav; uporabite ga samo za test.
+- Povezava za odjavo v testnem sporočilu je samo predogled, zato klik nanjo ne spremeni odjav.
+- Za test sta potrebna aktivna predloga in aktiven SMTP račun; neaktivna predloga ali znamka javi napako.
 
 ### Statusi kampanje
 

@@ -63,7 +63,7 @@ Ko odprete posamezni objekt, imate na voljo naslednje zavihke z evidencami:
 | Evidenca | Opis |
 |----------|------|
 | **Aktivna požarna zaščita (APZ)** | Sistemi aktivne požarne zaščite (javljalniki, sprinklerji itd.). Tipi APZ se upravljajo v **Požarna varnost → Tip APZ**. |
-| **Ročni gasilniki** | Seznam prenosnih in prevoznih gasilnikov z datumi pregledov. Na voljo je uvoz iz datoteke CSV ali Excel; za uvoz sta potrebna izbrana stranka in lokacija ter dovoljenje **manage_vpp**. |
+| **Ročni gasilniki** | Seznam prenosnih in prevoznih gasilnikov z datumi pregledov. Model in proizvajalca izberete iz šifranta **Gasilniki in modeli**; na voljo je tudi uvoz gasilnikov iz datoteke CSV ali Excel. Za uvoz sta potrebna izbrana stranka in lokacija ter dovoljenje **manage_vpp**. |
 | **Usposabljanje zaposlenih** | Evidenca povezav na usposabljanja za začetno gašenje in evakuacijo. Tip tečaja nastavite na objektu, izvedba pa poteka v glavnem modulu Usposabljanja. |
 | **Vaje evakuacije** | Prikazano samo kadar ogroženost ≥ 3 IN število oseb ≥ 100. Evidenca letnih vaj z datumom, opisom in priponkami. |
 | **Kurilne in dimne naprave** | Kotli, peči in dimne naprave z datumi čiščenja in pregledov. |
@@ -75,6 +75,66 @@ Ko odprete posamezni objekt, imate na voljo naslednje zavihke z evidencami:
 
 !!! tip "Veljavnost in Periodika"
     Vsaki evidenci (npr. pregled gasilnikov, meritev strelovoda) določite veljavnost v mesecih. Ko veljavnost poteče, se vnos samodejno pojavi v modulu **Analitika → Periodika** in v **CRM → Periodika** koledarju.
+
+---
+
+## Šifranti gasilnikov in modeli
+
+Šifrant je skupen vsem objektom in strankam.
+
+**Dostop:** **Požarna varnost → Šifranti → Gasilniki in modeli**
+
+V šifrantu lahko:
+
+- iščete po proizvajalcu, modelu ali iskalnem ključu,
+- filtrirate po proizvajalcu,
+- dodajate in urejate modele,
+- dodate novega proizvajalca kar v obrazcu modela,
+- model aktivirate ali deaktivirate,
+- uvozite katalog iz Excela,
+- izvozite trenutni katalog v Excel.
+
+### Polja modela
+
+- proizvajalec,
+- model oziroma tip,
+- iskalni ključ,
+- gasilo,
+- polnitev in enota,
+- požarni razred,
+- izvedba,
+- opomba,
+- aktivnost.
+
+### Uvoz kataloga
+
+Pri uvozu se podvojeni proizvajalci primerjajo brez razlikovanja velikih in malih črk. Če se v datoteki ponovi isti proizvajalec in iskalni ključ, se obdrži prva vrstica, ostale pa se preskočijo in prikažejo v povzetku.
+
+Uvoz podpira tudi originalno GASILEC preglednico s stolpci `Sifrant_Modelov` in požarnim razredom `razred_pozarov`.
+
+### Požarni razred in EG
+
+Požarni razred (`A`, `B`, `C`, `D`, `F`) se prevzame iz stolpca **Požarni razred** oziroma `razred_pozarov`. Če podatka ni, ostane prazen.
+
+V originalni Excel preglednici **pretvorba v EG** se iz kombinacije učinkovitosti A/B izračuna skupno število gasilnih enot. To ni požarni razred; zato se `EG A`/`EG B` ne uporabljata kot nadomestilo za požarni razred.
+
+---
+
+## Dodajanje novega gasilnika
+
+1. Odprite objekt in zavihek **Ročni gasilniki**.
+2. Kliknite **Dodaj gasilnik**.
+3. V polju **Model** vpišite del imena proizvajalca, modela ali iskalnega ključa.
+4. Iz rezultatov izberite ustrezen model. Ko ga izberete, se seznam rezultatov zapre, prikaže pa se izbrani model.
+5. Če modela ni v šifrantu, kliknite **Nov model**. Vnesite proizvajalca (ali ustvarite novega), model, iskalni ključ, gasilo ter po želji polnitev in požarni razred. Model se takoj doda in izbere.
+6. Ob izbiri modela se samodejno izpolnijo gasilo, polnitev in požarni razred, če so v šifrantu znani. Vrednosti lahko po potrebi ročno spremenite.
+7. Vnesite serijsko številko, leto, nadstropje in prostor ter shranite.
+
+!!! tip "Brez modela"
+    Če modela ne poznate, ga lahko pustite prazen. Sistem ne ustvari lažnega modela `NODEF`; manjkajoči podatki ostanejo prazni.
+
+!!! info "Zamenjava modela"
+    Pri izbranem modelu kliknite **Zamenjaj**, če želite izbrati drugega ali počistiti izbiro.
 
 ---
 
