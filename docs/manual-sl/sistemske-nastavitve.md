@@ -274,3 +274,13 @@ Modul za samodejno številčenje omogoča definiranje pravil oštevilčevanja za
 - Evakuacijske vaje
 
 V seznamu so samo števci, ki jih moduli dejansko uporabljajo. Opuščeni števci so odstranjeni iz sistema.
+
+---
+
+## AI
+
+AI funkcije so neobvezne. Omogoči jih superadmin v zavihku **AI**; ko AI ni omogočen, se v aplikaciji ne prikažejo gumbi ali kartice z oznako AI.
+
+V zavihku nastavite ponudnika, model in API ključ ter preverite povezavo. Gumb **Preveri povezavo** pošlje kratko testno sporočilo in preveri, ali model vrne besedilo. Za Gemini uporabite stabilen model, na primer `gemini-flash-lite-latest`; za skeniranje nalepk izberite model, ki podpira slike.
+
+Podrobna navodila, vključno z uporabo na nadzorni plošči, v mobilni aplikaciji, pri ponudbah, v CRM in v poročilih požarne varnosti, so v poglavju [AI funkcije](ai-funkcije.md).

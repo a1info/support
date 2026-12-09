@@ -320,3 +320,13 @@ Usposabljanje zaposlenih za gašenje začetnih požarov in evakuacijo je tesno i
 
 !!! tip
     Za celovit nadzor usposobljenosti zaposlenih za PV redno preverjajte **Analitika → Periodika → Usposabljanja**, podrobna navodila za samo izvedbo usposabljanj pa so v poglavju [Usposabljanje](usposabljanje.md).
+
+---
+
+## AI povzetek pregleda
+
+V obrazcu skupine pregledov je ob polju **Opis** gumb **Povzetek (AI)**. Prikaže se samo, ko je AI omogočen. AI pripravi 2–3 odstavke iz izbranih pregledov, števila rezultatov in morebitnih opomb. Če je opis že izpolnjen, je pred zamenjavo potrebna potrditev.
+
+Povzetek je del opisa in se uporabi v poročilu. Pred shranjevanjem ga preglejte.
+
+Podrobnosti: [AI funkcije](ai-funkcije.md).

@@ -363,6 +363,20 @@ Po uspešnem beleženju se prikaže:
 
 ---
 
+## AI skeniranje nalepk
+
+Ko je AI omogočen, se v obrazcih **Nov gasilnik**, **Pregled gasilnika** in **Nova oprema** prikaže kartica **Skeniraj nalepko**.
+
+1. Fotografirajte nalepko, tipsko ploščico ali pregledni list.
+2. Kliknite **Preberi podatke** oziroma **Preberi pregled**.
+3. Preverite predlagane vrednosti in jih po potrebi popravite.
+
+Pri novem gasilniku in opremi se dopolnijo samo prazna polja. Pri pregledu gasilnika se datum in rezultat prepišeta s preglednega lista. Fotografija se ne shrani; pošlje se ponudniku AI samo za branje. Skeniranje je omejeno na 20 poskusov na posamezno vrsto skeniranja na uporabnika na uro.
+
+Podrobnosti: [AI funkcije](manual-sl/ai-funkcije.md).
+
+---
+
 ## 9. Povezana navodila
 
 - [Prijava v spletni sistem](manual-sl/prijava.md)

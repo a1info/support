@@ -237,3 +237,11 @@ Cena iz cenika se **samodejno uporabi** ob izbiri storitve na ponudbi ali pogodb
 - **Word predloge:** predloge za ponudbe pripravite v *Urejanje predlog* (vrsta predloge `offer`); razpoložljive spremenljivke so opisane v poglavju *Legenda spremenljivk*.
 - **Dokumentni tok:** potek potrjevanja za posamezno stranko nastavite na strani *Dokumentni tok* (modul `ERP`). Če tok ni aktiven, se dokumenti samodejno potrdijo in prikažejo v Finance.
 - **Pravice:** dostop do sklopov modula se ureja prek vlog uporabnikov (pravice `view_erp_*` / `manage_erp_*`). Za Finance sta namenjeni `view_erp_finance` in `manage_erp_finance`.
+
+---
+
+## AI predlog opombe
+
+V obrazcu ponudbe je ob polju **Opomba** gumb **Predlog opombe (AI)**. Prikaže se samo, ko je AI omogočen. AI pripravi kratko opombo iz kupca in izbranih storitev; če je opomba že izpolnjena, je pred zamenjavo potrebna potrditev. Opombo vedno preglejte pred shranjevanjem.
+
+Podrobnosti: [AI funkcije](ai-funkcije.md).

@@ -82,6 +82,12 @@ Nadzorna plošča lahko vsebuje:
 - bližnjice do pogosto uporabljenih funkcij,
 - sistemska obvestila in opozorila.
 
+### AI dnevni povzetek
+
+Ko je AI omogočen, se na vrhu nadzorne plošče prikaže kartica **AI dnevni povzetek** s kratkim povzetkom in do tremi prednostnimi nalogami. Povzetek se pripravi iz vaših zapadlih nalog, odobritev in neprebranih obvestil; gumb **Osveži** ga obnovi.
+
+Podrobnosti: [AI funkcije](ai-funkcije.md).
+
 ---
 
 ## Odjava

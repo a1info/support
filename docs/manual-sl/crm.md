@@ -666,3 +666,14 @@ Oblika in vsebina delovnega naloga sta prilagodljivi prek **predlog za tisk**. P
 
 !!! info
     Delovni nalog služi kot uradna potrditev opravljenega dela in se priporoča za vsak terenski obisk pri stranki.
+
+---
+
+## AI predlog odgovora
+
+V obrazcu interakcije je nad poljem **Opomba** gumb **Predlog odgovora (AI)**. Prikaže se samo, ko je AI omogočen. AI pripravi odgovor iz kontakta, zadeve in zadnjega sporočila; če je besedilo že izpolnjeno, je pred zamenjavo potrebna potrditev. Odgovor vedno preglejte pred shranjevanjem ali pošiljanjem.
+
+!!! warning "Osebni podatki"
+    Predlog lahko vsebuje ime in priimek ter vsebino komunikacije. Pred uporabo AI v CRM preverite pravno podlago in pogodbo o obdelavi podatkov (DPA) s ponudnikom AI.
+
+Podrobnosti: [AI funkcije](ai-funkcije.md).
