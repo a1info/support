@@ -105,10 +105,13 @@ Ne. Aplikacijo lahko odprete, vendar za prijavo, nalaganje podatkov in shranjeva
 Ne. Web NFC je podprt predvsem v Chromu na Androidu. Na iPhonu/iPadu uporabite QR kodo zaposlenega ali ročni vnos.
 
 ### Kako v mobilni aplikaciji izberem stranko?
-Na seznamu **Delovna oprema** ali **Gasilni aparati** uporabite izbirnik **Stranka** na vrhu seznama. Privzeto je izbrana aktivna stranka iz prijave; z izbiro **Vse stranke** prikažete zapise vseh strank. Izbira filtrira samo ta seznam, se zapomni v seji in ne spremeni aktivne stranke v spletnem sistemu.
+Na seznamu **Požarna varnost → VPP objekti**, **Delovna oprema** ali **Gasilni aparati** uporabite izbirnik **Stranka** na vrhu seznama. Privzeto je izbrana aktivna stranka iz prijave; z izbiro **Vse stranke** prikažete zapise vseh strank. Izbira filtrira samo ta seznam, se zapomni v seji in ne spremeni aktivne stranke v spletnem sistemu.
+
+### Kje vidim, koliko gasilnikov, hidrantov in APZ ima posamezni objekt?
+V mobilni aplikaciji odprite **Požarna varnost → VPP objekti** in izberite objekt. Prikazani so skupno število opreme ter števila po statusih **V redu**, **V 30 dneh**, **Zapadlo**, **Brez pregleda** in **Ni opravil**. Sledijo razdelki **Gasilniki**, **Hidranti** in **SAPZ**; s klikom na **Prikaži postavke** odprete seznam posameznih naprav. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md).
 
 ### Ali lahko na terenu natisnem nalepko gasilnega aparata?
-Da, na Androidu s Chromom in tiskalnikom Zebra. Namestite aplikacijo **Zebra Browser Print**, v njej izberite privzeti tiskalnik, nato pa v mobilni aplikaciji odprite **Tiskalnik**, izberite gonilnik **Zebra Browser Print**, poiščite tiskalnik in ga shranite. Nalepko natisnete na kartici gasilnega aparata. Če tiskalnik ni dosegljiv, uporabite **PDF nalepko**. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md).
+Da, na Androidu s Chromom in tiskalnikom Zebra. Namestite aplikacijo **Zebra Browser Print**, v njej izberite privzeti tiskalnik, nato pa v mobilni aplikaciji odprite **Požarna varnost → Tiskalnik**, izberite gonilnik **Zebra Browser Print**, poiščite tiskalnik in ga shranite. Nalepko natisnete na kartici gasilnega aparata. Če tiskalnik ni dosegljiv, uporabite **PDF nalepko**. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md).
 
 ### Kateri tiskalniki so podprti?
 Predvidena je uporaba tiskalnikov **Zebra** prek aplikacije Browser Print. Podprta sta Bluetooth in omrežna povezava, odvisno od modela tiskalnika. Za druge modele je treba dodati ustrezen gonilnik; PDF izvoz ostane univerzalna rezerva.

@@ -11,11 +11,12 @@
 
 Mobilni vmesnik je namenjen predvsem terenskemu delu:
 
+- pregled objektov požarne varnosti, gasilnikov, hidrantov in APZ,
 - pregled delovne opreme s QR kodo,
 - vnos pregleda opreme s kontrolnimi postavkami in GPS lokacijo,
-- pregled gasilnih aparatov in vnos pregleda z nalepko,
+- pregled gasilnega aparata in vnos pregleda z nalepko,
 - tiskanje nalepk na terenu prek Android naprave in tiskalnika Zebra,
-- pregled kartice zaposlenega, zdravniških pregledov in usposabljanj,
+- pregled kartice zaposlenega in usposabljanj,
 - reševanje e-testov,
 - beleženje prihodov in odhodov zaposlenih prek QR kode ali NFC značke.
 
@@ -82,7 +83,7 @@ Po odprtju aplikacije izberite eno od treh področij:
 
 | Področje | Barva | Namen |
 |---|---|---|
-| **Inšpektor / administrator** | modra | prijava, skeniranje QR, pregled opreme in vnos pregledov |
+| **Inšpektor / administrator** | modra | prijava, skeniranje QR, pregled objektov požarne varnosti in opreme ter vnos pregledov |
 | **Zaposleni e-test** | zelena | prijava z e-test podatki in reševanje kviza |
 | **HRM prisotnost** | jantarna | beleženje prihodov in odhodov zaposlenih |
 
@@ -98,20 +99,19 @@ Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvi
 2. Vnesite **e-poštni naslov** in **geslo** svojega uporabniškega računa Optima Prevent.
 3. Potrdite prijavo.
 
-Po prijavi se odpre mobilna nadzorna plošča. Na njej so prikazane bližnjice, do katerih ima vaš račun dostop:
+Po prijavi se odpre mobilna nadzorna plošča. Na njej so prikazana področja, do katerih ima vaš račun dostop:
 
-- **Odpri skener** – skeniranje opreme in zaposlenih,
-- **Delovna oprema** – seznam opreme in iskanje po opremi,
-- **Gasilni aparati** – seznam gasilnikov in iskanje po aparatih,
-- **Odpri prisotnost** – HRM terminal, če imate dovoljenje,
-- **Zaposleni e-test** – prehod na e-test prijavo.
+- **Odpri skener** – skeniranje opreme, gasilnih aparatov in zaposlenih,
+- **Požarna varnost** – objekti požarne varnosti, gasilniki, hidranti in APZ,
+- **Delovna oprema** – seznam opreme, iskanje in zavihek **Zadnji pregledi**,
+- **Evidenca prisotnosti** – HRM terminal, če imate dovoljenje.
 
-Z gumbom **Odjava** v zgornjem delu nadzorne plošče končate sejo.
+Nadzorna plošča je namenjena izbiri področja. Seznami zapisov, statusi in podrobnosti so prikazani na posameznem področju. Števila na karticah nadzorne plošče upoštevajo aktivno stranko; na posameznem seznamu lahko izberete drugo stranko. Z gumbom **Odjava** v zgornjem delu nadzorne plošče končate sejo.
 
 !!! tip "Izbira stranke na seznamih"
-    Seznama **Delovna oprema** in **Gasilni aparati** imata na vrhu izbirnik stranke. Privzeto je izbrana aktivna stranka iz prijave. Z izbiro **Vse stranke** prikažete zapise vseh strank; sprememba filtrira samo ta seznam in ne spremeni aktivne stranke v spletnem sistemu. Izbira stranke se za ta seznam zapomni v seji, zato ob vrnitvi z kartice zapisa ni treba znova izbirati. Gumba **Nova oprema** in **Nov gasilnik** sta na seznamu in samodejno upoštevata izbrano stranko. Prikažeta se samo uporabnikom z ustreznim dovoljenjem za urejanje.
+    Seznami **Požarna varnost → VPP objekti**, **Delovna oprema** in **Gasilni aparati** imajo na vrhu izbirnik stranke. Privzeto je izbrana aktivna stranka iz prijave. Z izbiro **Vse stranke** prikažete zapise vseh strank; sprememba filtrira samo ta seznam in ne spremeni aktivne stranke v spletnem sistemu. Izbira stranke se za ta seznam zapomni v seji, zato ob vrnitvi z kartice zapisa ni treba znova izbirati. Gumb **Nova oprema** na seznamu **Delovna oprema** in gumb **Nov gasilnik** na seznamu **Gasilni aparati** samodejno upoštevata izbrano stranko. Prikažeta se samo uporabnikom z ustreznim dovoljenjem za urejanje.
 
-Seznama sta dosegljiva na `/mobile/device` in `/mobile/extin`.
+Seznami so dosegljivi na `/mobile/vpp`, `/mobile/device` in `/mobile/extin`.
 
 ### 4.2. Skeniranje QR kode
 
@@ -124,7 +124,7 @@ Aplikacija prepozna:
 
 - **delovno opremo** – odpre kartico opreme, zadnji pregled in šablone pregleda,
 - **gasilni aparat** – odpre kartico aparata, zadnji pregled in zgodovino pregledov,
-- **zaposlenega** – odpre kartico zaposlenega z osnovnimi podatki, zdravniškimi pregledi in usposabljanji.
+- **zaposlenega** – odpre kartico zaposlenega z osnovnimi podatki in usposabljanji.
 
 Če kamera ni na voljo ali koda ni zaznana, uporabite polje **Ročni vnos kode**. Vanj prilepite celotno vsebino QR kode ali povezavo, ki jo vsebuje QR koda.
 
@@ -134,6 +134,8 @@ Aplikacija prepozna:
 ### 4.3. Pregled opreme in nov pregled
 
 Na kartici opreme so prikazani podatki o opremi, lokacija, serijska številka, veljavnost in zadnji pregled.
+
+Na seznamu **Delovna oprema** je zavihek **Zadnji pregledi**. Prikazuje zadnje preglede opreme za izbrano stranko, z datumom, izvajalcem in rezultatom. Klik na pregled odpre kartico opreme.
 
 Za nov pregled:
 
@@ -150,11 +152,40 @@ Po uspešnem shranjevanju se prikaže potrditev, pregled se zabeleži v centraln
 !!! tip "Kontrolne postavke"
     Kontrolne postavke se preberejo iz šablone, nastavljene v spletnem sistemu. Vsako točko označite posebej. Če šablona ni prikazana, osvežite stran in preverite, ali je oprema pravilno povezana s šablono.
 
-### 4.4. Gasilni aparati
+### 4.4. Požarna varnost – objekti in oprema
 
-Gasilni aparati in z njimi povezani pregledi so v mobilni aplikaciji označeni z **rdečo barvo**. Modra barva ostaja za splošno delovno opremo in ostale mobilne tokove.
+Požarna varnost in z njo povezani pregledi so v mobilni aplikaciji označeni z **rdečo barvo**. Modra barva ostaja za splošno delovno opremo in ostale mobilne tokove.
 
-Namesto skeniranja lahko odprete seznam **Gasilni aparati** na nadzorni plošči. Na vrhu seznama izberite stranko ali **Vse stranke** in po potrebi uporabite iskanje. Nov gasilnik dodate z gumbom **Nov gasilnik** na seznamu; izbrana stranka se prenese v obrazec. Gumb je viden uporabnikom z dovoljenjem **manage_vpp**.
+Na nadzorni plošči odprite **Požarna varnost**. Odpre se seznam objektov požarne varnosti za izbrano stranko. Na vrhu izberite stranko ali **Vse stranke** in po potrebi uporabite iskanje po nazivu objekta, stranki ali lokaciji.
+
+Vsaka kartica objekta prikazuje naziv objekta, stranko in lokacijo, skupno število aktivne opreme ter opozorila. Če je vse veljavno, je prikazana oznaka **Vse veljavno**; sicer so prikazani statusi z številom opreme.
+
+#### Statusi opreme
+
+| Status | Pomen |
+|---|---|
+| **V redu** | Pregled je opravljen in veljavnost je daljša od 30 dni. |
+| **V 30 dneh** | Veljavnost pregleda poteče v naslednjih 30 dneh. |
+| **Zapadlo** | Datum veljavnosti je že potekel. |
+| **Brez pregleda** | Za opremo ni pregleda, ni datuma veljavnosti ali rezultat ni določen. |
+| **Ni opravil** | Zadnji pregled ni bil uspešen. |
+
+#### Podrobnosti objekta
+
+Klik na objekt odpre pregled stanja. Na vrhu so prikazani skupno število opreme ter števila po statusih. Sledijo trije razdelki:
+
+- **Gasilniki**,
+- **Hidranti**,
+- **SAPZ**.
+
+Vsak razdelek prikazuje število opreme, statusno vrstico in števila po posameznih statusih. Klik na **Prikaži postavke** odpre seznam posameznih naprav z datumom veljavnosti in zadnjim pregledom. Pri gasilnikih je na voljo tudi povezava na kartico aparata.
+
+Gumb **Gasilni aparati** v glavi objekta odpre seznam gasilnikov, filtriran na ta objekt. Na seznamu gasilnikov lahko z gumbom **Vsi objekti** odprete celoten seznam objektov.
+
+!!! info "Hidranti in APZ v mobilni aplikaciji"
+    Za hidrante in APZ mobilna aplikacija prikazuje samo števila, statuse in seznam postavk. Vnos pregledov zanje za zdaj poteka v spletnem vmesniku. Za ogled objektov potrebujete dovoljenje **view_vpp**, za vnos pregledov gasilnikov pa **manage_vpp**.
+
+Nov gasilnik dodate na seznamu **Gasilni aparati** z gumbom **Nov gasilnik**; izbrana stranka se prenese v obrazec. Gumb je viden uporabnikom z dovoljenjem **manage_vpp**.
 
 V obrazcu novega gasilnika je polje **Model** iskalnik po šifrantu. Vpišite del proizvajalca, modela ali iskalnega ključa in izberite zadetek; seznam se po izbiri zapre. Če modela ni v šifrantu, kliknite **Nov model** in vnesite osnovne podatke (proizvajalec, model, iskalni ključ, gasilo, polnitev, požarni razred). Nov model se takoj doda in izbere. Če modela ne poznate, ga pustite prazen; podatki ostanejo prazni in sistem ne ustvari lažnega modela.
 
@@ -195,7 +226,7 @@ Terensko tiskanje je predvideno za **Android + Chrome** in tiskalnike **Zebra** 
 
 #### Nastavitev v mobilni aplikaciji
 
-1. Prijavite se v Optima Prevent Mobile in odprite **Tiskalnik** na nadzorni plošči.
+1. Prijavite se v Optima Prevent Mobile, odprite **Požarna varnost** in v glavi seznama objektov kliknite ikono **Tiskalnik**.
 2. Izberite gonilnik **Zebra Browser Print**.
 3. Kliknite **Poišči tiskalnike** in izberite svoj tiskalnik.
 4. Izberite ločljivost tiskalnika: za **ZD621 12D 300 dpi**, za 203-dpi model pa **203 dpi**.
@@ -216,8 +247,7 @@ Skeniranje QR kode zaposlenega prikaže:
 
 - ime, podjetje in lokacijo,
 - delovno mesto in status,
-- zdravniške preglede,
-- usposabljanja in e-teste.
+- usposabljanja.
 
 Kartica je namenjena pregledu. Za urejanje podatkov uporabite spletni vmesnik.
 
@@ -304,8 +334,9 @@ Po uspešnem beleženju se prikaže:
 | Kamera ne dela | V nastavitvah Chroma za to spletno mesto dovolite dostop do kamere. Preverite, ali druga aplikacija ne uporablja kamere. |
 | NFC ne dela | Uporabite Android + Chrome, vklopite NFC in preverite, ali naprava podpira NFC. Na iPhonu uporabite QR ali ročni vnos. |
 | Prijava ne uspe | Preverite točen naslov namestitve, uporabniško ime in geslo ter pravice računa. |
+| V Požarni varnosti ni objektov | Preverite, da je izbrana prava stranka, in da imate dovoljenje **view_vpp**. |
 | Prikazana je stara različica | Zaprite aplikacijo in jo znova odprite. Počakajte, da se posodobitev naloži. Po večji posodobitvi pomaga tudi osvežitev strani. |
-| Po posodobitvi je nalepka še vedno napačne velikosti ali obrnjena | V **Tiskalnik** znova izberite **300 dpi** in shranite tiskalnik; stara shranjena nastavitev se ne spremeni samodejno. Zaprite in znova odprite PWA, da se naloži nova različica. |
+| Po posodobitvi je nalepka še vedno napačne velikosti ali obrnjena | V **Požarna varnost → Tiskalnik** znova izberite **300 dpi** in shranite tiskalnik; stara shranjena nastavitev se ne spremeni samodejno. Zaprite in znova odprite PWA, da se naloži nova različica. |
 | Podatki se ne shranijo | Preverite internetno povezavo in poskusite znova. Če se napaka ponovi, posredujte čas dogodka in opis podpori. |
 | Stran se ne odpre | Preverite, ali je naslovu dodan `/mobile` in ali je spletno mesto dostopno prek HTTPS. |
 | V nastavitvah ni najdenega tiskalnika | Preverite, da aplikacija **Browser Print** teče v ozadju, da je vklopljeno iskanje Bluetooth ali omrežja in da je tiskalnik v aplikaciji nastavljen kot privzeti. Preverite tudi, da je spletno mesto med **Accepted Hosts**. |
@@ -313,7 +344,7 @@ Po uspešnem beleženju se prikaže:
 | Testno tiskanje ne uspe | Preverite, da je tiskalnik vklopljen, poln in povezan. Pri Bluetooth povezavi preverite, da tiskalnik ni povezan z drugo napravo. Poskusite znova odpreti Browser Print in nato osvežiti stran. |
 | Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena kartica **55 × 75 mm**, da je izbrana prava ločljivost (za ZD621 12D **300 dpi**) in da je tiskalnik kalibriran. Vsebina ima 3 mm varnostnega odmika od roba. |
 | Šumniki se ne natisnejo | Preverite nastavitve znakovnega nabora na tiskalniku. Če tiskalnik ne podpira znakov č, š in ž, uporabite **PDF nalepko** ali se obrnite na podporo za nastavitev slikovnega izpisa. |
-| Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Tiskalnik** in zaženite **Testno tiskanje**. |
+| Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Požarna varnost → Tiskalnik** in zaženite **Testno tiskanje**. |
 
 !!! tip "Namestitev na skupno napravo"
     Na skupni ali javni napravi se po končanem delu vedno odjavite. Ne puščajte odprte seje in ne shranjujte prijavnih QR kod na javno dostopnem mestu.

@@ -56,6 +56,33 @@ Kliknite gumb **Dodaj objekt** na seznamu objektov.
 
 ---
 
+## Mobilni pregled objektov
+
+V mobilni aplikaciji odprite **Požarna varnost** oziroma naslov `/mobile/vpp`. Prikaže se seznam objektov požarne varnosti za izbrano stranko. Na vrhu lahko izberete drugo stranko ali **Vse stranke** in iščete po nazivu objekta, stranki ali lokaciji.
+
+Vsaka kartica objekta prikazuje:
+
+- naziv objekta, stranko in lokacijo,
+- skupno število aktivne opreme,
+- število opreme po statusih.
+
+Klik na objekt odpre pregled stanja s skupnimi števili in tremi razdelki: **Gasilniki**, **Hidranti** in **SAPZ**. Vsak razdelek prikazuje število opreme, statusno vrstico in števila po statusih. S klikom na **Prikaži postavke** se odpre seznam posameznih naprav z datumom veljavnosti in zadnjim pregledom.
+
+| Status | Pomen |
+|---|---|
+| **V redu** | Pregled je opravljen in veljavnost je daljša od 30 dni. |
+| **V 30 dneh** | Veljavnost pregleda poteče v naslednjih 30 dneh. |
+| **Zapadlo** | Datum veljavnosti je potekel. |
+| **Brez pregleda** | Za opremo ni pregleda, ni datuma veljavnosti ali rezultat ni določen. |
+| **Ni opravil** | Zadnji pregled ni bil uspešen. |
+
+Gumb **Gasilni aparati** v pregledu objekta odpre seznam gasilnikov, filtriran na izbrani objekt. Za ogled objektov in statusov potrebujete dovoljenje **view_vpp**, za vnos pregledov gasilnikov pa **manage_vpp**.
+
+!!! info "Hidranti in APZ"
+    Mobilna aplikacija za hidrante in APZ prikazuje števila, statuse in seznam postavk. Vnos pregledov zanje poteka v spletnem vmesniku. Podroben potek mobilnega dela je opisan v [priročniku za mobilno aplikacijo](../manual-mobile-sl.md).
+
+---
+
 ## Evidence v okviru objekta
 
 Ko odprete posamezni objekt, imate na voljo naslednje zavihke z evidencami:
