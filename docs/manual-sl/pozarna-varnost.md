@@ -11,6 +11,7 @@ Modul **Požarna varnost** omogoča celovito vodenje evidenc požarne varnosti v
 
 Modul pokriva vse ključne evidence, ki jih zahteva zakonodaja s področja varstva pred požarom:
 
+- dokumentacijo požarnega varstva (ocena požarne ogroženosti, požarni red, požarni načrt, evakuacijski načrt),
 - evidence aktivne požarne zaščite (APZ),
 - ročne gasilnike,
 - usposabljanja zaposlenih,
@@ -44,15 +45,68 @@ Kliknite gumb **Dodaj objekt** na seznamu objektov.
 | Polje | Opis |
 |-------|------|
 | **Stranka / PE** | Izberite stranko in poslovno enoto, ki ji objekt pripada. |
+| **Lastnik objekta** | Lastnik iz šifranta strank. Pri novem objektu se privzeto izpolni z izbrano stranko; izbiro lahko spremenite ali počistite. |
+| **Uporabnik / najemnik objekta** | Uporabnik oziroma najemnik iz šifranta strank. Neobvezno polje. |
 | **Naziv objekta** | Opisno ime objekta (npr. »Skladišče – Kranj«). |
-| **Ocena požarne ogroženosti** | Numerična ocena (1–4) glede na zakonodajne kriterije. |
+| **Stopnja požarne ogroženosti** | Vrednost od 1 do 6 ali **Ni znano**. Od 3. stopnje dalje je obvezen tudi požarni načrt. |
 | **Število oseb** | Največje število oseb, ki so hkrati prisotne v objektu. |
-| **Veljavnost (meseci)** | Določite, čez koliko mesecev je vnos potrebno obnoviti; to se upošteva v modulu **Periodika**. |
-| **Priponke** | Priložite načrt evakuacije, požarni red ali druge dokumente. |
-| **Ostali podatki** | Naslov, kontaktna oseba za PV, dodatne opombe. |
+| **Bruto površina, višina, število etaž** | Osnovne značilnosti objekta. |
+| **Namen uporabe in opis namena** | Namembnost objekta in dodatne lastnosti uporabnikov. |
+| **Kataster** | Katastrska občina (številka in naziv), številka stavbe in številka parcele. |
+| **Opis** | Splošen opis objekta. |
+| **Usposabljanja VPP ODG** | Izberite enega ali več tipov usposabljanja; iskanje poteka po nazivu. Naziv v poročilih se prevzame iz opisa tipa usposabljanja. |
+| **Dokumentacija objekta** | Besedilna polja za izkaz požarne varnosti, gradbeno dovoljenje in uporabno dovoljenje. |
 
-!!! warning "Samodejni prikaz vaj evakuacije"
-    Kadar je **ocena požarne ogroženosti ≥ 3** IN **število oseb ≥ 100**, se v okviru objekta samodejno prikaže zavihek **Vaje evakuacije**. Evidence letnih vaj evakuacije so v tem primeru obvezne.
+!!! info "Vaje evakuacije"
+    Evidenca vaj evakuacije je na voljo pri vsakem objektu. Pogostost vaj določite glede na stopnjo požarne ogroženosti in zahteve požarnega reda.
+
+---
+
+## Dokumentacija požarnega varstva
+
+Sistem za vsak objekt preveri, ali so evidentirane predpisane vrste dokumentov in ali ustrezajo pravilom. Status se izračuna samodejno iz vrste dokumenta in datuma izdelave; dokumenta ni treba posebej potrjevati.
+
+### Vrste dokumentov in pravila
+
+| Vrsta dokumenta | Kdaj je obvezna | Pravilo |
+|---|---|---|
+| **Ocena požarne ogroženosti** | Vedno | Izdelana mora biti na mejni datum ali po njem (privzeto **1. 1. 2021**). Starejša ocena je označena kot **neustrezna**. |
+| **Požarni red** | Vedno | Datum izdelave mora biti enak ali novejši od datuma ocene požarne ogroženosti. |
+| **Požarni načrt** | Ko je stopnja požarne ogroženosti **3 ali višja** | Manjkajoč načrt je označen kot **ni evidentiran**. Pri stopnji **Ni znano** se obveznost ne preverja. |
+| **Evakuacijski načrt** | Se privzeto ne preverja | Dokument se evidentira, obveznost pa se ne ocenjuje. Preverjanje lahko vklopite v nastavitvah modula. |
+
+Mejni datum in stopnjo, od katere je načrt obvezen, določite v **Sistem → Nastavitve → Moduli** z ikono zobnika pri modulu **Varstvo pred požarom** (Vpp).
+
+### Statusi
+
+| Status | Pomen |
+|---|---|
+| **Ustrezno** | Dokument je evidentiran in izpolnjuje pravilo. |
+| **Ni evidentirano** | Obveznost velja, dokumenta pa v sistemu ni. To ni napaka, ampak opozorilo za dopolnitev. |
+| **Neustrezno** | Dokument je evidentiran, a ne izpolnjuje pravila (npr. ocena je starejša od mejnega datuma ali je požarni red starejši od ocene). |
+| **—** | Obveznost za ta objekt ne velja. |
+
+!!! info "Opozorila ne blokirajo dela"
+    Manjkajoč ali neustrezen dokument ne preprečuje shranjevanja objekta ali evidenc. Sistem prikaže opozorilo, odločitev pa ostane na uporabniku.
+
+### Dodajanje dokumenta
+
+1. Odprite objekt.
+2. V razdelku **Dokumentacija požarnega varstva** pri manjkajoči vrsti kliknite **Dodaj dokument** – vrsta dokumenta se predizbere.
+3. Vnesite naziv, datum izdelave in po potrebi veljavnost v mesecih.
+4. Priložite datoteko in shranite.
+
+Dokumente lahko dodate tudi s splošnim gumbom **Dodaj dokument** v razdelku **Dokumenti objekta**, kjer je prikazan seznam vseh prilog objekta.
+
+!!! tip "Vrste dokumentov"
+    Vrste dokumentov so šifrant: **Ocena požarne ogroženosti**, **Požarni red**, **Požarni načrt**, **Evakuacijski načrt**, **Vaje evakuacije**, **Izračun gasilnih aparatov** in **Ostalo**. Če v sistemu ustvarite novo vrsto dokumenta, je samodejno preverjanje ne zajame.
+
+### Kje vidite stanje
+
+- **Objekt** – značka v kartici **Dokumentacija požarnega varstva** in status vsake vrste z datumom izdelave.
+- **Seznam objektov** – stolpec **Dokumentacija**: zelena kljukica pomeni ustrezno, oranžen klicaj ni evidentirano, rdeč klicaj neustrezno. Filter **Dokumentacija** omogoča prikaz samo objektov z določenim statusom (npr. **Ni evidentirano**).
+- **Nadzorna plošča** – kazalnik **VPP opozorila** prikaže število objektov, ki potrebujejo dopolnitev.
+- **Kartica stranke** – v povzetku je prikazano razmerje med objekti z opozorili in vsemi objekti stranke.
 
 ---
 
@@ -91,8 +145,8 @@ Ko odprete posamezni objekt, imate na voljo naslednje zavihke z evidencami:
 |----------|------|
 | **Aktivna požarna zaščita (APZ)** | Sistemi aktivne požarne zaščite (javljalniki, sprinklerji itd.). Tipi APZ se upravljajo v **Požarna varnost → Tip APZ**. |
 | **Ročni gasilniki** | Seznam prenosnih in prevoznih gasilnikov z datumi pregledov. Model in proizvajalca izberete iz šifranta **Gasilniki in modeli**; na voljo je tudi uvoz gasilnikov iz datoteke CSV ali Excel. Za uvoz sta potrebna izbrana stranka in lokacija ter dovoljenje **manage_vpp**. |
-| **Usposabljanje zaposlenih** | Evidenca povezav na usposabljanja za začetno gašenje in evakuacijo. Tip tečaja nastavite na objektu, izvedba pa poteka v glavnem modulu Usposabljanja. |
-| **Vaje evakuacije** | Prikazano samo kadar ogroženost ≥ 3 IN število oseb ≥ 100. Evidenca letnih vaj z datumom, opisom in priponkami. |
+| **Usposabljanje zaposlenih** | Evidenca povezav na usposabljanja za začetno gašenje in evakuacijo. Tipe usposabljanj izberete na objektu, izvedba pa poteka v glavnem modulu Usposabljanja. |
+| **Vaje evakuacije** | Evidenca letnih vaj z datumom, opisom in priponkami. |
 | **Kurilne in dimne naprave** | Kotli, peči in dimne naprave z datumi čiščenja in pregledov. |
 | **Strelovodi** | Inštalacije za zaščito pred strelo z datumi meritev in pregledov. |
 | **Elektro naprave** | Električne inštalacije. Povezano z modulom **EKO/VZD – Meritve** za pregled meritev. |
@@ -310,7 +364,7 @@ Usposabljanje zaposlenih za gašenje začetnih požarov in evakuacijo je tesno i
 ### Nastavitev
 
 1. Odprite objekt požarne varnosti.
-2. V razdelku **Usposabljanje zaposlenih** izberite **tip tečaja** iz glavnega modula usposabljanj.
+2. V razdelku **Usposabljanja VPP ODG** izberite enega ali več tipov usposabljanja. Naziv v poročilih in potrdilih se prevzame iz opisa tipa v **Usposabljanje → Tipi usposabljanj**.
 3. Ko se usposabljanje opravi prek modula Usposabljanja, se podatki samodejno zrcalijo v evidenco objekta.
 
 ### Potrdila in zapisniki

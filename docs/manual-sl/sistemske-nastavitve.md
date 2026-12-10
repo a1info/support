@@ -179,6 +179,18 @@ Klik na gumb **Nastavitve** (ikona zobnika ⚙) pri posameznem aktivnem modulu o
 
 V nastavitvah modula Rass je mogoče konfigurirati **dinamično formulo** za izračun ocene tveganja. Skrbnik vnese matematično formulo, ki se aplicira na vrednosti parametrov tveganja (verjetnost, pogostost, resnost ipd.). Rezultat je numerična vrednost, ki se prikaže v poročilih ocene tveganja.
 
+**Modul Varstvo pred požarom (Vpp):**
+
+Nastavitve določajo pravila za samodejno preverjanje dokumentacije požarnega varstva. Spremembe veljajo takoj po shranitvi.
+
+| Nastavitev | Pomen | Privzeto |
+|---|---|---|
+| **Mejni datum ocene požarne ogroženosti** | Ocene, izdelane pred tem datumom, so označene kot neustrezne. Vnesete lahko obliko `2021-01-01` ali `1. 1. 2021`. | 1. 1. 2021 |
+| **Stopnja, od katere je obvezen požarni načrt** | Vrednost od 1 do 6. Pri stopnji **Ni znano** se načrt ne zahteva. | 3 |
+| **Strogi način** | Če je vklopljen, so tudi manjkajoči dokumenti prikazani rdeče. Privzeto so prikazani kot **Ni evidentirano** (oranžno). | izklopljeno |
+| **Preverjaj datum požarnega reda** | Preveri, da požarni red ni starejši od ocene požarne ogroženosti. | vklopljeno |
+| **Preverjaj obveznost evakuacijskega načrta** | Če je vklopljeno, manjkajoč evakuacijski načrt šteje kot manjkajoč dokument. | izklopljeno |
+
 ---
 
 ## Nadgradnja sistema
@@ -279,8 +291,8 @@ V seznamu so samo števci, ki jih moduli dejansko uporabljajo. Opuščeni števc
 
 ## AI
 
-AI funkcije so neobvezne. Omogoči jih superadmin v zavihku **AI**; ko AI ni omogočen, se v aplikaciji ne prikažejo gumbi ali kartice z oznako AI.
+AI funkcije so neobvezne. Omogoči jih superadmin ali administrator v zavihku **AI**; ko AI ni omogočen, se v aplikaciji ne prikažejo gumbi ali kartice z oznako AI.
 
-V zavihku nastavite ponudnika, model in API ključ ter preverite povezavo. Gumb **Preveri povezavo** pošlje kratko testno sporočilo in preveri, ali model vrne besedilo. Za Gemini uporabite stabilen model, na primer `gemini-flash-lite-latest`; za skeniranje nalepk izberite model, ki podpira slike.
+V zavihku nastavite ponudnika, model in API ključ ter preverite povezavo. Gumb **Preveri povezavo** pošlje kratko testno sporočilo in preveri, ali model vrne besedilo. Za Gemini uporabite stabilen model, na primer `gemini-flash-lite-latest`; za skeniranje nalepk izberite model, ki podpira slike. Administrator lahko nastavitve ureja; celoten ključ lahko razkrije samo superadmin.
 
 Podrobna navodila, vključno z uporabo na nadzorni plošči, v mobilni aplikaciji, pri ponudbah, v CRM in v poročilih požarne varnosti, so v poglavju [AI funkcije](ai-funkcije.md).

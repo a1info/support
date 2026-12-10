@@ -21,7 +21,7 @@ Optima Prevent podpira plačljivega ponudnika umetne inteligence (OpenAI, Anthro
 
 ## Vklop in nastavitev
 
-Nastavitve so dostopne samo **superadminu**.
+Nastavitve so dostopne **superadminu in administratorju**. Administrator lahko nastavitve ureja in preizkusi, celotnega ključa pa ne more razkriti; to lahko stori samo superadmin.
 
 1. Odprite **Sistem → Nastavitve → AI**.
 2. Izberite **ponudnika**. Ob izbiri se predlaga privzeti naslov API-ja.

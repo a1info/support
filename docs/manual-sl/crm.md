@@ -365,11 +365,10 @@ Upravljanje:
 | **Zaposleni** | Število zaposlenih. |
 | **Prihodek** | Letni prihodek. |
 | **Vir** | Kako ste prospekt pridobili (npr. sejem, priporočilo, splet). |
-| **Pravna podlaga** | Pravna podlaga za obdelavo oziroma komunikacijo. |
-| **Vir soglasja** | Kje in kako je bilo soglasje pridobljeno. |
-| **Datum soglasja** | Datum pridobitve soglasja. |
 | **Status** | Trenutna faza obdelave. |
 | **Opomba** | Interna opomba. |
+
+**Pravna podlaga**, **Vir soglasja** in **Datum soglasja** niso prikazani v obrazcu; obstoječe vrednosti ostanejo shranjene. Pri vnosu **Tip** in **Segment** se sproti ponudijo obstoječe vrednosti; lahko vnesete tudi novo. Tip **direct ehs** označuje neposredne EHS kontaktne naslove; splošni naslovi ostanejo tipa **prospekt**.
 
 !!! warning "En primarni e-poštni naslov"
     Vsak prospekt ima en primarni e-poštni naslov. Za več oseb ali naslovov istega podjetja uporabite kontakte stranke, ko je podjetje v šifrantu strank, oziroma ločene zapise. Več naslovov v enem polju (npr. `info@podjetje.si; direktor@podjetje.si`) ni podprtih; tak naslov je neveljaven. Pri prospektu odjava enega naslova označi celoten prospekt kot **Odjavljen**.
@@ -456,17 +455,20 @@ Pri obeh virih:
 |--------|------|
 | **Poštne številke (predpone)** | Na primer `1000, 2000`; prazno pomeni vse. |
 | **SKD predpone** | Na primer `58., 49.`; prazno pomeni vse. |
+| **Samo s telefonom** | Vključi le prejemnike z vpisanim telefonom. |
 
 Pri viru **Prospekti** so na voljo še:
 
 | Filter | Opis |
 |--------|------|
-| **Samo s telefonom** | Vključi le prospekte z vpisanim telefonom. |
-| **Segmenti** | Seznam segmentov, ločen z vejico. |
+| **Segmenti** | Izbirnik obstoječih segmentov. Prazno pomeni vse; za več izbir držite Ctrl/Cmd. |
+| **Tipi** | Izbirnik obstoječih tipov (npr. `prospekt`, `direct ehs`). Prazno pomeni vse. |
 | **Prioritete** | Seznam prioritet, ločen z vejico. |
 | **Regije** | Seznam regij, ločen z vejico. |
 | **Zaposleni od / do** | Spodnja in zgornja meja števila zaposlenih. |
 | **Prihodek od / do** | Spodnja in zgornja meja letnega prihodka. |
+
+Filtri veljajo samo za izbran vir občinstva; ob preklopu vira se neuporabljeni filtri ne upoštevajo.
 
 !!! warning "Vsaj en filter občinstva"
     Kampanje ni mogoče shraniti ali nadaljevati brez vsaj enega filtra občinstva. Prazno občinstvo je zavrnjeno, da se kampanja ne bi pomotoma poslala vsem v občinstvu.
@@ -520,6 +522,8 @@ Po uspešnem preflightu lahko **administrator ali superadmin** klikne **Odobri p
 - Pošiljanje poteka v paketih; dnevna omejitev kampanje in poštnega računa se upošteva skupaj. Ob doseženi omejitvi gumb prikaže opozorilo in ne odpošlje ničesar.
 - Med pošiljanjem je na voljo **Pavza**. Zaustavljena kampanja se ne nadaljuje samodejno; kliknite **Nadaljuj pošiljanje**, nato znova **Pošlji paket**. Paket, ki je takrat že v izvajanju, se lahko dokonča.
 - Ko ni več prejemnikov v čakanju ali z napako, sistem kampanjo zaključi. Prejemnike z napako najprej vrnite v čakalno vrsto s **Ponovno v čakalno vrsto**.
+- **Pošlji paket** pošlje samo prejemnike s statusom **V čakanju**. Prejemniki s statusom **Poslano** se ne pošljejo ponovno.
+- Če izbrane prejemnike ročno vrnete v čakalno vrsto s **Ponovno v čakalno vrsto**, se ti znova uvrstijo in jih **Pošlji paket** pošlje; to je namerno ponovno pošiljanje.
 - Če je kampanja **Zaključena**, ima pa prejemnike znova v čakalni vrsti, jo **Pošlji paket** ponovno odpre.
 - Brez aktivnega SMTP računa se kampanja ne pošlje, tudi če je odobrena.
 
