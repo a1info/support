@@ -126,7 +126,18 @@ Aplikacija prepozna:
 - **gasilni aparat** – odpre kartico aparata, zadnji pregled in zgodovino pregledov,
 - **zaposlenega** – odpre kartico zaposlenega z osnovnimi podatki in usposabljanji.
 
-Če kamera ni na voljo ali koda ni zaznana, uporabite polje **Ročni vnos kode**. Vanj prilepite celotno vsebino QR kode ali povezavo, ki jo vsebuje QR koda.
+Skener prebere vsako kodo enkrat. Ko je koda zaznana, jo odmaknite iz vidnega polja, preden skenirate naslednjo.
+
+Če kamera ni na voljo, jo zavrne ali koda ni zaznana:
+
+1. Kliknite **Skeniraj s fotografijo** in fotografirajte QR kodo. Aplikacija kodo prebere s fotografije, zato ta način deluje tudi takrat, ko neposreden dostop do kamere ni dovoljen.
+2. Če tudi to ne uspe, uporabite polje **Ročni vnos kode**. Vanj prilepite celotno vsebino QR kode ali povezavo, ki jo vsebuje QR koda.
+
+!!! note "Sporočila o kameri"
+    - *Dostop do kamere je zavrnjen* – v Chromu odprite ključavnico ob naslovu → **Dovoljenja** → **Kamera** → **Dovoli** in znova naložite aplikacijo.
+    - *Kamera je v uporabi v drugi aplikaciji* – zaprite aplikacijo, ki uporablja kamero, in poskusite znova.
+    - *Kamera prek HTTP ni dovoljena* – odprite aplikacijo prek povezave **HTTPS**.
+    - *Kamera ni najdena* – uporabite **Skeniraj s fotografijo** ali ročni vnos.
 
 !!! info "Gasilni aparati v mobilnem vmesniku"
     QR koda gasilnega aparata odpre kartico aparata, zadnji pregled in zgodovino pregledov. Za ogled kartice in zgodovine potrebujete dovoljenje **view_vpp**; za vnos novega pregleda potrebujete **manage_vpp**.
@@ -140,7 +151,7 @@ Na seznamu **Delovna oprema** je zavihek **Zadnji pregledi**. Prikazuje zadnje p
 Za nov pregled:
 
 1. Kliknite **Dodaj pregled**.
-2. Preverite datum pregleda in vnesite veljavnost v mesecih.
+2. Preverite datum pregleda in izberite veljavnost s seznama (**12**, **24** ali **36 mesecev**).
 3. Izberite rezultat **Ustrezno** ali **Neustrezno**.
 4. Po potrebi dopolnite lokacijo, uporabnika, naslov in opombe.
 5. Izpolnite dinamične kontrolne postavke, če so za opremo nastavljene.
@@ -150,7 +161,7 @@ Za nov pregled:
 Po uspešnem shranjevanju se prikaže potrditev, pregled se zabeleži v centralno bazo. Če shranjevanje ne uspe, preverite internetno povezavo in poskusite znova. Za ogled kartice in vnos pregleda opreme potrebujete dovoljenje **view_mdeviceobj** ali **manage_mdeviceobj**; za urejanje in dodajanje nove opreme je potrebno **manage_mdeviceobj**.
 
 !!! tip "Kontrolne postavke"
-    Kontrolne postavke se preberejo iz šablone, nastavljene v spletnem sistemu. Vsako točko označite posebej. Če šablona ni prikazana, osvežite stran in preverite, ali je oprema pravilno povezana s šablono.
+    Razdelek **Podroben pregled** je privzeto sklopljen; odprete ga s puščico ob naslovu. Kontrolne postavke se preberejo iz šablone, nastavljene v spletnem sistemu. Vsako točko označite posebej. Če šablona ni prikazana, osvežite stran in preverite, ali je oprema pravilno povezana s šablono.
 
 ### 4.4. Požarna varnost – objekti in oprema
 
@@ -194,17 +205,21 @@ Pri prvem pregledu novega gasilnika je v obrazcu privzeto izbrana vrsta **Prvi p
 1. Odprite **Odpri skener** in skenirajte QR kodo gasilnega aparata. Kodo lahko vnesete tudi ročno v polje **Ročni vnos kode**.
 2. Preverite podatke o aparatu, lokacijo, zadnji pregled in zgodovino pregledov.
 3. Kliknite **Dodaj pregled**.
-4. Izberite vrsto pregleda. Pri vrsti **Tlačni preizkus** je izbira dovoljena samo za aparate CO₂.
-5. Vnesite datum, rezultat **Ustreza / Ne ustreza**, veljavnost in izvajalca.
-6. Izpolnite kontrolne postavke, če so za kategorijo aparata nastavljene.
+4. Izberite vrsto pregleda. V seznamu so najprej **periodični** (pregled), **prvi** (prodaja) in **kontrolni**, nato **tlačni preizkus** (dovoljen samo za aparate CO₂) in **polnitev gasilnika**.
+5. Vnesite datum, izberite rezultat **Ustreza / Ne ustreza** in veljavnost s seznama (**12**, **24** ali **36 mesecev**), nato izberite izvajalca.
+6. Po potrebi odprite **Podroben pregled** in izpolnite kontrolne postavke, če so za kategorijo aparata nastavljene.
 7. Kliknite **Shrani**.
 
 Po shranjevanju se odprejo podrobnosti aparata. Za zadnji ali izbrani pregled lahko uporabite:
 
 - **Natisni nalepko** – pošlje nalepko v nastavljeni tiskalnik,
-- **PDF nalepka** – prenese obstoječo PDF različico za ročno tiskanje.
+- **PDF nalepka** – odpre PDF različico za ročno tiskanje,
+- **Uredi** – odpre obstoječi pregled za popravke (samo uporabniki z dovoljenjem **manage_vpp**).
 
 Če je pregled neustrezen, sistem ne izračuna datuma veljavnosti. Neustrezen pregled obravnavajte skladno s svojim postopkom za izločitev ali popravilo aparata.
+
+!!! note "Urejanje obstoječega pregleda"
+    Gumb **Uredi** odpre izbrani pregled z vsemi vrednostmi in kontrolnimi postavkami. Po spremembi se datum veljavnosti znova izračuna, nalepka pa pri ponovnem tiskanju prikaže nove podatke. Urejanje je na voljo samo uporabnikom z dovoljenjem **manage_vpp**.
 
 !!! tip "Nalepka je vezana na pregled"
     Nalepko natisnite iz konkretnega pregleda, ne zgolj iz zadnjega zapisa. Tako se na nalepki prikažejo datum, veljavnost in vrsta pregleda, ki pripadajo izbranem pregledu.
@@ -233,7 +248,13 @@ Terensko tiskanje je predvideno za **Android + Chrome** in tiskalnike **Zebra** 
 5. Kliknite **Shrani tiskalnik**.
 6. Kliknite **Testno tiskanje** in preverite testno nalepko.
 
-Nato odprite gasilni aparat, izberite pregled in kliknite **Natisni nalepko**. Če tiskalnik ni dosegljiv, uporabite **PDF nalepka** in natisnite datoteko z druge naprave.
+Če nalepka ni pravilna, so v nastavitvah tiskalnika še trije gumbi za preverjanje:
+
+- **Kalibriraj** – tiskalnik kalibrira na kartico 55 × 75 mm.
+- **Test GFA** – natisne črn kvadratek. Če se ne natisne, tiskalnik ne prejema slik (logotip, QR koda, podpis).
+- **Test logotipa** – natisne logotip in kontrolni kvadratek. Tako ločite težavo s sliko od težave s postavitvijo na nalepki.
+
+Nato odprite gasilni aparat, izberite pregled in kliknite **Natisni nalepko**. Če tiskalnik ni dosegljiv, uporabite **PDF nalepka** – PDF se odpre v pregledovalniku na telefonu, od koder ga natisnete ali shranite.
 
 !!! warning "Tiskanje ni mišljeno za iPhone/iPad"
     Browser Print in neposredno tiskanje v mobilni PWA sta podprta na Androidu s Chromom. Na iPhonu/iPadu uporabite PDF nalepko ali spletni vmesnik.
@@ -321,7 +342,7 @@ Po uspešnem beleženju se prikaže:
 - **Prihod zabeležen** ali **Odhod zabeležen**,
 - datum in čas.
 
-Če je bila ista značka skenirana v zadnjih nekaj sekundah, sistem prikaže opozorilo o podvojenem skeniranju. Počakajte in poskusite znova.
+Skener prebere vsako značko enkrat, dokler je ne odmaknete iz vidnega polja. Če sistem prikaže opozorilo o podvojenem skeniranju, počakajte nekaj sekund in poskusite znova.
 
 ---
 
@@ -331,7 +352,7 @@ Po uspešnem beleženju se prikaže:
 |---|---|
 | Ni možnosti **Namesti aplikacijo** | Odprite povezavo v Chromu, ne v predogledu druge aplikacije. Posodobite Chrome in poskusite znova. Uporabite lahko **Dodaj na začetni zaslon**. |
 | Aplikacija se odpre z naslovno vrstico | Aplikacija je odprta kot zavihek in ne kot nameščena PWA. Ponovno jo namestite ali odprite z ikone na začetnem zaslonu. |
-| Kamera ne dela | V nastavitvah Chroma za to spletno mesto dovolite dostop do kamere. Preverite, ali druga aplikacija ne uporablja kamere. |
+| Kamera ne dela | V Chromu ob naslovu odprite ključavnico → **Dovoljenja** → **Kamera** → **Dovoli**. Zaprite aplikacijo, ki uporablja kamero. Če ne pomaga, uporabite **Skeniraj s fotografijo** ali **Ročni vnos kode**. |
 | NFC ne dela | Uporabite Android + Chrome, vklopite NFC in preverite, ali naprava podpira NFC. Na iPhonu uporabite QR ali ročni vnos. |
 | Prijava ne uspe | Preverite točen naslov namestitve, uporabniško ime in geslo ter pravice računa. |
 | V Požarni varnosti ni objektov | Preverite, da je izbrana prava stranka, in da imate dovoljenje **view_vpp**. |
@@ -345,6 +366,8 @@ Po uspešnem beleženju se prikaže:
 | Nalepka je prazna ali odrezana | Preverite, da je v tiskalniku nameščena kartica **55 × 75 mm**, da je izbrana prava ločljivost (za ZD621 12D **300 dpi**) in da je tiskalnik kalibriran. Vsebina ima 3 mm varnostnega odmika od roba. |
 | Šumniki se ne natisnejo | Preverite nastavitve znakovnega nabora na tiskalniku. Če tiskalnik ne podpira znakov č, š in ž, uporabite **PDF nalepko** ali se obrnite na podporo za nastavitev slikovnega izpisa. |
 | Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Požarna varnost → Tiskalnik** in zaženite **Testno tiskanje**. |
+| **PDF nalepka** prikaže kodo ali prazno stran | Zaprite in znova odprite PWA, da se naloži nova različica. Če se prikaže koda, je odprta stara različica aplikacije. |
+| Na nalepki manjka logotip | V **Požarna varnost → Tiskalnik** kliknite **Test logotipa**. Če se logotip natisne, je težava v postavitvi; če se ne, kliknite **Test GFA** in preverite povezavo s tiskalnikom. |
 
 !!! tip "Namestitev na skupno napravo"
     Na skupni ali javni napravi se po končanem delu vedno odjavite. Ne puščajte odprte seje in ne shranjujte prijavnih QR kod na javno dostopnem mestu.
@@ -367,11 +390,14 @@ Po uspešnem beleženju se prikaže:
 
 Ko je AI omogočen, se v obrazcih **Nov gasilnik**, **Pregled gasilnika** in **Nova oprema** prikaže kartica **Skeniraj nalepko**.
 
-1. Fotografirajte nalepko, tipsko ploščico ali pregledni list.
+1. Kliknite **Fotografiraj** in fotografirajte nalepko, tipsko ploščico ali pregledni list. Če je fotografija že v galeriji, kliknite **Izberi fotografijo**.
 2. Kliknite **Preberi podatke** oziroma **Preberi pregled**.
 3. Preverite predlagane vrednosti in jih po potrebi popravite.
 
-Pri novem gasilniku in opremi se dopolnijo samo prazna polja. Pri pregledu gasilnika se datum in rezultat prepišeta s preglednega lista. Fotografija se ne shrani; pošlje se ponudniku AI samo za branje. Skeniranje je omejeno na 20 poskusov na posamezno vrsto skeniranja na uporabnika na uro.
+!!! tip "Kamera v brskalniku ni dovoljena?"
+    Gumb **Fotografiraj** odpre kamero telefona neposredno in deluje tudi takrat, ko spletna stran nima dovoljenja za neposreden dostop do kamere.
+
+Pri novem gasilniku in opremi se dopolnijo samo prazna polja. Pri pregledu gasilnika se datum in rezultat prepišeta s preglednega lista. Če prepoznani model ni v šifrantu, se proizvajalec in model shranita kot besedilo; novega modela v šifrant sistem ne doda samodejno. Fotografija se ne shrani; pošlje se ponudniku AI samo za branje. Skeniranje je omejeno na 20 poskusov na posamezno vrsto skeniranja na uporabnika na uro.
 
 Podrobnosti: [AI funkcije](manual-sl/ai-funkcije.md).
 

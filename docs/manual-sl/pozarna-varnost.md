@@ -356,10 +356,11 @@ Nalepka se vedno nanaša na posamezen pregled. V spletnem vmesniku jo prenesete 
 
 - velikost nalepke je **55 × 75 mm** (kartica 55 × 75 mm); tisk je omejen na notranje polje z **3 mm odmika** od roba,
 - nalepka vsebuje QR kodo, podatke o gasilniku, datum pregleda in datum veljavnosti,
+- na nalepki sta tudi logotip podjetja in podpis serviserja, če je ta vpisan,
 - QR koda vodi v mobilno evidence; za ogled sta potrebna prijava in dovoljenje **view_vpp**,
 - stare nalepke z javno ROA povezavo niso več podprte; nadomestite jih z novimi,
 - v mobilni aplikaciji izberite konkreten pregled in kliknite **Natisni nalepko**,
-- če tiskalnik ni dosegljiv, uporabite **PDF nalepka** in jo natisnite z druge naprave.
+- če tiskalnik ni dosegljiv, uporabite **PDF nalepka** – PDF se odpre v pregledovalniku na telefonu, od koder ga natisnete ali shranite.
 
 Podrobna navodila za pripravo tiskalnika so v [priročniku za mobilno aplikacijo](../manual-mobile-sl.md).
 
