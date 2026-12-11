@@ -205,7 +205,7 @@ Pri prvem pregledu novega gasilnika je v obrazcu privzeto izbrana vrsta **Prvi p
 1. Odprite **Odpri skener** in skenirajte QR kodo gasilnega aparata. Kodo lahko vnesete tudi ročno v polje **Ročni vnos kode**.
 2. Preverite podatke o aparatu, lokacijo, zadnji pregled in zgodovino pregledov.
 3. Kliknite **Dodaj pregled**.
-4. Izberite vrsto pregleda. V seznamu so najprej **periodični** (pregled), **prvi** (prodaja) in **kontrolni**, nato **tlačni preizkus** (dovoljen samo za aparate CO₂) in **polnitev gasilnika**.
+4. Izberite vrsto pregleda. Vrstni red določa polje **Zap.št.** v šifrantu **Tipi pregledov** (Seznami → Tipi pregledov); privzeto so najprej **periodični** (pregled), **prvi** (prodaja) in **kontrolni**, nato **tlačni preizkus** (dovoljen le za aparate CO₂) in **polnitev gasilnika**.
 5. Vnesite datum, izberite rezultat **Ustreza / Ne ustreza** in veljavnost s seznama (**12**, **24** ali **36 mesecev**), nato izberite izvajalca.
 6. Po potrebi odprite **Podroben pregled** in izpolnite kontrolne postavke, če so za kategorijo aparata nastavljene.
 7. Kliknite **Shrani**.
