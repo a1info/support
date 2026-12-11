@@ -52,6 +52,9 @@ Tipi tečajev so šifranti, ki določajo, kako se usposabljanja kategorizirajo i
 | **Poslovna enota** | PE znotraj stranke. |
 | **Datum začetka** | Datum izvedbe usposabljanja. |
 
+!!! info "Fizične osebe"
+    Za usposabljanje fizične osebe izberite stranko **Fizična oseba** in **lokacijo te osebe**. Če izberete glavno lokacijo skupne evidence, bodo v seznamu udeležencev vse fizične osebe. Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
+
 ### Neobvezna polja
 
 | Polje | Opis |

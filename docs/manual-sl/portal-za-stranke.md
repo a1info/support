@@ -26,6 +26,9 @@ Za dodajanje novega dostopa kliknite **Dodaj uporabnika** in izpolnite naslednje
 | **Stranka** | Izbira matične stranke iz šifranta, do katere bo imel uporabnik dostop. |
 | **Poslovna enota (opcijsko)** | Če želite uporabniku omejiti dostop **samo na določeno lokacijo** (poslovno enoto) znotraj podjetja. Če pustite »Vse«, bo videl podatke celotnega podjetja. |
 
+!!! warning "Fizične osebe in skupna evidenca"
+    Pri skupni evidenci **Fizična oseba** izbira poslovne enote še ne omejuje vseh portalnih pogledov. Preden ustvarite portalnega uporabnika za fizično osebo, se posvetujte s podporo. Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
+
 ### Upravljanje pravic in pooblastil
 
 Vsakemu uporabniku stranke lahko natančno določite, katere module lahko **vidi (Ogled)** in katere lahko **ureja (Urejanje)**.

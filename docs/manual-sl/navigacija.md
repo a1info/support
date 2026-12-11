@@ -23,6 +23,9 @@ Izbirnik aktivne stranke določa kontekst za vse vnose in prikaze podatkov v apl
 
 Če aktivna stranka **ni izbrana**, sistem praviloma prikazuje zbirne sezname vseh strank. Tak pogled je uporaben za globalne preglede in analitiko, ne pa za operativne vnose.
 
+!!! info "Fizične osebe in stanovanjske stavbe"
+    V izbirniku aktivne stranke sta tudi skupni evidenci **Fizična oseba** in **Stanovanjske stavbe**. Izberite ju, ko delate s posameznikom oziroma stanovanjsko stavbo, ki nista stranki-podjetji. Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
+
 !!! tip "Nastavite aktivno stranko pred delom"
     Pred pričetkom vnosa ali pregledovanja podatkov vedno preverite, ali je v izbirniku aktivna prava stranka. S tem se izognete napačnim vnosom ali pregledovanju napačnih podatkov.
 

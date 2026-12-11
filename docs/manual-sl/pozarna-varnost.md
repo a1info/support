@@ -40,6 +40,29 @@ Vsaka stranka ima lahko enega ali več objektov požarne varnosti. Vsak objekt j
 
 Kliknite gumb **Dodaj objekt** na seznamu objektov.
 
+### Dodajanje stanovanjske stavbe
+
+Če objekt ni povezan s stranko-podjetjem, ampak gre za stanovanjsko stavbo, uporabite gumb **Nova stanovanjska stavba** na **desni strani** seznama objektov.
+
+| Gumb | Namen |
+|---|---|
+| **+ / Dodaj objekt** | Doda objekt k trenutno izbrani stranki. |
+| **Nova stanovanjska stavba** | Odpre obrazec s skupno evidenco **Stanovanjske stavbe** in pripravljeno novo lokacijo. |
+
+Postopek:
+
+1. Kliknite **Nova stanovanjska stavba**.
+2. Izpolnite podatke o objektu (naziv, stopnja ogroženosti, površina, etaže, kataster itd.).
+3. V razdelku **Lokacija** izberite **Novo lokacijo** ali **Obstoječo lokacijo**.
+4. Pri novi lokaciji se naziv predlaga iz naslova; vnesite naslov, PŠ in mesto.
+5. Shranite in objektu dodajte gasilnike, hidrante ter preglede.
+
+!!! info "Lastnik in najemnik"
+    Pri stanovanjskih stavbah se polji **Lastnik objekta** in **Uporabnik / najemnik** ne prikazujeta. Stavba je lokacija oziroma objekt, ne stranka.
+    Če ima stavba upravnika ali lastnika, ki je že stranka v sistemu, uporabite običajni postopek **Dodaj objekt** z izbiro te stranke.
+
+Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
+
 ### Polja pri vnosu objekta
 
 | Polje | Opis |

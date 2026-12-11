@@ -2,7 +2,13 @@
 
 ## Stranke
 
-Stranke so **naročniki in prejemniki storitev** matične družbe. V sistemu OP5 vsaka stranka predstavlja pravni subjekt, za katerega se vodijo evidenca zaposlenih, delovne opreme, usposabljanj, pregledov in ostala dokumentacija s področja EHS.
+Stranke so **naročniki in prejemniki storitev** matične družbe. V sistemu OP5 stranka praviloma predstavlja pravni subjekt, za katerega se vodijo evidenca zaposlenih, delovne opreme, usposabljanj, pregledov in ostala dokumentacija s področja EHS.
+
+Fizične osebe in stanovanjske stavbe, ki niso stranke-podjetja, se vodijo v ločenih skupnih evidencah. Za njih ne ustvarjajte nove stranke.
+
+!!! info "Fizične osebe in stanovanjske stavbe"
+    Za posameznike uporabite skupno evidenco **Fizična oseba**, za stanovanjske stavbe brez stranke pa **Stanovanjske stavbe**.
+    Postopka sta opisana v poglavju [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
 
 Vsaka stranka in njene poslovne enote lahko vsebujeta:
 

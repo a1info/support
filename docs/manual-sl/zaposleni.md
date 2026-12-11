@@ -90,6 +90,28 @@ Sistem OP5 **samodejno preverja podvojene zapise** na podlagi kombinacije ime + 
 !!! warning "Duplikati"
     Kljub avtomatskemu preverjanju pred vnosom sami preverite, ali zaposleni že obstaja v sistemu — zlasti pri strankah z večjim številom zaposlenih ali pri ponovnem uvajanju.
 
+### Dodajanje fizične osebe (brez stranke-podjetja)
+
+Če oseba ni zaposlena pri stranki-podjetju, je ne dodajajte pod obstoječo stranko. Uporabite gumb **Nova fizična oseba** na **desni strani** seznama zaposlenih.
+
+| Gumb | Namen |
+|---|---|
+| **+** | Doda zaposlenega k trenutno izbrani stranki. |
+| **Nova fizična oseba** | Odpre obrazec s stranko **Fizična oseba** in pripravljeno novo lokacijo. |
+
+Postopek:
+
+1. Kliknite **Nova fizična oseba**.
+2. Vnesite ime, priimek in po želji datum rojstva, EMŠO, e-pošto, telefon, naslov, PŠ in mesto.
+3. V razdelku **Lokacija** izberite **Obstoječo lokacijo** ali **Novo lokacijo**.
+4. Pri novi lokaciji se naziv predlaga iz naslova; vnesite še naslov, PŠ in mesto.
+5. Shranite. Odpre se kartoteka fizične osebe.
+
+!!! tip "Skupna lokacija"
+    Več fizičnih oseb na istem naslovu lahko uporablja isto lokacijo. Če pri drugi osebi vnesete isti naslov, sistem obstoječo lokacijo ponovno uporabi.
+
+Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
+
 ---
 
 ## Upravljanje zaposlenih
