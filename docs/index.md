@@ -6,6 +6,7 @@
   <div class="op-cta">
     <a class="md-button" href="#podpora">Potrebujem podporo</a>
     <a class="md-button md-button--primary" href="manual-sl/prijava/">Spletni priročnik</a>
+    <a class="md-button" href="manual-sl/ai-funkcije.md">AI funkcije</a>
     <a class="md-button" href="manual-mobile-sl/">Mobilna aplikacija (PWA)</a>
     <a class="md-button" href="manual-api/">API in integracije</a>
   </div>
@@ -25,8 +26,34 @@ Sistem omogoča celovito in enostavno vodenje procesov ter popoln nadzor nad kom
 - Poenostavi komunikacijo med deležniki.
 - Poveže spletno in mobilno delo, portale ter zunanje sisteme.
 - Podpira dokumentni tok, obveščanje in poslovne procese.
+- Vključuje neobveznega AI pomočnika za povzetke, branje nalepk, pogovor z dokumenti in odgovore o zakonodaji.
 
 Dokumentacija pokriva spletni sistem, mobilno aplikacijo (PWA), portale za stranke in zdravnike, dokumentni tok, CRM/ERP ter API in integracije. Navodila za vsakodnevno delo, administracijo in povezane sisteme so zbrana na enem mestu.
+
+## AI v Optimi
+
+AI je vgrajen v vsakodnevno delo in ga lahko skrbnik vklopi ali izklopi v sistemskih nastavitvah. Uporablja vašega ponudnika in vaš API ključ, ločena modela pa sta predvidena za besedilo in slike.
+
+<div class="op-grid">
+  <div class="op-card">
+    <h3><a href="manual-sl/ai-funkcije.md">AI pomočnik</a></h3>
+    <p>Dnevni povzetek, predlogi besedil in odgovori o trenutnem zapisu ali aplikaciji.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-sl/ai-funkcije.md">Pogovor z dokumenti</a></h3>
+    <p>Naložite PDF, DOCX ali TXT in vprašajte po vsebini; odgovori citirajo stran.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-sl/ai-funkcije.md">Zakonodaja</a></h3>
+    <p>Kratek AI odgovor o slovenskem predpisu ali postopku z jasno oznako, da ni uradni vir.</p>
+  </div>
+  <div class="op-card">
+    <h3><a href="manual-mobile-sl/">Branje nalepk</a></h3>
+    <p>Fotografirajte nalepko gasilnika ali tipsko ploščico opreme; AI predlaga podatke za potrditev.</p>
+  </div>
+</div>
+
+[Preglejte celotne AI funkcije](manual-sl/ai-funkcije.md){ .md-button .md-button--primary }
 
 ## Arhitektura sistema
 

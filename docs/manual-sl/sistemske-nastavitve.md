@@ -293,6 +293,8 @@ V seznamu so samo števci, ki jih moduli dejansko uporabljajo. Opuščeni števc
 
 AI funkcije so neobvezne. Omogoči jih superadmin ali administrator v zavihku **AI**; ko AI ni omogočen, se v aplikaciji ne prikažejo gumbi ali kartice z oznako AI.
 
-V zavihku nastavite ponudnika, model in API ključ ter preverite povezavo. Gumb **Preveri povezavo** pošlje kratko testno sporočilo in preveri, ali model vrne besedilo. Za Gemini uporabite stabilen model, na primer `gemini-flash-lite-latest`; za skeniranje nalepk izberite model, ki podpira slike. Administrator lahko nastavitve ureja; celoten ključ lahko razkrije samo superadmin.
+V zavihku nastavite ponudnika, model za besedilo, neobvezni model za slike in API ključ ter preverite povezavo. Gumb **Preveri povezavo** pošlje kratko testno sporočilo in preveri, ali model vrne besedilo. Za Gemini uporabite stabilen model, na primer `gemini-flash-lite-latest`; za skeniranje nalepk izberite model, ki podpira slike. Administrator lahko nastavitve ureja; celoten ključ lahko razkrije samo superadmin.
 
-Podrobna navodila, vključno z uporabo na nadzorni plošči, v mobilni aplikaciji, pri ponudbah, v CRM in v poročilih požarne varnosti, so v poglavju [AI funkcije](ai-funkcije.md).
+AI pomočnik omogoča tudi pogovor o naloženem dokumentu (PDF, DOCX ali TXT do 20 MB) s citati strani in način **Zakonodaja** za kratke AI odgovore o slovenski zakonodaji in postopkih. Podrobnosti so v poglavju [AI funkcije](ai-funkcije.md).
+
+Podrobna navodila, vključno z uporabo na nadzorni plošči, v mobilni aplikaciji, pri ponudbah, v CRM, v poročilih požarne varnosti, pri dokumentih in pravnih AI odgovorih, so v poglavju [AI funkcije](ai-funkcije.md).
