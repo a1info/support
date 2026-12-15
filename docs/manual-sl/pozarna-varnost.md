@@ -1,5 +1,14 @@
 # Požarna varnost
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – požarna varnost</strong>
+    <span>Trgovina AAB Kranj: nastavitve objekta in pregled evidenc · 5:14</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=7Nd3ARDi_3Q" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Modul **Požarna varnost** omogoča celovito vodenje evidenc požarne varnosti v skladu z načrtom požarne varnosti posameznega objekta.
 
 !!! tip "Samodejno shranjevanje"

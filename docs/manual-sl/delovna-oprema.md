@@ -1,5 +1,14 @@
 # Delovna oprema
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – delovna oprema</strong>
+    <span>Evidenca opreme, pregledi, zapisniki in QR kode · 6:58</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=s827ArQUgWE" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Modul Delovna oprema zagotavlja celovito evidenco strojev, naprav in orodij ter sledenje pregledom in certifikatom. Vključuje digitalni dostop prek QR kod za terensko delo.
 
 ---

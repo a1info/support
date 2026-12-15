@@ -1,5 +1,14 @@
 # Usposabljanje
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – usposabljanje</strong>
+    <span>Celoten cikel usposabljanj, udeleženci, zapisniki in e-testi · 7:00</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=pkPCkGsBrlI" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Modul Usposabljanje pokriva celoten cikel izobraževanja in usposabljanj zaposlenih: od načrtovanja in izvedbe do dokumentiranja in elektronskega preverjanja znanja.
 
 ---

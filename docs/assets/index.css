@@ -166,6 +166,63 @@
   }
 }
 
+/* Video vodnik */
+.op-video {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem 1rem;
+  margin: 1.25rem 0 1.75rem;
+  padding: 0.9rem 1.1rem;
+  background: var(--md-default-bg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-left: 4px solid var(--md-primary-fg-color);
+  border-radius: 0.65rem;
+  box-shadow: var(--md-shadow-z1);
+}
+
+.op-video__label {
+  font-size: 0.68rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--md-primary-fg-color);
+  white-space: nowrap;
+}
+
+.op-video__body {
+  display: flex;
+  flex: 1 1 18rem;
+  flex-direction: column;
+  gap: 0.1rem;
+  line-height: 1.35;
+}
+
+.op-video__body strong {
+  font-size: 0.95rem;
+}
+
+.op-video__body span {
+  font-size: 0.8rem;
+  color: var(--md-default-fg-color--light);
+}
+
+.op-video .md-button {
+  margin: 0;
+  white-space: nowrap;
+}
+
+@media screen and (max-width: 44em) {
+  .op-video {
+    align-items: flex-start;
+  }
+
+  .op-video .md-button {
+    width: 100%;
+    text-align: center;
+  }
+}
+
 /* Pomožni razredi */
 .text-center { text-align: center; }
 .mt-2 { margin-top: 2rem; }

@@ -4,6 +4,15 @@
 
 V tem razdelku upravljate osnovne podatke podjetja, aktivacijo modulov, nastavitve za pošiljanje e‑pošte in e‑poštne predloge, nadgradnjo sistema in digitalno podpisovanje dokumentov.
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – nastavitve sistema</strong>
+    <span>Predstavitev sistemskih nastavitev po zavihkih · 3:09</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=eVbxF2XpZ9I" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 ---
 
 ## Podjetje (Company)
@@ -31,6 +40,15 @@ V tem razdelku upravljate osnovne podatke podjetja, aktivacijo modulov, nastavit
 - **Logotip** – naloži se slikovna datoteka (PNG/JPG); prikaže se v poročilih in na prijavnem zaslonu aplikacije.
 - **Elektronski podpis** – slikovna datoteka podpisa odgovorne osebe; prikaže se na dokumentih in nalepkah. To ni isto kot digitalni podpis.
 - **Digitalni podpis** – v sistemu je na voljo samodejno digitalno podpisovanje PDF dokumentov z osebnim digitalnim certifikatom. Certifikat je shranjen v datoteki s končnico `.p12` (običajno SIGENCA), ki je zaščitena z geslom; `.p12` označuje le obliko datoteke, v kateri je certifikat shranjen. Nastavi se v **Nastavitve → Potrdila / Akreditacije**.
+
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – digitalno podpisovanje in akreditacije</strong>
+    <span>Nastavitev digitalnega podpisa, potrdil in akreditacij · 3:11</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=XrPHFFFbCVo" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
 
 ### Poslovne enote (Business Units)
 

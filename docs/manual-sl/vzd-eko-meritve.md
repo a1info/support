@@ -1,5 +1,14 @@
 # VZD / EKO meritve
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – meritve delovnega okolja</strong>
+    <span>Meritve delovnega okolja in okoljevarstvene meritve · 4:51</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=a6VzSROJTEo" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 ## Pregled modula
 
 Modul **EKO meritve** omogoča evidentiranje in upravljanje meritev delovnega okolja ter okoljevarstvenih meritev. Rezultati meritev so podlaga za oceno tveganja.
@@ -138,6 +147,15 @@ Skupino lahko pozneje uredimo ali izbrišemo. Ob brisanju skupine se merilna mes
 | **Uo Min** | Minimalna dovoljena vrednost Uo |
 
 ### Toplotno udobje: PMV in PPD
+
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent — Meritve delovnega okolja: PMV in PPD</strong>
+    <span>Kratek pregled izračuna PMV in PPD · 0:49</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=sfM-LjMn68U" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
 
 Pri meritvah delovnega okolja sistem iz vnesenih vrednosti samodejno izračuna kazalnika toplotnega udobja:
 

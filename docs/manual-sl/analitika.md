@@ -1,5 +1,14 @@
 # Analitika
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – analitika</strong>
+    <span>Periodika, pregled realizacije in poročila · 6:07</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=Nrotno3O0BU" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Modul **Analitika** omogoča celovit pregled in analizo podatkov o veljavnostih, realizaciji opravljenih aktivnosti, izdanih dokumentih ter pripravo poročil za stranke.
 
 ---

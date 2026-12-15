@@ -1,5 +1,14 @@
 # Vmesnik in prijava
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – vmesnik</strong>
+    <span>Prijava in osnovni uporabniški vmesnik aplikacije · 7:19</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=xWz5j94Ju-I" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 ## Vmesnik sistema
 
 Uporabniški vmesnik aplikacije Optima Prevent je **odziven (responsiven)** in se prilagaja različnim velikostim zaslonov, vključno z mobilnimi napravami in tablicami. Ker aplikacija prikazuje veliko količino podatkov hkrati – tabele, filtre, obrazce in grafe – je za **polno funkcionalnost priporočena minimalna ločljivost zaslona 1024 × 768 točk** ali več.

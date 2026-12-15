@@ -12,6 +12,15 @@
   </div>
 </div>
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – koncept</strong>
+    <span>Kratek pregled koncepta in glavnih področij sistema · 3:31</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=BakNLnqJTvk" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 ## Kaj je Optima Prevent
 
 Optima Prevent je celovit sistem za EHS in HRM, ki je posebej prilagojen slovenski zakonodaji in mednarodnim standardom. Namenjen je organizacijam in strokovnim službam, ki se ukvarjajo z varnostjo in zdravjem pri delu (VZD), požarno varnostjo (PV), upravljanjem kadrov (HR) in varstvom okolja.

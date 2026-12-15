@@ -1,5 +1,14 @@
 # Ocene telesnih obremenitev (RASSL)
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent — Ocene telesnih obremenitev (RASSL)</strong>
+    <span>Kratek pregled ocenjevanja telesnih obremenitev · 0:51</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=BHEFvSAJBIc" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Ocena poteka po **šestih kategorijah** telesnih obremenitev. Za vsako kategorijo se izvede **presejalni test (B)**, po potrebi pa še podrobna **ocena MKK (C)**.
 
 !!! tip "Samodejno shranjevanje"

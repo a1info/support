@@ -1,5 +1,14 @@
 # Uporabniki
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – uporabniki</strong>
+    <span>Uporabniki, skupine in pravice · 2:16</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=xcGrFpBlvc4" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Sistem loči med **sistemskimi uporabniki** (zaposleni matične družbe) in **uporabniki strank** (zunanje stranke z dostopom do B2B portala). Oba tipa sta popolnoma neodvisna in imata ločene prijavne strani ter nabore pravic.
 
 Za ustvarjanje uporabnikov strank, portalne pravice in prijavo v B2B portal glejte poglavje [Portal za stranke](portal-za-stranke.md).

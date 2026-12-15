@@ -1,5 +1,14 @@
 # Ocene tveganj
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent — Ocene tveganj: AUVA in trije obsegi ocene</strong>
+    <span>Metoda AUVA in obsegi ocene: TDM, delovno mesto in opravilo · 1:00</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=LuhAeUUroc0" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Ocena tveganja je **osrednji dokument varnostnih politik stranke** in mora biti pripravljena **pisno** (ZVZD-1, 17. člen). Nanjo se navezujejo usposabljanja, meritve delovnega okolja, osebna varovalna oprema, zdravniški pregledi, evidence nevarnih snovi in pregledi delovne opreme.
 
 Sistem omogoča pripravo ocen z uporabo **prilagodljive dinamične matrike**, katere formulo nastavi skrbnik v konfiguraciji modula.

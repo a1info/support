@@ -1,5 +1,14 @@
 # Urejanje predlog (dokumenti, obrazci in e-pošta)
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent – urejanje predlog</strong>
+    <span>Predloge DOCX, PDF, FORMS in e-poštne predloge · 6:10</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=0M2EXHqIRU4" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 ## Pregled
 
 Sistem Optima Prevent ima vse predloge na enem mestu (**Sistem → Predloge**). Štiri vrste predlog skupaj tvorijo enoten sistem dokumentov, obrazcev in e-pošte:

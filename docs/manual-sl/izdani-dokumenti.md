@@ -1,5 +1,14 @@
 # Izdani dokumenti in različice
 
+<div class="op-video">
+  <div class="op-video__label">Video vodnik</div>
+  <div class="op-video__body">
+    <strong>Optima Prevent — Izdani dokumenti in različice</strong>
+    <span>Arhiv dokumentov, različice in vidnost za stranko · 0:27</span>
+  </div>
+  <a class="md-button md-button--primary" href="https://www.youtube.com/watch?v=vmWFudVFP8A" target="_blank" rel="noopener">Predvajaj video</a>
+</div>
+
 Stran **Izdani dokumenti** je osrednji arhiv vseh dokumentov, ki jih sistem ustvari iz zapisnikov, meritev, ponudb, pogodb in drugih evidence. Prikazuje datoteke, njihove različice, status potrditve in vidnost za stranko.
 
 !!! info "Kratek povzetek"
