@@ -3,9 +3,17 @@
 Ta stran združuje vse skupne (generične) spremenljivke in spremenljivke po tipih poročil/predlog, kot jih uporabljajo kontrolerji in podloge v sistemu Optima Prevent.
 
 Oznake:
-- Posamezne (single): enovrednostne spremenljivke.
-- Tabele (rows): vrstične spremenljivke za uporabo z `cloneRow('...')`.
-- Bloki (clone): ponavljajoči se odseki med `${block}` in `${/block}` (lahko vsebujejo tudi tabelarne spremenljivke).
+- **Single** (posamezne): enovrednostne spremenljivke – vsaka se zamenja z enim podatkom.
+- **Table** (rows): vrstične spremenljivke za uporabo z `cloneRow('...')` – sistem ponovi vrstico tabele za vsak zapis.
+- **Clone** (bloki): ponavljajoči se odseki med `${block}` in `${/block}` – lahko vsebujejo tudi single in table spremenljivke.
+
+**Primer iz predloge `del gen` (`devi-8punxe.docx`):**
+
+- Single: `${cName}`, `${dateRep}`, `${uName}`
+- Table: `${rowInstName}`, `${rowInstCert}` (merilniki) ter `${lstChkName}`, `${lstChkResult}`, `${lstChkValue}`, `${lstChkSist}` (preizkusi)
+- Clone: `${cloneDevLst0}` … `${/cloneDevLst0}` (opis vsake opreme) in `${cloneCert0}` … `${/cloneCert0}` (potrdilo za vsako ustrezno opremo)
+
+Kako predloge urejamo in kje se uporabljajo, je opisano v poglavju [Urejanje predlog](urejanje-podlog.md).
 
 [← Nazaj na dokumentacijo](../index.md)
 

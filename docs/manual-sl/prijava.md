@@ -63,11 +63,13 @@ Kadarkoli med delom v aplikaciji se na nadzorno ploščo vrnete s klikom na logo
 !!! note "Posebni prijavni URL-ji"
     Nekateri tipi uporabnikov imajo ločen prijavni naslov:
 
+    - **Backend oziroma glavna aplikacija:** prijava poteka prek naslova `/login`
     - **Stranke (zunanji uporabniki):** prijava poteka prek naslova `/mod-cust`
     - **Uporabniki e-testa:** prijava poteka prek naslova `/mod-etest`
     - **Mobilna aplikacija (PWA):** vstopna stran je `/mobile`, e-test prijava pa `/mobile/etest/login`
+    - **Portal za medicino dela:** prijava poteka prek naslova `/mod-medic`
 
-    Standardni interni uporabniki se prijavljajo prek glavnega prijavnega naslova.
+    Standardni interni uporabniki se prijavljajo prek glavnega prijavnega naslova. Pregled vseh vstopnih točk in njihovega namena je v poglavju [Dostopi do sistema](dostopi-do-sistema.md).
 
 ---
 

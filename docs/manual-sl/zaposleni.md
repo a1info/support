@@ -21,7 +21,7 @@ Modul je **tesno povezan z ostalimi moduli** sistema OP5:
 
 ## Seznam zaposlenih
 
-Ko je v zgornjem meniju izbrana **aktivna stranka**, seznam prikazuje samo zaposlene te stranke. Brez izbire aktivne stranke so prikazani zaposleni vseh strank.
+Ko je v zgornjem meniju izbrana **aktivna stranka**, seznam prikazuje samo zaposlene te stranke. Brez izbire aktivne stranke so prikazani zaposleni vseh strank. Seznam omogoča enoten nabor orodij za delo s preglednicami – filtriranje, razvrščanje po stolpcih, izbiro vidnih stolpcev in skupne akcije (glejte [Navigacija in skupne akcije](navigacija.md)).
 
 ### Elementi seznama
 
@@ -215,19 +215,41 @@ Sistem OP5 omogoča hitro **povezavo evidence zaposlenega z IT uporabniškim ra�
 
 Za masovni vnos zaposlenih (npr. pri novi stranki) uporabite **uvoz iz Excel datoteke**.
 
-**Predloga:** `tplImportCustemployee.xlsx` — dostopna na vnosni maski Zaposleni.
+**Predloga:** `tplExcelImportEmp.xlsx` — v oknu za uvoz je na voljo povezava **Primer datoteke za uvoz**.
 
 ### Postopek uvoza
 
-1. Prenesite predlogo `tplImportCustemployee.xlsx`.
-2. Odprite jo v LibreOffice Calc (priporočeno).
-3. Vnesite ali prilepite podatke pod naslovno vrstico.
-4. Preverite, da naslovna vrstica ostane nespremenjena.
-5. Shranite datoteko v formatu UTF-8.
-6. V OP5 izberite aktivno stranko (zgornji meni).
-7. Pojdite na **Zaposleni → ikona za uvoz** (ob gumbu Dodaj).
-8. Naložite datoteko in potrdite uvoz.
-9. Preglejte rezultat (uspešno / neuspešno uvožene vrstice).
+1. V OP5 izberite aktivno stranko (zgornji meni). Brez izbrane aktivne stranke je gumb za uvoz onemogočen.
+2. Pojdite na **Zaposleni → Seznam zaposlenih** in kliknite ikono za uvoz (ob gumbu Dodaj).
+3. V oknu **Zaposleni – Uvozi** prenesite predlogo s povezavo **Primer datoteke za uvoz**.
+4. Odprite jo v LibreOffice Calc ali Excelu, vnesite ali prilepite podatke pod naslovno vrstico in shranite datoteko (`.xlsx`, `.xls` ali `.csv`, UTF-8).
+5. V oknu za uvoz izberite datoteko in kliknite **Zaznaj stolpce in poveži**.
+6. Preverite zemljevid stolpcev (**Stolpec v datoteki → Se poveže v**). Sistem stolpce samodejno poveže po imenu; povezave lahko ročno spremenite ali posamezen stolpec izključite z izbiro **Preskoci**.
+7. Kliknite **Zaženi uvoz** in pregledajte rezultat (število uvoženih, preskočenih in neuspešnih vrstic).
+
+### Povezava stolpcev (mapiranje polj)
+
+Obvezna polja sta **Name (name)** in **Surname (surname)** (označena z `*`). Ostala standardna polja so neobvezna:
+
+| Stolpec v datoteki | Polje v aplikaciji |
+|---|---|
+| `name`, `surname` | Ime, priimek (obvezno) |
+| `persid` | EMSO |
+| `address`, `zip`, `city` | Naslov, poštna številka, kraj |
+| `tel`, `email` | Telefon, e-pošta |
+| `note`, `descr` | Opomba, opis |
+| `date_emp`, `date_wp` | Datum zaposlitve, datum na delovnem mestu |
+| `edu_level`, `gender` | Izobrazba, spol |
+| `datebirth` | Datum rojstva |
+| `wp` | Delovno mesto |
+| `nr_disability` | Stopnja invalidnosti |
+| `s_tax` / `stax` | Davčna številka |
+| `loc_id` | Lokacija (če je navedena) |
+
+V zemljevidu se samodejno ponudijo tudi **polja po meri** za tabelo `custemployee` (npr. `rrrrr`, `tip delavca`), kar omogoča uvoz lastnih atributov skupaj s standardnimi podatki.
+
+!!! tip "Preverite povezave pred uvozom"
+    Okno zemljevida prikaže število zaznanih stolpcev, povezanih stolpcev in preskočenih stolpcev. Če je obvezno polje nepovezano, je gumb **Zaženi uvoz** onemogočen, dokler povezave ne dopolnite.
 
 
 !!! important "UTF-8 kodiranje"

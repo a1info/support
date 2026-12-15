@@ -8,7 +8,7 @@ Modul **Analitika** omogoča celovit pregled in analizo podatkov o veljavnostih,
 
 Zaslon odgovarja na vprašanje **»Kaj je potrebno opraviti?«** – prikazuje roke in veljavnost evidenc. Ob naslovu zaslona je značka **Za opraviti**, po kateri ga ločite od zaslona **Pregled realizacije** (ta prikazuje, kaj je bilo že opravljeno).
 
-Poročilo omogoča spremljanje veljavnosti različnih evidenc: usposabljanja zaposlenih, pregledi delovne opreme, meritve delovnega okolja, požarna varnost, zdravniški pregledi in ostale evidence. Rezultati so prikazani v ločenih zavihkih z možnostjo iskanja, filtriranja, razvrščanja in izvoza.
+Poročilo omogoča spremljanje veljavnosti različnih evidenc: tečaji za zaposlene, pregledi delovne opreme, EKO meritve, požarna varnost, zdravniški pregledi, ostale evidence in tehnično varovanje. Rezultati so prikazani v ločenih zavihkih z možnostjo iskanja, filtriranja, razvrščanja in izvoza. Če je izbrana **aktivna stranka**, prikazuje periodika samo njene podatke; brez aktivne stranke so prikazani podatki vseh strank.
 
 ### Dostop
 
@@ -18,13 +18,15 @@ Poročilo omogoča spremljanje veljavnosti različnih evidenc: usposabljanja zap
 
 | Polje | Opis |
 |-------|------|
-| **Tip iskanja** | Izberite enega ali več tipov veljavnosti (Usposabljanja, Delovna oprema, Tehnična varnost, Meritve, Požarna varnost, Zdravniški pregledi, Ostale evidence). Vsak izbrani tip se prikaže kot barvna značka in določi, kateri zavihki ter kateri filtrirni sklopi se prikažejo. |
+| **Tip iskanja** | Večizbirni spustni seznam z 7 tipi: **Tečaji za zaposlene**, **Pregledi delovne opreme**, **EKO meritve**, **Požarna varnost**, **Zdravniški pregledi**, **Ostale evidence** in **Tehnično varovanje**. Izberemo enega ali več tipov (števec na gumbu pokaže npr. *Izbrano 6* ali *Izbrano 7*); vsak izbrani tip določi zavihek in pripadajoče filtrirne sklope. Za celovit pregled rokov lahko označimo vse tipe, vključno s **Tehničnim varovanjem** – prikažejo se zavihki za vse izbrane tipe. |
 | **Datum od / Datum do** | Obdobje, v katerem mora pasti datum poteka veljavnosti. |
 | **Hitri gumbi** | Pod datumoma: **Naslednji mesec**, **Naslednji 3 meseci**, **Naslednjih 6 mesecev** in **vse** (počisti obdobje). |
-| **Vključi poteklo** | Ko je označeno, so v rezultatih prikazani tudi že potekli zapisi. |
+| **Vključi poteklo** | Privzeto je označeno; v rezultatih so prikazani tudi že potekli zapisi (v stolpcu Datum poteka označeni rdeče). |
 | **Poslovna enota** | Filter po poslovni enoti izbrane stranke (prikaže se samo, kadar je aktivna stranka). |
 | **Tip stranke** | Kadar ni aktivne stranke, filtrirajte po tipu stranke. |
 | **Skrbnik** | Filter po skrbniku stranke. |
+
+Ob spremembi aktivne stranke v zgornjem meniju se prikaz periodike samodejno osveži za izbrano stranko, polje **Tip stranke** pa zamenja **Poslovna enota**.
 
 Vsi filtri se uveljavijo šele ob kliku na **Najdi** – med izbiranjem se rezultati ne osvežujejo.
 
@@ -34,15 +36,15 @@ Pod obrazcem so filtrirni sklopi (kartice). Prikažejo se samo tisti, ki pripada
 
 | Sklop | Polja | Velja za zavihke |
 |-------|-------|------------------|
-| **Zaposleni** | Delovni status | Usposabljanje, Zdravniški pregledi |
-| **Usposabljanje** | Tip usposabljanja | Usposabljanje |
-| **Delovna oprema** | Tip opreme, Status pregleda | Delovna oprema |
-| **Zdravniški pregledi** | Tip pregleda (Predhodni, Obdobni, Izredni, JAR / ATCO.MED, XRF) | Zdravniški pregledi |
-| **Eko meritve** | Tip meritve | Meritve |
+| **Zaposleni** | Delovni status | Tečaji za zaposlene, Zdravniški pregledi |
+| **Usposabljanje** | Tip usposabljanja | Tečaji za zaposlene |
+| **Delovna oprema** | Tip opreme (kategorija) in Status pregleda | Pregledi delovne opreme |
+| **Zdravniški pregledi** | Tip pregleda (npr. predhodni, obdobni, izredni, JAR/ATCO.MED, XRF) | Zdravniški pregledi |
+| **Eko meritve** | Tip meritve | EKO meritve |
 | **Ostale evidence** | Kategorija | Ostale evidence |
-| **Požarna varnost** | Sistemi APZ, Gasilniki | Požarna varnost (podzavihka APZ in gasilniki) |
+| **Požarna varnost** | Sistemi APZ in Gasilniki | Požarna varnost (podzavihka APZ in gasilniki) |
 
-Vsak sklop ima v glavi števec izbranih vrednosti, v telesu pa kratek podnaslov, na katere zavihke vpliva. Zavihek **Tehnična varnost** nima lastnega filtrirnega sklopa.
+Vsak sklop je sklopka, ki se odpre s klikom na naslov; ob izbranih vrednostih v glavi prikaže števec. Zavihek **Tehnično varovanje** nima lastnega filtrirnega sklopa.
 
 ### Prikaz rezultatov
 
@@ -51,7 +53,8 @@ Rezultati so organizirani v zavihke glede na izbrane tipe veljavnosti. Vsak zavi
 - **Hitro iskanje** – filtriranje vrstic z vpisom ključne besede v iskalno polje,
 - **Delovni status** – stolpec z značko delovnega statusa zaposlenega (zavihka Usposabljanja in Zdravniški pregledi),
 - **Razvrščanje** – klik na glavo stolpca razvrsti podatke naraščajoče ali padajoče,
-- **Izvoz v Excel** – pogovorno okno za izbiro stolpcev, ki jih vključite v izvoz; datoteka se prenese samodejno,
+- **Izvoz v Excel (preglednico)** – spustni meni **izberi stolpce** s stikali za posamezne stolpce; klik na **Izvozi** prenese datoteko `.xlsx`,
+- **Izvoz v PDF** – gumb PDF pripravi PDF poročilo po nastavitvah PDF predloge (glejte razdelek spodaj),
 - **Stranjenje** – navigacija med stranmi z gumbi na dnu tabele.
 
 !!! warning "Potekli zapisi"
@@ -88,6 +91,10 @@ Sistem centralno bdi nad vsemi roki (pregledi opreme, usposabljanja, meritve). P
 !!! tip
     ICS izvoz je koristen za sinhronizacijo rokov veljavnosti z osebnimi ali skupinskimi koledarji zunaj sistema.
 
+### Izvoz v PDF in prilagoditev PDF predloge
+
+V vsakem zavihku periodike sta poleg iskanja na voljo gumb **PDF** in spustni meni za izvoz v preglednico. PDF poročilo se izdela po PDF predlogi za ključ `validity0` (**Porocilo o veljavnosti**), ki jo urejate v **Sistem → Predloge → zavihek PDF predloge**. V predlogi lahko prilagodite glavo in logotip, stolpce za vsako poročilo posebej (**Tečaji za zaposlene**, **Pregledi delovne opreme**, **Zdravniški pregledi**), statična besedila nad/pod tabelo in nogo dokumenta. Gumb **Predogled PDF** prikaže vzorčni PDF s tremi vrsticami; če predloga ni shranjena ali je neaktivna, se uporabi privzeta oblika. Pri izvozu periodike za tečaje za zaposlene se tako izdela PDF **Poročilo o veljavnosti — Tečaji za zaposlene**.
+
 ### Ustvarjanje CRM naloge iz veljavnosti
 
 V koledarju veljavnosti lahko iz posamezne pojavitve ustvarite CRM nalogo:
@@ -105,7 +112,7 @@ Naloga se shrani v privzeti CRM koledar in je samostojna; periodična evidenca o
 
 Zaslon odgovarja na vprašanje **»Kaj je bilo opravljeno?«** – prikazuje opravljeno delo v izbranem obdobju. Ob naslovu zaslona je značka **Opravljeno**, po kateri ga ločite od zaslona **Periodika** (ta prikazuje, kaj je še potrebno opraviti).
 
-Poročilo prikazuje število in strukturo opravljenih aktivnosti v izbranem obdobju, združenih po strankah in izvajalcih.
+Poročilo prikazuje število in strukturo opravljenih aktivnosti v izbranem obdobju, združenih po strankah in izvajalcih. Če je izbrana **aktivna stranka**, pregled prikazuje samo aktivnosti te stranke (povzetek ene stranke) in omogoči filtre **Poslovna enota**, **Obrat** in **Oddelek**; brez aktivne stranke so prikazane vse stranke in ti trije filtri so onemogočeni.
 
 ### Dostop
 
@@ -115,12 +122,12 @@ Poročilo prikazuje število in strukturo opravljenih aktivnosti v izbranem obdo
 
 | Polje | Opis |
 |-------|------|
-| **Tip** | Vrsta poročila (celoten pregled ali posamezna vrsta). |
+| **Tip** | Vrsta poročila: **vse**, **Usposabljanje**, **Delovna oprema**, **Eko meritve**, **Zdravniški pregledi** ali **Delovne nezgode**. |
 | **Datum od / Datum do** | Obdobje opravljenih aktivnosti. |
 | **Hitri gumbi** | **Ta mesec**, **Prejšnji mesec**, **Letos**, **Lani** in **vse** (počisti obdobje). |
-| **Poslovna enota** | Omeji na poslovne enote (izbirnih je lahko več). |
-| **Obrat** | Omeji na obrate. |
-| **Oddelek** | Omeji na oddelke. |
+| **Poslovna enota** | Omeji na poslovne enote (izbirnih je lahko več); omogočeno ob aktivni stranki. |
+| **Obrat** | Omeji na obrate; omogočeno ob aktivni stranki. |
+| **Oddelek** | Omeji na oddelke; omogočeno ob aktivni stranki. |
 | **Skrbnik** | Omeji na skrbnike strank. |
 
 ### Filtrirni sklopi
@@ -136,19 +143,11 @@ Pod obrazcem so filtrirni sklopi (kartice), ki jih odprete s klikom na naslov:
 
 Vse izbire (tudi v sklopih) se uveljavijo šele ob kliku na **Najdi**.
 
-Ob gumbu **Najdi** so še **Natisni**, **PDF** (poročilo o realizaciji) in **Excel**.
+Ob gumbu **Najdi** so še **Natisni** (tisk), **PDF** (poročilo o realizaciji; prenese/odpre PDF, izdela se po PDF predlogi `realization`) in **Excel** (prenese `.xlsx` datoteko `pregled-realizacije-....xlsx`).
 
 ### Rezultati
 
-**Stolpčni diagram** prikaže skupno število aktivnosti po kategorijah. Kategorije:
-
-| Kategorija | Opis |
-|------------|------|
-| **Usposabljanja** | Izvedena usposabljanja zaposlenih |
-| **Delovna oprema** | Pregledi skupin delovne opreme |
-| **Meritve** | Meritve delovnega okolja in elektro meritve |
-| **VPP – Gasilniki** | Pregledi ročnih gasilnikov |
-| **VPP – APZ** | Pregledi sistemov aktivne požarne zaščite |
+Prikaz sestavljata **Povzetek** po strankah (stolpci Tečaji, Osebe, Delovna oprema, Eko meritve, Zdravniški pregledi, Delovne nezgode, Skupaj) in **stolpčni diagram** s skupnim številom aktivnosti po kategorijah. Kategorije so **Usposabljanje**, **Delovna oprema**, **Eko meritve**, **Zdravniški pregledi**, **Delovne nezgode** ter ločeni sklopi **Pregledi gasilnikov** in **Pregledi APZ**.
 
 Pod diagramom so **podrobne tabele** za vsako kategorijo z zapisi, ki vključujejo stranko, tip, datum, veljavnost in izvajalca. Stolpec **Usposabljanja** prikazuje skupno število udeležb, razdeljen pa je na temnejše segmente po skupinah tipov usposabljanj.
 
@@ -277,7 +276,7 @@ Stari povezavi `/report/customercard` in `/report/custreport/index` se samodejno
 | **Period** | Samo periodično poročilo: **Letno**, **Mesečno** ali **Obdobje**. |
 | **Leto / Mesec / Datum od–do** | Glede na izbrano obdobje. |
 
-Po izbiri kliknite **Ustvari poročilo**. Datoteka DOCX se prenese na računalnik in se ne shrani v sistem.
+Po izbiri kliknite **Ustvari poročilo**. Datoteka DOCX se prenese na računalnik in se ne shrani v sistem. Če je izbrana aktivna stranka, je polje **Stranka** že predizpolnjeno, seznam poslovnih enot in predlog pa se naloži zanjo. Poročila za stranke so namenska poročila oziroma **poročila po meri (custom reports)** – poleg periodičnega poročila lahko izberete tudi **Kartico stranke (na dan)**, kjer se obrazec prilagodi (datum stanja, vključitev ostalih evidenc).
 
 ### Kartica stranke (stanje na dan)
 

@@ -81,7 +81,7 @@ Vsaka vrstica predstavlja eno datoteko oziroma različico dokumenta.
 3. Datoteka mora pripadati stranki, ki je prijavljena v portal.
 4. Uporabnik stranke mora imeti dostop do dokumentov; prenos poteka prek zaščitene povezave v portalu.
 
-**DOCX se stranki ne objavi.** Datoteko DOCX je po prenosu mogoče urejati v Wordu, zato je namenjena samo internemu delu. Za stranko uporabite PDF; obstoječe digitalno podpisane PDF datoteke omogočajo tudi preverjanje morebitnih sprememb.
+**DOCX se stranki ne objavi.** Datoteko DOCX je po prenosu mogoče urejati v Wordu, zato je namenjena samo internemu delu. Za stranko uporabite PDF. Digitalno podpisan PDF je po veljavnosti enak originalnemu dokumentu, digitalni podpis pa omogoča tudi preverjanje, ali je bila datoteka po podpisu spremenjena.
 
 ---
 

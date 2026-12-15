@@ -2,16 +2,16 @@
 
 ## Pregled
 
-Sistem OP5 podpira štiri vrste predlog za dokumente, obrazce in e-pošto:
+Sistem Optima Prevent ima vse predloge na enem mestu (**Sistem → Predloge**). Štiri vrste predlog skupaj tvorijo enoten sistem dokumentov, obrazcev in e-pošte:
 
 | Vrsta predloge | Opis | Primeri uporabe |
 |----------------|------|-----------------|
-| **FORMS** | Interaktivni obrazci za vnos podatkov na terenu | Nestandardni pregledi, vaje evakuacije, kontrolne liste |
-| **PDF** | Nastavitve videza sistemsko generiranih PDF poročil | Poročilo o veljavnosti, glava z logotipom, izbor stolpcev |
-| **DOCX** | Predloge za tiskane dokumente (potrdila, zapisniki) | Potrdila o usposabljanju, zapisniki pregledov, poročila |
-| **E-poštne predloge** | Zadeva in telo e-poštnih sporočil | Opomniki, e-test vabila, obvestila in kampanje |
+| **DOCX** | Predloge za tiskane dokumente s statično postavitvijo in spremenljivkami | Zapisniki pregledov, potrdila o usposabljanju, meritve, ocene tveganj, kartica in poročilo stranki |
+| **PDF** | Nastavitve videza sistemsko generiranih PDF poročil | Poročilo o veljavnosti, VPP evidenca usposabljanja, glava z logotipom, izbor stolpcev, noga |
+| **FORMS** | Interaktivni obrazci za vnos podatkov po meri | Nestandardni kontrolni pregledi, vaje evakuacije, potrditveni obrazec po e-testu |
+| **E-poštne predloge** | Zadeva in telo e-poštnih sporočil po modulih | CRM kampanje, e-test vabila in opomniki, obvestila o veljavnostih, HRM, dokumentni tok |
 
-Predloge določajo postavitev, vsebino in obliko izpisanih dokumentov. Vsaka predloga je vezana na določen tip dokumenta in se ob generiranju samodejno napolni z dejanskimi podatki iz baze.
+Predloge določajo postavitev, vsebino in obliko izpisanih dokumentov. Vsaka predloga je vezana na določen tip dokumenta oziroma modul in se ob generiranju samodejno napolni z dejanskimi podatki iz baze.
 
 ---
 
@@ -174,27 +174,47 @@ Skupna glava e-pošte prikaže logotip, naziv, slogan ter naslov in kontaktne po
 
 Predloge DOCX se uporabljajo za generiranje **formalnih tiskovin** – dokumentov s statično postavitvijo (logotipi, stili, slike) in dinamičnim delom (spremenljivke, ki se zapolnijo s podatki ob generiranju).
 
-Podprti tipi dokumentov:
+Podprti tipi dokumentov in kje se uporabljajo:
 
-| Tip | Opis |
-|-----|------|
-| **usposabljanje** | Potrdila o usposabljanju, zapisniki usposabljanj |
-| **delovna oprema** | Zapisniki pregledov delovne opreme, certifikati |
-| **meritve** | Poročila o meritvah (hrup, osvetljenost, kemikalije …) |
-| **ocena tveganja** | Dokumenti ocene tveganja po delovnih mestih |
-| **kartica stranke** (`card`) | Kartica stanja stranke na izbrani dan |
-| **periodično poročilo** (`repy`) | Letno, mesečno ali obdobno poročilo za stranko |
+| Tip (šifra) | Kje se uporablja |
+|-------------|------------------|
+| **Delovna oprema** (`devi`) | Zapisniki pregledov in potrdila delovne opreme; generiranje iz **Delovna oprema → Zapisniki** (npr. predloga `del gen`) |
+| **Usposabljanje** (`educ`) | Zapisniki usposabljanj; generiranje iz **Usposabljanje → Zapisniki** |
+| **Potrdilo o usposabljanju** (`educ_cert`) | Posamezna potrdila iz kartice zaposlenega; sistem ga samodejno pripravi iz bloka `${cloneCert0}` v predlogi usposabljanja |
+| **Meritve strelovoda** (`elpr`) | Poročila meritev strelovoda |
+| **Meritve hrupa** (`nois`) | Poročila meritev hrupa |
+| **Delovno okolje** (`envi`) | Poročila meritev delovnega okolja |
+| **Meritve elektrike** (`elec`) | Poročila električnih meritev |
+| **Meritve pretoka zraka** (`airv`) | Poročila meritev pretoka zraka |
+| **Ocene tveganj** (`rass`) | Dokumenti ocene tveganja po delovnih mestih |
+| **OTV telesne obremenitve** (`rassl`) | Ocene tveganja za telesne obremenitve |
+| **OTV kemične snovi** (`rassc`) | Ocene tveganja za kemične snovi |
+| **Pregledi SAPZ** (`vppapz_report`) | Poročila o opravljenem preizkusu sistemov aktivne požarne zaščite |
+| **Potrdila SAPZ** (`vppapz_certificate`) | Potrdila o brezhibnem delovanju sistemov aktivne požarne zaščite |
+| **Pregledi SAPZ (staro)** (`vppapz`) | Starejše predloge za preglede SAPZ |
+| **Zapisniki VPP pregledov** (`vppcheckgrp`) | Zapisniki pregledov gasilnikov in hidrantov |
+| **Vaje evakuacije** (`vppevac`) | Zapisniki vaj evakuacije |
+| **Zdravniški pregledi** (`recmedic`) | Dokumenti zdravniških pregledov |
+| **Naloga** (`task`) | Poročila CRM nalog |
+| **Ponudbe** (`offer`) | ERP ponudbe |
+| **Kartica stranke** (`card`) | Kartica stanja stranke na izbran dan; izbere se v **Analitika → Poročila za stranke** |
+| **Poročilo stranki** (`repy`) | Letno, mesečno ali obdobno poročilo stranke; izbere se v **Analitika → Poročila za stranke** |
 
 !!! info "Poročila za stranke"
     Predlogi tipov `card` in `repy` se izbereta na zaslonu **Analitika → Poročila za stranke**. Seznam njunih spremenljivk je v [Legendi spremenljivk](variables-sl.md).
 
-### Vrste spremenljivk
+### Vrste spremenljivk (single, table, clone)
 
-| Vrsta | Opis | Primer |
-|-------|------|--------|
-| **Posamezne spremenljivke** | Enkratna vrednost – zamenjana z enim podatkom | Ime stranke, datum pregleda |
-| **Tabelarne spremenljivke (vrstične)** | Ponovijo se za vsako vrstico v tabeli | Seznam udeležencev usposabljanja |
-| **Blok spremenljivke** | Ponavljajoči se paragrafi; vsebujejo posamezne ali tabelarne spremenljivke | Blok za vsak pregledani stroj |
+DOCX predloga je sestavljena iz statičnega besedila in spremenljivk. Glede na to, koliko podatkov prinesejo, poznamo tri vrste:
+
+| Vrsta | Zapis v DOCX | Kaj naredi sistem | Primer iz predloge `del gen` |
+|-------|--------------|-------------------|------------------------------|
+| **Single** (posamezna spremenljivka) | `${cName}`, `${dateRep}`, `${uName}` | Eno vrednost zamenja s podatkom iz evidence | `${cName}` → naziv stranke, `${dateRep}` → datum zapisnika |
+| **Table** (tabelarična spremenljivka) | `${rowInstName}`, `${rowInstCert}`, `${lstChkName}`, `${lstChkResult}` | Ponovi vrstico tabele za vsak zapis (sistemski `cloneRow`) | Vrstica merilnika `${rowInstName}` / `${rowInstCert}`; vrstica preizkusa `${lstChkName}` / `${lstChkResult}` / `${lstChkValue}` / `${lstChkSist}` |
+| **Clone** (blok spremenljivka) | `${cloneDevLst0}` … `${/cloneDevLst0}`, `${cloneCert0}` … `${/cloneCert0}` | Ponovi cel odsek med začetno in končno oznako; če podatkov ni, blok odstrani | `cloneDevLst0` ponovi opis opreme za vsak kos; `cloneCert0` ponovi stran potrdila za vsako ustrezno opremo |
+
+!!! tip "Clone blok lahko vsebuje single in table spremenljivke"
+    V predlogi `del gen` je med `${cloneDevLst0}` in `${/cloneDevLst0}` celoten opis posamezne opreme – v njem so tako posamezne spremenljivke (npr. `${lstName}`, `${lstManufacturer}`) kot tabelarična vrstica preizkusov (`${lstChkName}` …). Ko sistem blok ponovi, vsakič znova napolni tudi vse spremenljivke znotraj njega.
 
 ### Format spremenljivk
 
@@ -204,20 +224,31 @@ Vse spremenljivke v DOCX datoteki sledijo isti sintaksi:
 ${imeSpremenljivke}
 ```
 
-- **Posamezne** – vstavljene neposredno v besedilo ali celico
-- **Tabelarne** – vstavljene v celice tabele; sistem samodejno doda vrstice za vsak zapis
-- **Blok** – vstavljene znotraj označenega bloka, ki se ponovi za vsak objekt
+- **Single** – vstavljena neposredno v besedilo ali celico; zamenja se enkrat.
+- **Table** – vstavljena v celico tabele; sistem doda toliko vrstic, kolikor je zapisov.
+- **Clone** – začetna oznaka `${cloneIme}` in končna oznaka `${/cloneIme}` obdata odsek, ki se ponovi za vsak objekt.
 
-**Primer za posamezno spremenljivko:**
+**Primer single spremenljivk iz predloge `del gen`:**
 ```
-Stranka: ${customerName}
-Datum pregleda: ${inspectionDate}
+Naročnik: ${cName}
+Datum: ${dateRep}
 ```
 
-**Primer za tabelarno spremenljivko (v vrstici tabele):**
+**Primer table vrstice iz predloge `del gen`:**
 ```
-| ${participantName} | ${participantRole} | ${participantSignature} |
+${rowInstName}    ${rowInstCert}
 ```
+
+**Primer clone bloka iz predloge `del gen`:**
+```
+${cloneDevLst0}
+${lstNrCnt}. ${lstName}
+${lstManufacturer}
+${/cloneDevLst0}
+```
+
+!!! warning "Imena spremenljivk morajo ostati nespremenjena"
+    Pri urejanju DOCX predloge lahko spreminjate besedilo in postavitev, ne pa imen spremenljivk ali njihove sintakse. Če spremenljivko pomotoma preimenujete, je sistem ne prepozna in v dokumentu ostane izpisana kot navadno besedilo. Vsaka predloga ima svoj nabor spremenljivk – preverite ga v [Legendi spremenljivk](variables-sl.md).
 
 ### Spremenljivke za lastna polja (EAV)
 
@@ -246,7 +277,7 @@ Kjer je `<code>` koda lastnega polja, definirana v nastavitvah.
 | Polje | Opis |
 |-------|------|
 | **Ime** | Naziv predloge (prikazano pri izbiri) |
-| **Tip** | Vrsta dokumenta (`usposabljanje`, `delovna oprema`, `meritve`, `ocena tveganja`) |
+| **Tip** | Vrsta dokumenta – izberite enega od tipov iz zgornje tabele (npr. Delovna oprema, Usposabljanje, Potrdilo o usposabljanju, Meritve, Ocene tveganj, Kartica stranke, Poročilo stranki) |
 | **Zaporedna številka** | Določa prioriteto; nižja številka = višja prioriteta |
 | **DOCX datoteka** | Naložite pripravljeno DOCX datoteko s spremenljivkami |
 
@@ -255,6 +286,14 @@ Kjer je `<code>` koda lastnega polja, definirana v nastavitvah.
 ### Prioriteta predlog
 
 Kadar je za isti tip dokumenta na voljo **več predlog**, sistem privzeto uporabi tisto z **najnižjo zaporedno številko**.
+
+### Kje se posamezne predloge uporabljajo
+
+- **Delovna oprema → Zapisniki:** v vrstici zapisnika sta gumba **Dok. za stranko** (PDF) in **DOCX**. Gumb DOCX odpre spustni seznam predlog tipa `devi` (npr. `del gen`, `eko v1`, `eko v2`), izbrana predloga pa izdela dokument za podpis in arhiv.
+- **Usposabljanje → Zapisniki:** enak način generiranja za predloge tipa `educ`; potrdila o usposabljanju se izdelajo iz predloge tipa `educ_cert`, ki jo sistem samodejno pripravi iz bloka `${cloneCert0}`.
+- **Eko meritve, Ocene tveganj, Požarna varnost, Zdravniški pregledi:** dokumente generirate iz ustreznih zapisov oziroma seznamov za posamezen tip meritve, ocene, pregleda ali vaje evakuacije.
+- **CRM → Naloge** uporablja predlogo tipa `task`, **ERP → Ponudbe** pa predlogo tipa `offer`.
+- **Analitika → Poročila za stranke:** tu se izbereta predloga **kartica stranke** (`card`) in **poročilo stranki** (`repy`).
 
 ### Izbira predloge pri generiranju
 
@@ -332,7 +371,7 @@ Spremenljivke so v obliki `${imeSpremenljivke}`. V razdelku **Zamenljivke** pod 
 
 ### Predogled
 
-V seznamu predlog kliknite ikono **PDF** – odpre se predogled s tremi vzorčnimi vrsticami. Predogled uporabi **shranjene** nastavitve, zato ga odprite po shranjevanju.
+V seznamu predlog kliknite ikono **PDF** – prenese se predogled (`_preview-PDF-....pdf`). Pri predlogah s stolpci (npr. **Porocilo o veljavnosti**) predogled prikaže vzorčne vrstice, pri predlogi **VPP evidenca usposabljanja** (`vppedu0`) pa glavo, besedila in nogo. Predogled uporabi **shranjene** nastavitve, zato ga odprite po shranjevanju.
 
 ### Pravila
 

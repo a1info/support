@@ -87,7 +87,11 @@ Teksti po meri so **ponavljajoča se besedilna vsebina**, ki jo enkrat definirat
 
 ### Primer uporabe
 
-Spremenljivka `txtDevRes` se dodeli polju »Ugotovitev« pri pregledu delovne opreme. Kadar izpolnjujete nov pregled, se to besedilo avtomatično predpopolni v polje — ni ga treba vsakič znova vnašati.
+Spremenljivka `txtDevRes` se dodeli polju »Ugotovitev« (`result`) pri pregledu delovne opreme. Kadar izpolnjujete nov pregled, se to besedilo avtomatično predpopolni v polje **Ugotovitev pregleda** v razdelku **Teksti po meri** — ni ga treba vsakič znova vnesti. Primer vsebine: »V času pregleda ni bilo vidnih pomanjkljivosti.«
+
+### Uporaba na obrazcih
+
+Pri poljih, ki so povezana s tekstovnimi predlogami (npr. **Priložena dokumentacija** in **Tehnične značilnosti** na obrazcu delovne opreme), je ob polju gumb **Teksti po meri**. Klik odpre seznam tekstov, pripravljenih za to tabelo in polje; izberemo enega ali več tekstov in kliknemo **Dodaj**, sistem pa jih vstavi v polje. Tako lahko na primer pri urejanju opreme v polje **Tehnične značilnosti** dodamo pripravljena besedila (npr. `Nosilnost A`, `Teh. Spec XY`).
 
 ### Nastavitev tekstov po meri
 
@@ -97,7 +101,7 @@ Spremenljivka `txtDevRes` se dodeli polju »Ugotovitev« pri pregledu delovne op
 | Spremenljivka | Koda, ki jo sistem poveže s poljem (npr. `txtDevRes`) |
 | Vsebina | Dejanski besedilni tekst |
 | Polja za prikaz | Izbirna polja za različne ekrane / module |
-| Zadana vrednost | Če označeno, se tekst **avtomatično** doda v polje ob vsakem odprtju obrazca |
+| Zadana vrednost | Če označeno, se tekst **avtomatično** doda v polje ob vsakem odprtju obrazca. Za posamezno tabelo in polje naj bo kot zadana označen samo en tekst – če je označenih več, sistem uporabi prvega.|
 
 !!! info "Razdelek »Polja za prikaz«"
     V tem razdelku izberete, na katerih ekranih oz. obrazcih bo tekst na voljo. Isti tekst je lahko dodeljen več poljem hkrati.
@@ -110,9 +114,12 @@ Modul **Polja po meri** (EAV — Entity-Attribute-Value) omogoča dodajanje **la
 
 **Dostop:** Seznami → Polja po meri
 
+Obrazec za dodajanje polja po meri vsebuje **Naziv**, **Tabelo** (npr. Delovna oprema, Zaposleni, Stranke), **Tip**, **Kodo** (samodejno generirana ob shranjevanju) in **Zadano vrednost**. Spodaj je seznam obstoječih polj po meri s tabelo, nazivom, tipom, kodo in opravili (uredi/briši).
+
 ### Značilnosti
 
-- Polja po meri so vidna v **celotnem sistemu**: pri vnosu, uvozu, izvozu, prikazu na seznamih in v dokumentnih predlogah.
+- Polja po meri so vidna v **celotnem sistemu**: pri vnosu, uvozu, izvozu, prikazu na seznamih (tudi v izbirniku **Vidni stolpci**) in v dokumentnih predlogah.
+- Na obrazcu delovne opreme se polja po meri prikažejo na zavihku **Dodatno** v razdelku **Polja po meri** (npr. POP, ZAP01, d2, interna oznaka, nosilnost, dolžina, tehnične karakteristike).
 - Sistem ob dodelitvi atributa **samodejno generira kodo polja** (format: `tabelaID`, npr. `custemployee42`).
 - Polja so vezana na določeno tabelo (npr. delovna oprema, zaposleni, meritve).
 - Vrednosti se shranjujejo v skupni tabeli `fldopt_val` kot **tekstovni podatki** brez omejitve dolžine.

@@ -87,7 +87,7 @@ Po odprtju aplikacije izberite eno od treh področij:
 | **Zaposleni e-test** | zelena | prijava z e-test podatki in reševanje kviza |
 | **HRM prisotnost** | jantarna | beleženje prihodov in odhodov zaposlenih |
 
-Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvisen od uporabniškega računa in dodeljenih dovoljenj. Kartica **HRM prisotnost** je prikazana po prijavi in samo uporabnikom z dovoljenjem za HRM.
+Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvisen od uporabniškega računa in dodeljenih dovoljenj. Kartica **HRM prisotnost** je prikazana na vstopni strani skupaj z ostalima. Če še niste prijavljeni, vas klik nanjo popelje na prijavo in nato na evidentiranje prisotnosti; dostop je odvisen od dovoljenja za HRM.
 
 ---
 
@@ -104,7 +104,7 @@ Po prijavi se odpre mobilna nadzorna plošča. Na njej so prikazana področja, d
 - **Odpri skener** – skeniranje opreme, gasilnih aparatov in zaposlenih,
 - **Požarna varnost** – objekti požarne varnosti, gasilniki, hidranti in APZ,
 - **Delovna oprema** – seznam opreme, iskanje in zavihek **Zadnji pregledi**,
-- **Evidenca prisotnosti** – HRM terminal, če imate dovoljenje.
+- **HRM prisotnost** – beleženje prihodov in odhodov s QR kodo ali NFC značko, če imate dovoljenje.
 
 Nadzorna plošča je namenjena izbiri področja. Seznami zapisov, statusi in podrobnosti so prikazani na posameznem področju. Števila na karticah nadzorne plošče upoštevajo aktivno stranko; na posameznem seznamu lahko izberete drugo stranko. Z gumbom **Odjava** v zgornjem delu nadzorne plošče končate sejo.
 

@@ -19,53 +19,65 @@ Modul je večplasten in vključuje naslednje komponente:
 
 ---
 
-## Tipi tečajev
+## Tipi tečajev in skupine tipov
 
 **Dostop:** Usposabljanje → Tipi tečajev
 
-Tipi tečajev so šifranti, ki določajo, kako se usposabljanja kategorizirajo in oštevilčijo. Vsak tip ima lastne nastavitve.
+Tipi tečajev so šifranti, ki določajo, kako se usposabljanja kategorizirajo, evidentirajo in oštevilčijo. Vsak tip ima svoje nastavitve, ki jih uredimo v obrazcu **Dodaj tip** na levi strani zaslona; spodaj je preglednica obstoječih tipov s stolpci **Kratko ime**, **Polno ime**, **Skupina**, **Spremljaj veljavnost**, **Aktivno** in **Opravila**.
 
 ### Nastavitve tipa tečaja
 
 | Nastavitev | Opis |
 |-----------|------|
-| **Naziv tipa** | Opisno ime (npr. VPP, VZD, VPP ODG, Požarna varnost). |
-| **Skupina tipov** | Tipi iste skupine (npr. »VZD in VPP GRP«) se lahko združijo v en zapisnik; vsak tip ob tem ohrani svojo veljavnost. Tip brez skupine je samostojen (en tečaj = en zapisnik). |
-| **Ločeno številčenje** | Če je aktivno, tečaji tega tipa dobijo svojo neodvisno zaporedno številko. |
-| **Privzete priloge** | Dokumenti, ki se samodejno priložijo vsakemu tečaju tega tipa. |
-| **Zakonske podlage** | Sklici na predpise, ki se izpišejo v poročilih in potrdilih. |
+| **Spremljaj veljavnost** | Vklop pomeni, da sistem za ta tip spremlja veljavnost usposabljanj. |
+| **Aktivno** | Tip je na voljo pri izbiri tipa usposabljanja. |
+| **Kratko ime \*** in **Polno ime \*** | Oznaka in polni naziv tipa (npr. VZD, VPP, VZD IN PV). |
+| **Veljavnost od** | Izbira, od katerega dela se šteje veljavnost: **Teoretično usposabljanje** ali **Praktično usposabljanje**. |
+| **Teoretično usposabljanje** / **Praktično usposabljanje** | Trajanje oziroma privzeta veljavnost posameznega dela v mesecih. |
+| **Ločeno številčenje** | Ne / da – če je aktivno, tečaji tega tipa dobijo svojo neodvisno zaporedno številko. |
+| **Skupina** | Izbira skupine tipov (npr. grp1, grp2, VZD in VPP GRP). Tipi iste skupine se lahko združijo v en zapisnik; vsak tip ob tem ohrani svojo veljavnost. Tip brez skupine je samostojen (en tečaj = en zapisnik). |
+| **Polja po meri**, **Slika**, **Zakonska uredba (RS)**, **Priloge tečaja** | Dodatna polja, slika, sklic na predpis in privzete priloge tečaja. |
+| **Tekst po meri 1**, **Tekst po meri 2**, **Header zapisnik 1**, **Header zapisnik 2** | Dodatna besedila in naslovi, ki se lahko uporabijo v zapisniku. |
 
 !!! tip "Priporočilo za oštevilčenje"
     Z ločenim številčenjem po tipu dosežete pregledne zaporedne številke (npr. VPP-2024-001, VZD-2024-001), kar olajša arhiviranje in iskanje.
+
+### Skupine tipov (edutypegrp)
+
+Skupine tipov tečajev oziroma šifrant **edutypegrp** določajo, kateri tipi lahko nastopajo skupaj v enem zapisniku.
+
+- Gumb **Skupina** odpre okno **Dodaj Skupina** z polji **Naziv \***, **Zap.št.**, **Opis** in **Ločeno številčenje** (ne/da).
+- Obstoječe skupine so prikazane v razdelku **Skupine** s stolpcema **Naziv** in **Opravila** (npr. grp1, grp2, VZD in VPP GRP).
+- V skupino lahko povežemo več tipov tečajev; ti se nato lahko združijo v en zapisnik, pri čemer vsak tip ohrani svojo veljavnost.
 
 ---
 
 ## Dodajanje tečaja
 
-**Dostop:** Usposabljanje → Seznam tečajev → **Dodaj tečaj** (+)
+**Dostop:** Usposabljanje → Tečaji → gumb **+** (Dodaj)
 
-### Obvezna polja
+### Polja tečaja
 
-| Polje | Opis |
-|-------|------|
-| **Stranka** | Stranka, za katero se usposabljanje izvaja. |
-| **Poslovna enota** | PE znotraj stranke. |
-| **Datum začetka** | Datum izvedbe usposabljanja. |
+| Polje | Obvezno | Opis |
+|-------|:-------:|------|
+| **Stranka** | ✅ | Stranka, za katero se usposabljanje izvaja. |
+| **Uporabnik** | — | Skrbnik oziroma uporabnik, povezan s tečajem. |
+| **Poslovna enota** | ✅ | Poslovna enota znotraj stranke. |
+| **Tip izvajanja** | — | **prvo** ali **periodično** usposabljanje. |
+| **Tip usposabljanja** | ✅ | Tip tečaja iz šifranta (npr. VZD IN PV, VZD, VPP). |
+| **Datum začetka** | ✅ | Datum izvedbe teoretičnega dela usposabljanja. |
+| **Velja (mes)** | ✅ | Privzeta veljavnost tečaja v mesecih (`mnt_valid`); uporabi se kot predloga za udeležence. |
+| **Trajanje usposabljanja** | — | Trajanje oziroma opis poteka usposabljanja. |
+| **Opis** | — | Dodaten opis tečaja. |
+| **Priloge tečaja** | — | Besedilo oziroma opis prilog tečaja. |
+
+Na dnu obrazca so gumbi **Preklic**, **Shrani in končaj** in **Uredi seznam udelež.** Slednji shrani tečaj in odpre seznam udeležencev.
 
 !!! info "Fizične osebe"
     Za usposabljanje fizične osebe izberite stranko **Fizična oseba** in **lokacijo te osebe**. Če izberete glavno lokacijo skupne evidence, bodo v seznamu udeležencev vse fizične osebe. Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
 
-### Neobvezna polja
-
-| Polje | Opis |
-|-------|------|
-| **Lokacija tečaja** | Kraj izvedbe (npr. soba za usposabljanje, zunanji prostor). |
-| **Tip tečaja** | Kategorizacija: VZD, VPP, VPP ODG itd. |
-| **Veljavnost** | Privzeta veljavnost tečaja v **mesecih** (hitra izbira 12/24/36/60) – služi kot predloga za vse udeležence. Veljavnost lahko prilagodite za vsakega udeleženca posebej na zaslonu udeležencev. |
-| **Vprašalnik (e-test)** | Izberite, če usposabljanje vključuje elektronsko preverjanje znanja. |
-
 !!! info "Veljavnost se po dodanih udeležencih zaklene"
-    Ko ima tečaj že dodane udeležence (ali je zaključen), je polje **Veljavnost** na obrazcu tečaja samo za branje. Veljavnost se takrat ureja na posameznem udeležencu v seznamu udeležencev.
+    Ko ima tečaj že dodane udeležence (ali je zaključen), je polje **Velja (mes)** na obrazcu tečaja samo za branje. Veljavnost se takrat ureja na posameznem udeležencu v seznamu udeležencev.
 
 ### Zavihek eUsposabljanje
 
@@ -74,27 +86,29 @@ Zavihek **eUsposabljanje** omogoči oddaljeno izobraževanje za ta tečaj:
 | Polje | Pomen |
 |---|---|
 | **Vprašalnik za eUsposabljanje** | Izbira vprašalnika (e-testa). Če je izbrano *Onemogočeno*, je e-izobraževanje izklopljeno. |
-| **eUsposabljanje velja (dni)** | Koliko dni velja dostop udeleženca do e-izobraževanja. |
-| **Časovna omejitev (minuta)** | Najdaljši čas za reševanje vprašalnika. |
-| **e-mail poročanje – pristopni podatki** | Ali sistem udeležencem pošlje dostopne podatke po e-pošti. |
+| **eUsposabljanje velja (dni)** | Koliko dni velja dostop udeleženca do e-izobraževanja (privzeto 7 dni). |
+| **Časovna omejitev (minuta)** | Najdaljši čas za reševanje vprašalnika (privzeto 120 minut). |
+| **e-mail poročanje – pristopni podatki** | Preklop: če je vklopljen, sistem udeležencem pošlje pristopne podatke po e-pošti. |
 
 ### Seznam udeležencev
 
 **Dostop:** obrazec tečaja → **Uredi seznam udelež.**
 
-Seznam prikaže zaposlenega, delovno mesto (koda in naziv), TDM (koda in naziv), datum rojstva, datum vnosa, poslovno enoto, veljavnost in datum poteka. Po zaključitvi tečaja se prikažejo še praktični del, uspešnost in številka potrdila. Prikazanih je **100 zaposlenih na stran**, s števcem **Prikazanih: X / N** in gumbi za prejšnjo/naslednjo stran.
+Seznam prikaže zaposlenega, delovno mesto (koda in naziv), TDM (koda in naziv), datum rojstva, datum vnosa, poslovno enoto, veljavnost **Velja (mes)** in **Datum poteka**. Pri odprtem tečaju so v vrsticah potrditvena polja za dodajanje oziroma odstranjevanje udeležencev; po zaključitvi tečaja se prikažejo še datum praktičnega dela (**Praktično usp.**), uspešnost (**Usposobljeno**) in številka potrdila (**Št. potrdila**). Prikazanih je **100 zaposlenih na stran**, s števcem **Prikazanih: X / N** in gumbi za prejšnjo/naslednjo stran.
 
 | Dejanje | Pomen |
 |---|---|
+| **Dodaj zaposlenega** | Odpre okno za vnos novega zaposlenega (ime, priimek, poslovna enota, delovno mesto, datum rojstva, e-pošta, telefon) in ga doda med zaposlene stranke. |
 | **Iskanje po zaposlenem** | Iskalnik pod stolpcem **Zaposleni** išče po imenu in priimku. |
 | **TDM** | Filtrira tabelo po tipu delovnega mesta; spustni seznam je v glavi tabele. |
 | **Poslovna enota** | Filtrira tabelo po poslovni enoti; spustni seznam je v glavi tabele. |
 | **Prikaži izbrane (N)** | Prikaže samo udeležence, ki so že izbrani; nad tabelo se prikaže obvestilo **Prikazani so samo izbrani.** z ukazom **Prikaži vse**. Številka N je skupno število izbranih. |
 | **Dodaj vse filtrirane (N)** | Doda vse zaposlene, ki ustrezajo trenutnim filtrom in še niso udeleženci; pred dejanjem prikaže število in zahteva potrditev. |
 | **Počisti vse (N)** | Odstrani vse udeležence tečaja; pred dejanjem prikaže število in zahteva potrditev. |
-| **Vnesi datum za vse** | Vsem udeležencem hkrati vpiše isti datum. |
-| **Počisti datume** | Počisti vnesene datume; zahteva potrditev. |
-| **Zaključi tečaj** | Zaključi tečaj: dodeli številke potrdil, označi uspešnost in izračuna veljavnost. Gumb **Zapisnik** se prikaže šele po zaključitvi. Brez udeležencev je gumb onemogočen, namig pa pokaže **Izberite udeležence**. |
+| **Velja (mes) / `mnt_valid`** | Vnosno polje za število mesecev veljavnosti posameznega udeleženca; iz njega sistem izračuna **Datum poteka**. |
+| **Vnesi datum za vse** | Vsem udeležencem hkrati vpiše isti datum praktičnega usposabljanja. |
+| **Počisti datume** | Počisti vnesene datume praktičnega usposabljanja; zahteva potrditev. |
+| **Zaključi tečaj** | Zaključi tečaj: zaklene seznam, izračuna veljavnost in pripravi podatke za potrdila. Pri tečajih brez e-testa označi uspešnost in dodeli številke potrdil; pri e-testu uspešnost ostane negativna, dokler udeleženec ne opravi testa. Gumb **Zapisnik** se prikaže šele po zaključitvi. Brez udeležencev je gumb onemogočen, namig pa pokaže **Izberite udeležence**. |
 
 - Potrditveno polje pri zaposlenem takoj doda ali odstrani udeleženca. Izbrane vrstice so obarvane, polja pa so večja za lažje klikanje.
 - **Prikaži izbrane (N)** upošteva trenutno iskanje in filtra TDM/poslovna enota. Za prikaz vseh izbranih počistite iskanje/filtre; za vrnitev na celoten seznam uporabite **Prikaži vse**, ki počisti tudi iskanje/filtre in izklopi prikaz izbranih.
@@ -146,14 +160,16 @@ Po uspešno opravljenem testu sistem samodejno:
 - Posodobi status udeleženca na **pozitivno**.
 - Dodeli **številko potrdila** (če je avtomatično oštevilčenje konfigurirano).
 
-### Praktični del usposabljanja (datum)
+### Teoretični in praktični del ter veljavnost (mnt_valid)
 
 Tečaj ima lahko poleg teoretičnega dela tudi **praktični del**, ki se lahko izvede na drug datum in za vsakega udeleženca posebej:
 
-- Ob dodajanju udeleženca se **Praktično usp.** samodejno napolni z datumom tečaja (teoretičnega dela).
-- Datum lahko spremenite za vsakega udeleženca posebej v stolpcu **Praktično usp.** na zaslonu udeležencev.
-- Za hitro izpolnjevanje uporabite **Vnesi datum za vse** (zgoraj desno): en klik nastavi izbrani datum vsem udeležencem, nato po potrebi popravite posameznike.
+- **Teoretično usposabljanje** predstavlja datum začetka tečaja (**Datum začetka** na obrazcu tečaja).
+- Po zaključitvi tečaja se v stolpcu **Praktično usp.** prikaže vnosno polje za datum praktičnega usposabljanja. Polje je sprva prazno; datum vpišemo ročno za posameznega udeleženca ali z gumbom **Vnesi datum za vse** (predlagana vrednost je datum začetka tečaja) vsem hkrati.
+- Datum praktičnega dela lahko spremenite za vsakega udeleženca posebej v stolpcu **Praktično usp.** na zaslonu udeležencev.
+- Z gumbom **Vnesi datum za vse** (zgoraj desno) en klik nastavi izbrani datum vsem udeležencem, nato po potrebi popravite posameznike.
 - Z gumbom **Počisti datume** pobrišete datum praktičnega dela pri vseh udeležencih (zahteva potrditev).
+- Stolpec **Velja (mes)** oziroma polje **`mnt_valid`** določa veljavnost v mesecih za posameznega udeleženca. Vrednost se ob dodajanju predizpolni (delovno dovoljenje → tip tečaja → privzeta vrednost tečaja), lahko pa jo kadarkoli spremenite. Sistem iz nje in datuma začetka veljavnosti izračuna **Datum poteka**.
 - V zapisnikih in potrdilih je datum praktičnega dela na voljo kot spremenljivka `${datePract}`, `${rowDatePract}`, `${attDatePract}` ipd. — glej [Legendo spremenljivk](variables-sl.md).
 
 ---
@@ -192,6 +208,11 @@ V tabeli izobraževanj je za vsako **uspešno opravljeno** usposabljanje na volj
 
 Zapisnik je sestavni dokument, ki združuje enega ali več tečajev **iste skupine tipov** (npr. VZD in VPP) v en koheziven zapis.
 
+### Dva načina za začetek zapisnika
+
+- **Bližnjica na zaključenem tečaju:** na zaslonu udeležencev zaključenega tečaja je gumb **Zapisnik**, ki odpre nov zapisnik z že izbranim tečajem.
+- **Prek seznama zapisnikov:** **Usposabljanje → Zapisniki → +** (Dodaj zapisnik), nato ročno izberete stranko in tečaje.
+
 ### Ustvarjanje zapisnika
 
 **Dostop:** Usposabljanje → Zapisniki → **Dodaj zapisnik** (+)
@@ -199,16 +220,21 @@ Zapisnik je sestavni dokument, ki združuje enega ali več tečajev **iste skupi
 Postopek:
 
 1. **Izberite stranko** – določa kontekst zapisnika in nabor programov (glej spodaj).
-2. **Izberite tečaje** – prikažejo se samo tečaji, ki še niso vključeni v noben drug zapisnik (*prosti tečaji*).
+2. **Izberite tečaje** – prikažejo se samo tečaji, ki še niso vključeni v noben drug zapisnik (*prosti tečaji*), s stolpci **Tip**, **Datum usp.**, **Posl. enota** in **Št. udelež.**
 3. **Dopolnite podatke:**
 
 | Polje | Opis |
 |-------|------|
-| **Stranka / Poslovna enota** | Se prenese iz izbranih tečajev. |
-| **Datum** | Datum sestave zapisnika. |
-| **Program(i) usposabljanja** | Izbira enega ali več programov (glej poglavje spodaj). |
-| **Ure, odgovorna oseba, mentor** | Podatki, ki se izpišejo v zapisniku in potrdilih. |
-| **Tečaji** | Označite tečaje, ki jih zapisnik zajema. |
+| **Stranka** in **Poslovna enota** | Stranka in poslovna enota zapisnika (predizpolnjeno iz aktivne stranke). |
+| **Datum zapisnika** | Datum sestave zapisnika (obvezno). |
+| **Lokacija** | Kraj izvedbe usposabljanja. |
+| **Izvajalci usposabljanja** | Tabela izvajalcev: uporabnik, začetek in konec; nova vrsta se doda z gumbom **Dodaj**. |
+| **Program usposabljanja** | Izbira enega ali več programov (glej poglavje spodaj). |
+| **Ura / Trajanje** | Trajanje oziroma število ur usposabljanja. |
+| **Odgovorna oseba** | Odgovorna oseba za zapisnik; na zavihku **Dodatno** sta na voljo še **Vodja del / mentor** in ostala dodatna polja. |
+| **Tečaji** | S potrditvenimi polji označite tečaje, ki jih zapisnik zajema. |
+
+Za shranjevanje zapisnika kliknite **Shrani**.
 
 ### Združeni zapisnik (VZD + VPP)
 
@@ -238,12 +264,13 @@ V zapis se shranijo **imena programov** (več programov je ločenih znotraj zapi
 
 | Operacija | Opis |
 |----------|------|
-| **Uredi** | Popravite podatke zapisnika (dokler ni zaključen). |
+| **Uredi** | Popravite podatke zapisnika. |
 | **Izbriši** | Izbrisati je mogoče le nezaključene zapisnike brez tiskanih izpisov. |
-| **Dok. za stranko (PDF)** | Spustni seznam predlog za generiranje **PDF dokumenta za stranko** (digitalno podpisanega, če je podpisovanje nastavljeno) ali nalaganje **PDF po meri**. |
-| **DOCX** | Spustni seznam predlog za generiranje datoteke DOCX za podpis in arhiv. |
+| **Ogled** | Ikona očesa odpre pregled zapisnika. |
+| **Dok. za stranko (PDF)** | Spustni seznam PDF predlog za generiranje **PDF dokumenta za stranko** (digitalno podpisanega, če je podpisovanje nastavljeno) ali nalaganje **PDF po meri** (**dodaj PDF po meri**). V demo okolju so na voljo predloge **edu**, **vil fiz** in **edu-test**. |
+| **DOCX** | Spustni seznam istih predlog za generiranje datoteke DOCX za podpis in arhiv. |
 
-V spustnem seznamu predlog je predloga, ki je bila **zadnjič uporabljena** za ta zapisnik, označena s kljukico ✓. Ko je PDF za stranko ustvarjen, se na njegovem mestu prikažeta ikoni za prenos in brisanje. Podrobnejši opis je v poglavju [Urejanje predlog → Generiranje dokumentov iz seznamov](urejanje-podlog.md).
+Ob kliku na predlogo v meniju **Dok. za stranko** se PDF pripravi v ozadju (sporočilo o pripravi); ko je dokument ustvarjen, se v vrstici namesto menija prikažeta ikoni za **prenos** in **brisanje**. Predloga, ki je bila **zadnjič uporabljena** za ta zapisnik, je v meniju označena s kljukico ✓. Podrobnejši opis je v poglavju [Urejanje predlog → Generiranje dokumentov iz seznamov](urejanje-podlog.md).
 
 ### Potrjevanje in Finance
 
@@ -275,7 +302,7 @@ E-test omogoča zaposlenim, da usposabljanje in preverjanje znanja opravijo na d
 ### Potek e-testa za udeleženca
 
 1. Udeleženec prejme dostopno povezavo ali se prijavi na e-test portal.
-2. Opravi predvajanje predstavitvenega gradiva (HTML5), če je nastavljeno – predstavitev se predvaja ob vsaki novi prijavi.
+2. Opravi predvajanje predstavitvene datoteke (ZIP paket iSpring/H5P), če je nastavljena – predstavitev se predvaja ob vsaki novi prijavi.
 3. Odgovori na vprašanja testa – odgovori se **samodejno shranjujejo**.
 4. Sistem samodejno ovrednoti rezultat.
 5. Ob uspešno opravljenem testu se izpiše potrdilo.
@@ -349,31 +376,44 @@ Primer: https://demo.optima-prevent.eu/mod-etest
 
 **Dostop:** Usposabljanje → Vprašalniki
 
-Vprašalniki so osnova za e-test. Ustvarite jih v dveh korakih.
+Vprašalniki so osnova za e-usposabljanje oziroma e-test. V preglednici vprašalnikov so stolpci **Št.**, **Naziv vprašalnika**, **Zahtevana uspešnost (%)**, **Jezik**, **Število vprašanj**, **Opis** in **Opravila** (Uredi, PDF izvoz, kopiranje, brisanje).
 
-### Korak 1 – Splošne informacije
+### Korak 1 – Splošne informacije in formular
+
+Na zaslonu **Vprašalnik za eUsposabljanje** so na voljo:
 
 | Polje | Obvezno | Opis |
-|-------|---------|------|
-| **Naslov** | ✅ | Naziv vprašalnika (prikazuje se udeležencem). |
+|-------|:-------:|------|
+| **Naziv vprašalnika** | ✅ | Naziv vprašalnika (npr. ADMINISTRACIJA). |
+| **Zahtevana uspešnost (%)** | ✅ | Minimalni delež točk za uspešno opravljanje (privzeto **80 %**). |
+| **Jezik** | — | Jezik vprašalnika (slovenščina, angleščina, nemščina). |
 | **Opis** | — | Kratka navodila ali uvod za udeležence. |
-| **Prag uspešnosti** | ✅ | Minimalni delež točk za uspešno opravljanje (privzeto: **80 %**). |
-| **ZIP gradivo (HTML5)** | — | Izobraževalno gradivo iz orodij iSpring ali H5P, ki se prikaže pred začetkom testa. |
-| **Obrazec ob zaključku** | — | FORM, ki ga udeleženec izpolni po testu. Nastavite, ali je obvezen ali neobvezen. |
 
-!!! info "Podprta gradiva"
-    Vprašalnik podpira uvoz interaktivnih HTML5 paketov (iSpring, H5P, Articulate) v obliki ZIP arhiva. Gradivo se prikaže v vdelanem predvajalniku pred začetkom testiranja. Paket naj v zadnjem koraku vsebuje povezavo za nadaljevanje na test.
+V razdelku **Formular za vnos** so:
+
+| Polje | Pomen |
+|-------|-------|
+| **Obvezana izpolnitev / potrditev** | Preklop: če je vklopljen, mora udeleženec ob zaključku testa obrazec obvezno izpolniti oziroma potrditi. |
+| **Predloga** | Izbira predloge obrazca iz modula Obrazci, ki se prikaže ob zaključku e-testa. Možnosti so **Onemogočeno**, **etest post form**, **etest-final-form**, **kontr-knjiga** in **VPD kontrol**. |
+
+V razdelku **Predstavitvena datoteka** naložite **ZIP** paket e-tečaja oziroma predstavitve, izdelan v orodjih **iSpring** ali **H5P**. Datoteka se predvaja pred začetkom testa; ob naloženi datoteki sta na voljo prenos in brisanje.
+
+!!! info "Podprta predstavitvena datoteka"
+    Vprašalnik podpira interaktivne HTML5 pakete (iSpring, H5P) v obliki ZIP arhiva. Predstavitev se prikaže v vdelanem predvajalniku pred vprašanji; paket naj v zadnjem koraku vsebuje povezavo za nadaljevanje na test.
 
 ### Korak 2 – Vprašanja
 
-Za vsako vprašanje določite:
+Na seznamu vprašanj so stolpci **Zap.st.**, **Skupina**, **Vprašanje**, **Odgovor**, **Št. točk**, **Datoteka** in **Opravila** (svinčnik za urejanje, smetnjak za brisanje). Klik na svinčnik odpre okno **Uredi vprašanja** s polji: **Vprašanje**, priloga **pdf / mp4**, **Skupina**, **Zap.st.**, **Točen odgovor A / B / C**, **št. točk** ter **Odgovor A**, **Odgovor B** in **Odgovor C** (za vsakega lahko naložite tudi sliko). V oknu sta gumba **Preklic** ter **Shrani** in **Shrani in dodaj**.
+
+Za vsako vprašanje tako določite:
 
 | Nastavitev | Opis |
 |-----------|------|
-| **Besedilo vprašanja** | Vprašanje, ki se prikaže udeležencu. Namesto besedila lahko naložite **sliko vprašanja**. |
+| **Vprašanje** | Besedilo vprašanja, ki se prikaže udeležencu. Namesto besedila lahko naložite **sliko vprašanja**. |
 | **Odgovori** | Vnesite možne odgovore in s stikali **A / B / C** označite pravilnega. Vsak odgovor je lahko besedilo ali **slika**. |
-| **Točke** | Privzeto **2 točki** na vprašanje. Vrednost je mogoče prilagoditi. |
+| **Št. točk** | Število točk za vprašanje; vrednost lahko prilagodite (v obstoječih vprašalnikih je pogosto **1 točka**). |
 | **Priloga pred vprašanjem** | Neobvezna datoteka **PDF ali MP4** (gumb »pdf / mp4«), ki se prikaže pred vprašanjem kot kontekst ali navodilo. |
+| **Skupina** in **Zap.st.** | Razvrstitev vprašanja v skupino in njegov vrstni red. |
 
 !!! tip "Prilagoditev točkovanja"
     Za zahtevnejša vprašanja dodelite višje število točk. Sistem samodejno preračuna skupni rezultat in ga primerja s pragom uspešnosti.
@@ -403,12 +443,14 @@ Vprašanja lahko razdelite v **skupine** z lastnim pragom uspešnosti:
 ### Primer konfiguracije vprašalnika
 
 ```
-Naslov:         VPP – Varstvo pred požarom (2024)
-Prag uspešnosti: 80 %
-Gradivo ZIP:    vpp-2024-gradivo.zip  (HTML5 iSpring)
-Obrazec:        Potrditev prebranega (neobvezen)
+Naziv vprašalnika:       VPP – Varstvo pred požarom (2024)
+Zahtevana uspešnost:     80 %
+Jezik:                   slovenščina
+Predstavitvena datoteka: vpp-2024-gradivo.zip (iSpring / H5P)
+Predloga za formular:    etest post form
+Obvezana izpolnitev:     ne
 
-Vprašanje 1:  Kje je nameščen gasilni aparat? (2 točki)
-Vprašanje 2:  Kaj storite ob požarnem alarmu? (3 točke, priložen PDF z evakuacijskim načrtom)
+Vprašanje 1:  Kje je nameščen gasilni aparat? (1 točka)
+Vprašanje 2:  Kaj storite ob požarnem alarmu? (2 točki, priložen PDF z evakuacijskim načrtom)
 ...
 ```

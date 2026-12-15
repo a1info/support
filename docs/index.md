@@ -16,6 +16,8 @@
 
 Optima Prevent je celovit sistem za EHS in HRM, ki je posebej prilagojen slovenski zakonodaji in mednarodnim standardom. Namenjen je organizacijam in strokovnim službam, ki se ukvarjajo z varnostjo in zdravjem pri delu (VZD), požarno varnostjo (PV), upravljanjem kadrov (HR) in varstvom okolja.
 
+Sistem je od začetka zasnovan prav za področje varnosti in zdravja pri delu – ni predelava obstoječe aplikacije, ampak rešitev, zgrajena od temeljev. Danes je celovit VZD ekosistem, ki logično povezuje zaposlene, delovno opremo, poslovne enote, meritve delovnega okolja, zdravniške preglede, ocene tveganja, požarno varnost, HRM, CRM in ERP, dokumentni tok ter analitiko. Na trgu je več kot deset let in se aktivno razvija; zadnji večji dodatek je integracija umetne inteligence v aplikacijo. Tehnološko je spletna večuporabniška aplikacija, zgrajena po vzorcu MVC, s podporo bazama PostgreSQL in Oracle.
+
 Sistem omogoča celovito in enostavno vodenje procesov ter popoln nadzor nad kompleksnimi zahtevami zakonodaje na področju varnosti in zdravja pri delu. Z Optima Prevent lahko vaša organizacija:
 
 - Digitalizira vodenje evidenc in dokumentacije.
@@ -64,7 +66,7 @@ Optima Prevent temelji na moderni, večplastni arhitekturi, ki zagotavlja visoko
 - **Modularna zasnova**: Sistem je sestavljen iz medsebojno povezanih modulov, ki se lahko uporabljajo samostojno ali kot celota.
 - **EAV model** (Entity-Attribute-Value): Omogoča dodajanje atributov po meri in zagotavlja fleksibilnost pri vnosu in prikazu podatkov.
 - **Klient/strežniška arhitektura**: Transakcijska SQL komunikacija z vgrajenim nadzorom sočasnosti (Optimistic Locking) omogoča sočasen dostop vseh uporabnikov brez tveganja izgube ali prepisovanja podatkov pri sočasnem delu več uporabnikov.
-- **Varnost**: Vsi sloji dostopa do podatkov so šifrirani (SQL baza, datotečni sistem, omrežni prenos preko SSL/VPN). Avtomatsko digitalno podpisovanje PDF (P12).
+- **Varnost**: Vsi sloji dostopa do podatkov so šifrirani (SQL baza, datotečni sistem, omrežni prenos preko SSL/VPN). Samodejno digitalno podpisovanje PDF z osebnim certifikatom v datoteki `.p12` (običajno SIGENCA).
 - **GDPR skladnost**: Obravnava osebnih podatkov je v skladu z uredbo GDPR. Sledenje spremembam (Audit log) omogoča pregledno zgodovino urejanja zapisov.
 - **Odziven vmesnik**: Prilagojen za uporabo na različnih napravah, od računalnikov do tablic.
 - **Dvojezični vmesnik**: slovenski in angleški prijavni zaslon ter meni z izbiro jezika ob prijavi.

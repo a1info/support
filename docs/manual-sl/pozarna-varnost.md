@@ -63,6 +63,43 @@ Postopek:
 
 Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
 
+### Nastavitve objekta (Uredi)
+
+Na strani objekta z gumbom **Uredi** odpremo nastavitve objekta v dveh zavihkih:
+
+**Zavihek Objekt**
+
+- **Naročnik in stranke:** aktivnost objekta, stranka, lokacija, lastnik objekta ter uporabnik oziroma najemnik objekta.
+- **Podatki o objektu:** naziv objekta, stopnja požarne ogroženosti, število oseb v objektu, bruto tlorisna površina, višina objekta, število etaž, namen uporabe, lastnosti uporabnikov in opis.
+- **Usposabljanja VPP ODG:** izbira enega ali več tipov usposabljanj za začetno gašenje in evakuacijo.
+
+**Zavihek Dodatno**
+
+- **Kataster:** katastrska občina (številka in naziv), številka stavbe in številka parcele.
+- **Opisi:** evakuacijske poti ter uporabljeni predpisi oziroma zakoni.
+- **Dokumentacija objekta:** izkaz požarne varnosti, gradbeno dovoljenje in uporabno dovoljenje.
+
+Spremembe potrdimo z gumbom **Shrani**, prekinemo pa jih z **Prekliči**.
+
+### Pregled objekta in evidence
+
+Na strani objekta so na vrhu prikazani osnovni podatki (stranka, poslovna enota, naslov, stopnja požarne ogroženosti, število etaž, bruto površina, namen uporabe in status) ter kazalniki:
+
+| Kazalnik | Pomen |
+|----------|-------|
+| **Zapadlo** | Število evidenc oziroma pregledov z poteklo veljavnostjo. |
+| **V 30 dneh** | Število evidenc, ki jim veljavnost poteče v naslednjih 30 dneh. |
+| **Aktivna sredstva** | Število aktivnih gasilnikov, hidrantov in sistemov APZ. |
+| **Odprti zapisniki** | Število odprtih VPP zapisnikov oziroma pregledov. |
+
+Evidence so združene v tri razdelke:
+
+- **Gasilna sredstva:** gasilniki, hidranti in SAPZ.
+- **Ljudje in vaje:** VPP usposabljanja, odgovorne osebe in vaje evakuacije.
+- **Evidence in dokumenti:** požari in eksplozije, strelovodi oziroma električne naprave, kurilne in dimne naprave, zapisniki pregledov in dokumenti objekta.
+
+Vsaka vrstica prikazuje število zapisov, status zadnjega pregleda oziroma veljavnost ter opravila za ogled in dodajanje. Gumb **Nov pregled** odpre obrazec za nov VPP pregled, spustni meni **Dodaj** pa omogoča hiter vnos posamezne evidence. Spustni meni z ikono PDF ponuja izvoze v PDF za posamezne evidence.
+
 ### Polja pri vnosu objekta
 
 | Polje | Opis |
@@ -98,7 +135,15 @@ Sistem za vsak objekt preveri, ali so evidentirane predpisane vrste dokumentov i
 | **Požarni načrt** | Ko je stopnja požarne ogroženosti **3 ali višja** | Manjkajoč načrt je označen kot **ni evidentiran**. Pri stopnji **Ni znano** se obveznost ne preverja. |
 | **Evakuacijski načrt** | Se privzeto ne preverja | Dokument se evidentira, obveznost pa se ne ocenjuje. Preverjanje lahko vklopite v nastavitvah modula. |
 
-Mejni datum in stopnjo, od katere je načrt obvezen, določite v **Sistem → Nastavitve → Moduli** z ikono zobnika pri modulu **Varstvo pred požarom** (Vpp).
+Nastavitve preverjanja določite v **Nastavitve → Sistem → zavihek Moduli** pri modulu **Varstvo pred požarom (Vpp)** z gumbom **Konfiguracija**:
+
+| Nastavitev | Pomen |
+|------------|-------|
+| **Najstarejši dovoljeni datum ocene požarne ogroženosti** | Datum v obliki `Y-m-d`; starejše ocene so označene kot neustrezne (privzeto 1. 1. 2021). |
+| **Požarni načrt je obvezen od stopnje požarne ogroženosti** | Število od 1 do 6; prazno ali 0 pomeni, da požarni načrt ni obvezen. |
+| **Strogi način** | Vklopljeno: manjkajoči dokumenti so označeni kot neustrezni (rdeče). Izklopljeno: prikažejo se kot »ni evidentirano« (oranžno opozorilo). |
+| **Datum požarnega reda glede na oceno** | Vklopljeno: datum požarnega reda mora biti enak ali novejši od datuma ocene požarne ogroženosti. |
+| **Preverjaj obveznost evakuacijskega načrta** | Vklopljeno: evakuacijski načrt se ocenjuje kot obvezen dokument. Izklopljeno: prikazan je kot »ni ocenjeno«. |
 
 ### Statusi
 

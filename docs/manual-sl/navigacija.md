@@ -4,11 +4,11 @@
 
 Uporabniški vmesnik aplikacije Optima Prevent je razdeljen na več ključnih navigacijskih področij:
 
-- **Glavni levi meni** – vsebuje funkcionalne sklope v obliki padajočih menijev (npr. Zaposleni, Delovna oprema, Usposabljanje, Evidence idr.). Meni je vedno dosegljiv na levi strani zaslona.
-- **Seznami** – vsebuje šifrante in pomožne sezname, med drugim **Znamke e-pošte** za upravljanje glave kampanjskih sporočil.
+- **Glavni levi meni** – vsebuje funkcionalne sklope v obliki padajočih menijev (Analitika, CRM, HRM, ERP, Usposabljanje, Delovna oprema, Eko meritve, Požarna varnost, Tehnično varovanje, OVO, Ocene tveganj, Evidence, Stranke, Zaposleni, Seznami, Nastavitve). Meni je vedno dosegljiv na levi strani zaslona; s klikom na sklop odprete njegov podmeni.
+- **Seznami** – vsebuje šifrante in pomožne sezname, med drugim **Polja po meri**, **Teksti po meri**, **Preizkusi po meri** in **Znamke e-pošte** za upravljanje glave kampanjskih sporočil.
 - **Meni ERP** – podmeni je razporejen: **Ponudbe → Finance → Pogodbe → Storitve → Cenik po strankah**.
-- **Zgornji uporabniški meni** – desno zgoraj se nahajajo ikone za obvestila (zvonček), interna sporočila (ovojnica), meni profila in odjava.
-- **Izbirnik aktivne stranke** – nahaja se v zgornjem desnem delu zaslona in je **ključen za delovanje aplikacije**.
+- **Zgornji uporabniški meni** – na levi je ikona za strnjevanje stranskega menija, v sredini izbirnik aktivne stranke, desno pa hitri dostopi: **AI pomočnik** (bližnjica Ctrl+K), **Obvestila** (zvonček), **Pomoč** in **meni profila**. Meni profila vsebuje **Obvestila**, **Profil** in **Odjava**.
+- **Izbirnik aktivne stranke** – nahaja se v zgornjem delu zaslona in je **ključen za delovanje aplikacije**.
 
 !!! info "Jezik menija"
     Meni in osnovne oznake vmesnika so na voljo v slovenščini in angleščini. Jezik izberete na prijavni strani z izbirnikom **SL / EN**; izbira se zapomni in uporabi ob naslednji prijavi.
@@ -21,7 +21,7 @@ Izbirnik aktivne stranke določa kontekst za vse vnose in prikaze podatkov v apl
 - vsi seznami in poročila prikazujejo podatke **samo za to stranko**,
 - zagotovljeno je, da podatki ne mešajo med različnimi strankami.
 
-Če aktivna stranka **ni izbrana**, sistem praviloma prikazuje zbirne sezname vseh strank. Tak pogled je uporaben za globalne preglede in analitiko, ne pa za operativne vnose.
+Če aktivna stranka **ni izbrana**, sistem praviloma prikazuje zbirne sezname vseh strank (v preglednicah se prikaže tudi stolpec **Stranka**). Tak pogled je uporaben za globalne preglede in analitiko, ne pa za operativne vnose. Gumb **×** v izbirniku aktivno stranko počisti in vrne zbirni prikaz vseh strank.
 
 !!! info "Fizične osebe in stanovanjske stavbe"
     V izbirniku aktivne stranke sta tudi skupni evidenci **Fizična oseba** in **Stanovanjske stavbe**. Izberite ju, ko delate s posameznikom oziroma stanovanjsko stavbo, ki nista stranki-podjetji. Podrobnosti: [Fizične osebe in stanovanjske stavbe](fizicne-osebe-in-stavbe.md).
@@ -51,29 +51,43 @@ Poleg nastavljenih filtrov je na voljo tudi **polje za hitro iskanje** znotraj t
 
 ---
 
+## Tabele: filtriranje, razvrščanje in vidni stolpci
+
+Preglednice v glavni aplikaciji delujejo po enotnem principu – enak nabor orodij najdete na seznamu zaposlenih, delovne opreme, pregledov in drugih modulih.
+
+- **Filtri** – gumb **Filtri** odpre ploščo z filtri, prilagojenimi modulu (npr. poslovna enota, oddelek, obrat, ime in priimek, delovni status, delovno mesto). Sprememba filtra takoj zoži prikazane zapise; z izbiro prazne vrednosti ali ponastavitvijo filter odstranite. Poleg tega je nad tabelo na voljo hitro iskanje med prikazanimi rezultati.
+- **Razvrščanje** – klik na naslov stolpca razvrsti vrstice po tem stolpcu; ponoven klik obrne smer razvrščanja (naraščajoče / padajoče).
+- **Vidni stolpci** – gumb **Vidni stolpci** odpre seznam vseh stolpcev tabele, vključno s stolpci **polj po meri**. S kljukicami vklopite ali izklopite posamezne stolpce, možnost **Vsi stolpci** pa povrne privzeti prikaz vseh stolpcev. Sprememba je vidna takoj.
+- **Skupne akcije** – po označitvi vrstic omogočajo hkratno obdelavo več zapisov (izvoz, brisanje, kaskadno brisanje ipd.).
+
+---
+
 ## Skupne (bulk) akcije
 
 Pregledni seznami podpirajo **skupne akcije**, s katerimi lahko hkrati obdelate več izbranih zapisov.
 
 ### Izbor vrstic
 
-- Posamezno vrstico izberete z **označitvenim poljem (checkbox) na desni strani** vrstice.
+- Posamezno vrstico izberete z **označitvenim poljem (checkbox) v vrstici**.
 - Za **izbor vseh vrstic** označite checkbox v **glavi tabele**.
-- Po izboru vrstic iz spustnega menija izberete želeno skupno akcijo in jo potrdite.
+- Po izboru vrstic iz spustnega menija **Skupne akcije** izberete želeno akcijo in jo potrdite.
 
 ### Razpoložljive skupne akcije po modulih
 
 | Modul | Razpoložljive akcije |
 |---|---|
-| **Seznam delovne opreme** | Brisanje, kaskadno brisanje, skupni pregled, brisanje zgodovine sprememb |
+| **Seznam delovne opreme** | Prikaži QR kode, skupni pregled, izvozi, briši zgodovino sprememb, brisanje, brisanje kaskadno |
+| **Seznam zaposlenih** | Izvozi, briši zgodovino sprememb, dodeli delovno mesto, brisanje, brisanje kaskadno |
 | **Seznam pregledov** | Brisanje |
-| **Seznam zaposlenih** | Brisanje, brisanje zgodovine sprememb |
 | **Seznam usposabljanj** | Brisanje |
 
 #### Opis posameznih akcij
 
+- **Izvozi** – izbrane zapise izvozi v Excelovo datoteko.
 - **Brisanje** – trajno odstrani izbrane zapise.
-- **Kaskadno brisanje** – odstrani delovno opremo skupaj z vsemi njenimi pregledi in evidencami.
+- **Kaskadno brisanje** – pri delovni opremi odstrani opremo skupaj z vsemi njenimi pregledi in evidencami; pri zaposlenih odstrani tudi povezane zapise.
+- **Dodeli delovno mesto** – izbranim zaposlenim dodeli izbrano delovno mesto (TDM).
+- **Prikaži QR kode** – za izbrano delovno opremo pripravi QR kode za tiskanje ali nadaljnjo uporabo.
 - **Skupni pregled** – ustvari posamezne preglede za vso izbrano delovno opremo hkrati. Veljavnost se privzame iz vsakega kosa opreme in jo je mogoče urediti pri posameznem kosu ali za vse izbrane skupaj.
 - **Brisanje zgodovine sprememb** – odstrani audit log za izbrane zapise (glejte razdelek spodaj).
 

@@ -26,10 +26,11 @@ V tem razdelku upravljate osnovne podatke podjetja, aktivacijo modulov, nastavit
 | **Spletna stran** | URL spletnega mesta podjetja |
 | **Odgovorna oseba** | Ime in priimek odgovorne osebe |
 
-### Logotip in podpis
+### Logotip in elektronski podpis
 
 - **Logotip** – naloži se slikovna datoteka (PNG/JPG); prikaže se v poročilih in na prijavnem zaslonu aplikacije.
-- **Podpis** – slikovna datoteka podpisa odgovorne osebe; uporablja se pri digitalnem podpisovanju dokumentov (skupaj s certifikatom P12).
+- **Elektronski podpis** – slikovna datoteka podpisa odgovorne osebe; prikaže se na dokumentih in nalepkah. To ni isto kot digitalni podpis.
+- **Digitalni podpis** – v sistemu je na voljo samodejno digitalno podpisovanje PDF dokumentov z osebnim digitalnim certifikatom. Certifikat je shranjen v datoteki s končnico `.p12` (običajno SIGENCA), ki je zaščitena z geslom; `.p12` označuje le obliko datoteke, v kateri je certifikat shranjen. Nastavi se v **Nastavitve → Potrdila / Akreditacije**.
 
 ### Poslovne enote (Business Units)
 
@@ -157,23 +158,24 @@ Na zavihku **Moduli** je prikazan seznam vseh modulov, ki jih sistem podpira. Za
 |---------|------|
 | **Ime modula** | Naziv in kratek opis funkcionalnosti |
 | **Status** | Aktiven / Neaktiven (pogojeno z licenco) |
-| **Nastavitve** | Gumb z ikono zobnika – prikaže se le za module s konfiguracijo |
+| **Nastavitve** | Gumb **Konfiguracija** – prikaže se le za module s konfiguracijo |
 
 ### Stanje licence
 
-V zgornjem delu zavihka so prikazani podatki o licenci:
+V zgornjem delu zavihka so prikazani status licence, trenutni paket, datum poteka in zadnja sinhronizacija:
 
 | Podatek | Opis |
 |---------|------|
+| **Status licence** | Stanje licence (v lokalni namestitvi npr. `LOCAL`). |
 | **Trenutni paket / načrt** | Naziv aktivnega licenčnega paketa |
-| **Datum poteka licence** | Datum izteka (prazno = neomejena licenca) |
+| **Datum poteka** | Datum izteka licence; kadar je licenca trajna, je izpisano **Trajna licenca** in datum ni prikazan. |
 | **Zadnja sinhronizacija** | Datum in čas zadnje uspešne sinhronizacije z licenčnim strežnikom |
 
-Gumb **Sinhroniziraj licenco** ročno sproži preverjanje stanja licence pri osrednjega strežnika Optima Prevent. To je koristno po nakupu novega modula ali podaljšanju licence.
+Gumb **Sinhroniziraj licenco** ročno sproži preverjanje stanja licence pri osrednjem strežniku Optima Prevent. To je koristno po nakupu novega modula ali podaljšanju licence.
 
 ### Konfiguracija modulov
 
-Klik na gumb **Nastavitve** (ikona zobnika ⚙) pri posameznem aktivnem modulu odpre modalno okno z nastavitvami, specifičnimi za ta modul.
+Klik na gumb **Konfiguracija** pri posameznem aktivnem modulu odpre modalno okno z nastavitvami, specifičnimi za ta modul.
 
 **Primer – modul Ocene tveganj (Rass):**
 
@@ -230,28 +232,34 @@ Ko kliknete **Posodobi**, sistem samodejno izvede naslednje korake:
 
 **Dostop:** Nastavitve → Potrdila / Akreditacije
 
-Sistem OP5 podpira samodejno digitalno podpisovanje vseh generiranih PDF dokumentov (zapisniki, poročila, potrdila) s pomočjo osebnega certifikata v formatu P12.
+Sistem OP5 podpira samodejno digitalno podpisovanje vseh generiranih PDF dokumentov (zapisniki, poročila, potrdila). Uporablja osebni digitalni certifikat, shranjen v datoteki s končnico **`.p12`** (PKCS#12), ki je zaščitena z geslom. Najpogosteje gre za certifikat **SIGENCA**.
+
+!!! note "Kaj je .p12?"
+    Končnica **`.p12`** je samo oznaka oblike datoteke, v kateri je shranjen osebni certifikat skupaj z zasebnim ključem. Datoteka je zaščitena z geslom, ki ga določi izdajatelj certifikata (običajno SIGENCA). To ni posebna vrsta dokumenta ali potrdila.
 
 ### Postopek nastavitve
 
 1. Odprite **Nastavitve → Potrdila / Akreditacije**
 2. Kliknite **Dodaj nov zapis**
-3. V polju **Tip** izberite `digitalni podpis`
-4. Naložite datoteko **P12** (osebni certifikat)
-5. Vnesite **geslo** certifikata
+3. V polju **Tip** izberite **Digitalno potrdilo**
+4. Naložite datoteko osebnega certifikata s končnico **`.p12`** (običajno SIGENCA)
+5. Vnesite **geslo datoteke `.p12`**
 6. Shranite zapis
 
-Po uspešni shranitvi bo sistem ob vsakem generiranju PDF dokumenta le-tega **samodejno digitalno podpisal**.
+Po uspešni shranitvi sistem ob vsakem generiranju PDF dokumenta le-tega **samodejno digitalno podpiše**. Za podpisovanje se uporabi certifikat tipa **Digitalno potrdilo**, ki je izdan za **Sistem**.
 
-### Prepoznavanje podpisanih dokumentov
+### Pomen digitalnega podpisa
 
-Digitalno podpisani dokumenti so prepoznavni po:
+**Digitalno podpisan dokument je po veljavnosti enak originalnemu dokumentu.** Z digitalnim podpisom je zagotovljeno, da je dokument pristen in da po podpisu ni bil spremenjen; zato ga stranki ni treba posebej podpisovati ali overjati v papirni obliki.
 
-- Vrstici **"DIGITALLY SIGNED"** v dokumentu
-- Podatkih o podpisniku (ime, datum in čas podpisa, podatki certifikata)
+V PDF dokumentu je vgrajen digitalni podpis, v vidnem podpisu pa so izpisani:
 
-!!! info "Dostop za stranke"
-    Podpisani dokumenti so uporabnikom strank vidni po prijavi v modulu **Izdani dokumenti**, kjer si jih lahko prenesejo in preverijo veljavnost digitalnega podpisa.
+- **Digitalni podpis** (razlog podpisa),
+- podjetje oziroma podpisnik,
+- datum in čas podpisa.
+
+!!! info "Preverjanje podpisa in dostop za stranke"
+    Veljavnost digitalnega podpisa stranka ali prejemnik preveri v bralniku PDF (na primer Adobe Acrobat Reader) ali prek modula **Izdani dokumenti**. Digitalno podpisan dokument je v portalu stranke obravnavan enako kot vsak drug izvirni dokument.
 
 ---
 

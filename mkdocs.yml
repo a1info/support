@@ -80,6 +80,7 @@ nav:
   - Dokumentacija:
     - Začetek:
       - Prijava in vmesnik: manual-sl/prijava.md
+      - Dostopi do sistema: manual-sl/dostopi-do-sistema.md
       - Navigacija: manual-sl/navigacija.md
       - Samodejno shranjevanje in osnutki: manual-sl/samodejno-shranjevanje.md
       - Začetna nastavitev: manual-sl/zacetna-nastavitev.md
