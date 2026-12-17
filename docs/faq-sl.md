@@ -116,6 +116,15 @@ Da, na Androidu s Chromom in tiskalnikom Zebra. Namestite aplikacijo **Zebra Bro
 ### Kateri tiskalniki so podprti?
 Predvidena je uporaba tiskalnikov **Zebra** prek aplikacije Browser Print. Podprta sta Bluetooth in omrežna povezava, odvisno od modela tiskalnika. Za druge modele je treba dodati ustrezen gonilnik; PDF izvoz ostane univerzalna rezerva.
 
+### Kje v mobilni aplikaciji vidim, kaj poteče?
+Na nadzorni plošči je kartica **Veljavnost pregledov** s številom zapadlih in tistih, ki potečejo v 30 dneh. Odpre pregled z zavihki **Naprave**, **Gasilniki** in **Hidranti** ter filtri **Vse**, **Poteklo** in **V 30 dneh**. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md#47-veljavnost-pregledov).
+
+### Ali se da obstoječi pregled popraviti?
+Da. Na kartici gasilnega aparata je ob zadnjem pregledu in v zgodovini pregledov gumb s svinčnikom, ki odpre pregled za urejanje. Po spremembi se datum veljavnosti znova izračuna. Urejanje je na voljo uporabnikom z dovoljenjem **manage_vpp**. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md#44-pozarna-varnost-objekti-in-oprema).
+
+### Ali lahko predmet poiščem brez QR kode?
+Da. Na strani **Skeniraj** je kartica **Skeniraj tipsko ploščico**, če je AI omogočen. Fotografirate tipsko ploščico, nato pa z gumbom **Preberi gasilnik** oziroma **Preberi opremo** AI preveri, ali je predmet že v evidenci. Če ga ni, ga lahko ustvarite kot nov zapis s prebranimi podatki. Podrobnosti so v [priročniku za mobilno aplikacijo](manual-mobile-sl.md#81-iskanje-predmeta-po-tipski-ploscici).
+
 ## Modul VZD
 
 ### Kako dodam novo oceno tveganja?

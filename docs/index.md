@@ -60,7 +60,7 @@ AI je vgrajen v vsakodnevno delo in ga lahko skrbnik vklopi ali izklopi v sistem
   </div>
   <div class="op-card">
     <h3><a href="manual-mobile-sl/">Branje nalepk</a></h3>
-    <p>Fotografirajte nalepko gasilnika ali tipsko ploščico opreme; AI predlaga podatke za potrditev.</p>
+    <p>Fotografirajte nalepko, tipsko ploščico ali pregledni list. AI predlaga podatke za potrditev in po tipski ploščici poišče, ali je predmet že v evidenci.</p>
   </div>
 </div>
 

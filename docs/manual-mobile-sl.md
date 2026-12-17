@@ -15,6 +15,8 @@ Mobilni vmesnik je namenjen predvsem terenskemu delu:
 - pregled delovne opreme s QR kodo,
 - vnos pregleda opreme s kontrolnimi postavkami in GPS lokacijo,
 - pregled gasilnega aparata in vnos pregleda z nalepko,
+- pregled poteklih in skoraj poteklih veljavnosti (gasilniki, oprema, hidranti),
+- iskanje predmeta po fotografiji tipske ploščice z AI (gasilniki in oprema),
 - tiskanje nalepk na terenu prek Android naprave in tiskalnika Zebra,
 - pregled kartice zaposlenega in usposabljanj,
 - reševanje e-testov,
@@ -99,14 +101,15 @@ Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvi
 2. Vnesite **e-poštni naslov** in **geslo** svojega uporabniškega računa Optima Prevent.
 3. Potrdite prijavo.
 
-Po prijavi se odpre mobilna nadzorna plošča. Na njej so prikazana področja, do katerih ima vaš račun dostop:
+Po prijavi se odpre mobilna nadzorna plošča. Na vrhu sta ime uporabnika in, če je izbrana, aktivna stranka; v zgornjem desnem kotu je gumb za **odjavo**. Na plošči so prikazana področja, do katerih ima vaš račun dostop in dovoljenje:
 
-- **Odpri skener** – skeniranje opreme, gasilnih aparatov in zaposlenih,
-- **Požarna varnost** – objekti požarne varnosti, gasilniki, hidranti in APZ,
+- **Odpri skener** – skeniranje opreme, gasilnih aparatov in zaposlenih; če je AI omogočen, je ob naslovu oznaka **AI**,
+- **Veljavnost pregledov** – potekli in skoraj potekli pregledi s številom zapadlih in tistih, ki potečejo v 30 dneh,
+- **Požarna varnost** – objekti požarne varnosti; pod njo je povezava na seznam **Gasilni aparati**,
 - **Delovna oprema** – seznam opreme, iskanje in zavihek **Zadnji pregledi**,
 - **HRM prisotnost** – beleženje prihodov in odhodov s QR kodo ali NFC značko, če imate dovoljenje.
 
-Nadzorna plošča je namenjena izbiri področja. Seznami zapisov, statusi in podrobnosti so prikazani na posameznem področju. Števila na karticah nadzorne plošče upoštevajo aktivno stranko; na posameznem seznamu lahko izberete drugo stranko. Z gumbom **Odjava** v zgornjem delu nadzorne plošče končate sejo.
+Nadzorna plošča je namenjena izbiri področja. Seznami zapisov, statusi in podrobnosti so prikazani na posameznem področju. Števila na karticah nadzorne plošče upoštevajo aktivno stranko; na posameznem seznamu lahko izberete drugo stranko. Na dnu nadzorne plošče je povezava **Pomoč pri namestitvi aplikacije**.
 
 !!! tip "Izbira stranke na seznamih"
     Seznami **Požarna varnost → VPP objekti**, **Delovna oprema** in **Gasilni aparati** imajo na vrhu izbirnik stranke. Privzeto je izbrana aktivna stranka iz prijave. Z izbiro **Vse stranke** prikažete zapise vseh strank; sprememba filtrira samo ta seznam in ne spremeni aktivne stranke v spletnem sistemu. Izbira stranke se za ta seznam zapomni v seji, zato ob vrnitvi z kartice zapisa ni treba znova izbirati. Gumb **Nova oprema** na seznamu **Delovna oprema** in gumb **Nov gasilnik** na seznamu **Gasilni aparati** samodejno upoštevata izbrano stranko. Prikažeta se samo uporabnikom z ustreznim dovoljenjem za urejanje.
@@ -141,6 +144,9 @@ Skener prebere vsako kodo enkrat. Ko je koda zaznana, jo odmaknite iz vidnega po
 
 !!! info "Gasilni aparati v mobilnem vmesniku"
     QR koda gasilnega aparata odpre kartico aparata, zadnji pregled in zgodovino pregledov. Za ogled kartice in zgodovine potrebujete dovoljenje **view_vpp**; za vnos novega pregleda potrebujete **manage_vpp**.
+
+!!! tip "Predmet brez QR kode?"
+    Če predmet nima QR kode ali je ne morete prebrati, lahko na isti strani fotografirate **tipsko ploščico** in AI preveri, ali je predmet že v evidenci (glejte poglavje [AI skeniranje nalepk](#8-ai-skeniranje-nalepk-in-tipskih-ploscic)).
 
 ### 4.3. Pregled opreme in nov pregled
 
@@ -272,6 +278,20 @@ Skeniranje QR kode zaposlenega prikaže:
 
 Kartica je namenjena pregledu. Za urejanje podatkov uporabite spletni vmesnik.
 
+### 4.7. Veljavnost pregledov
+
+Kartica **Veljavnost pregledov** na nadzorni plošči odpre pregled poteklih in skoraj poteklih pregledov. Stran je namenjena hitremu pregledu opreme, ki jo je treba naročiti.
+
+1. Na vrhu izberite stranko; privzeto je izbrana aktivna stranka iz prijave.
+2. Z gumbi nad zavihki izberite obseg: **Vse** (zapadlo in v 30 dneh), **Poteklo** ali **V 30 dneh**. V gumbih so prikazana števila.
+3. Izberite zavihek **Naprave**, **Gasilniki** ali **Hidranti** (prikazani so samo zavihki, za katere imate dovoljenje).
+4. Na seznamu kliknite puščico ob zapisu, da odprete kartico opreme oziroma gasilnika; pri hidrantih odprete objekt.
+
+Vsak zapis prikazuje naziv oziroma serijsko številko, stranko in lokacijo, datum veljavnosti, zadnji pregled ter oznako **Poteklo**, **Poteče danes** ali **Poteče čez … dni**. Pregled po potrebi omejite na eno stranko ali pa prikažete vse stranke. Za ogled so potrebna dovoljenja **view_mdeviceobj**, **view_vpp** oziroma ustrezna dovoljenja za urejanje.
+
+!!! tip "Potek veljavnosti"
+    Za zapis brez datuma veljavnosti ali brez pregleda se v tem pregledu ne prikaže; takšno opremo poiščite na seznamu opreme oziroma gasilnikov (status **Brez pregleda**).
+
 ---
 
 ## 5. Zaposleni e-test
@@ -368,25 +388,16 @@ Skener prebere vsako značko enkrat, dokler je ne odmaknete iz vidnega polja. Č
 | Gumb **Natisni nalepko** se ne odzove | Preverite, da ste prijavljeni, da imate dovoljenje **view_vpp** in da je v nastavitvah tiskalnika shranjen tiskalnik. Odprite **Požarna varnost → Tiskalnik** in zaženite **Testno tiskanje**. |
 | **PDF nalepka** prikaže kodo ali prazno stran | Zaprite in znova odprite PWA, da se naloži nova različica. Če se prikaže koda, je odprta stara različica aplikacije. |
 | Na nalepki manjka logotip | V **Požarna varnost → Tiskalnik** kliknite **Test logotipa**. Če se logotip natisne, je težava v postavitvi; če se ne, kliknite **Test GFA** in preverite povezavo s tiskalnikom. |
+| Gumba **Uredi** ni videti | Urejanje pregleda je na voljo samo uporabnikom z dovoljenjem **manage_vpp**. Preverite pravice svojega računa. |
+| Kartice **Skeniraj tipsko ploščico** ni na strani Skeniraj | AI v sistemu ni omogočen ali pa nimate dovoljenja za gasilnike oziroma opremo. Uporabite QR skener ali ročni vnos. |
+| AI po fotografiji tipke ne najde predmeta | Fotografirajte izostreno in enakomerno osvetljeno tipsko ploščico, brez bleščanja. Preverite, ali je serijska številka na fotografiji čitljiva. Lokalna inventarna številka se za iskanje ne uporablja. Če predmeta ni v evidenci, ga lahko ustvarite kot nov zapis. |
 
 !!! tip "Namestitev na skupno napravo"
     Na skupni ali javni napravi se po končanem delu vedno odjavite. Ne puščajte odprte seje in ne shranjujte prijavnih QR kod na javno dostopnem mestu.
 
 ---
 
-## 8. Varnost in zasebnost
-
-- Uporabljajte samo naslov, ki vam ga je posredoval pooblaščeni skrbnik.
-- Preverite, da je povezava **HTTPS** in da brskalnik ne prikazuje opozorila o certifikatu.
-- Ne namestite aplikacije s povezave, ki je prejela po e-pošti ali sporočilu, če je ne pričakujete.
-- QR koda zaposlenega in prijavna QR koda e-testa sta osebna podatka; ne delite ju.
-- QR nalepka gasilnega aparata vodi v mobilno evidence in ni javna stran. Za ogled kartice in pregledov morate biti prijavljeni ter imeti dovoljenje **view_vpp**. Stari javni ROA prikaz gasilnikov ni več na voljo; obstoječe nalepke z staro povezavo je treba nadomestiti z novimi.
-- Dostop do kamere in lokacije uporabljajte samo med skeniranjem oziroma vnosom pregleda.
-- Za delo brez povezave aplikacija ni namenjena; podatki se shranijo šele, ko je povezava vzpostavljena.
-
----
-
-## AI skeniranje nalepk
+## 8. AI skeniranje nalepk in tipskih ploščic
 
 Ko je AI omogočen, se v obrazcih **Nov gasilnik**, **Pregled gasilnika** in **Nova oprema** prikaže kartica **Skeniraj nalepko**.
 
@@ -397,13 +408,42 @@ Ko je AI omogočen, se v obrazcih **Nov gasilnik**, **Pregled gasilnika** in **N
 !!! tip "Kamera v brskalniku ni dovoljena?"
     Gumb **Fotografiraj** odpre kamero telefona neposredno in deluje tudi takrat, ko spletna stran nima dovoljenja za neposreden dostop do kamere.
 
-Pri novem gasilniku in opremi se dopolnijo samo prazna polja. Pri pregledu gasilnika se datum in rezultat prepišeta s preglednega lista. Če prepoznani model ni v šifrantu, se proizvajalec in model shranita kot besedilo; novega modela v šifrant sistem ne doda samodejno. Fotografija se ne shrani; pošlje se ponudniku AI samo za branje. Skeniranje je omejeno na 20 poskusov na posamezno vrsto skeniranja na uporabnika na uro.
+Pri novem gasilniku in opremi se dopolnijo samo prazna polja. Pri pregledu gasilnika se datum in rezultat prepišeta s preglednega lista. Če prepoznani model ni v šifrantu, se proizvajalec in model shranita kot besedilo; novega modela v šifrant sistem ne doda samodejno. Fotografija se ne shrani; pošlje se ponudniku AI samo za branje. Skeniranje je omejeno na 40 poskusov na posamezno vrsto skeniranja na uporabnika na uro.
+
+### 8.1. Iskanje predmeta po tipski ploščici
+
+Na strani **Skeniraj** je poleg QR skenerja tudi kartica **Skeniraj tipsko ploščico**. Deluje podobno kot QR koda – fotografija nadomesti kodo:
+
+1. Kliknite **Fotografiraj** ali **Izberi fotografijo** in poslikajte tipsko ploščico.
+2. Kliknite **Preberi gasilnik** (za gasilne aparate) ali **Preberi opremo** (za delovno opremo).
+3. Če je predmet že v evidenci, se odpre njegova kartica. Če je možnih zadetkov več, se prikaže seznam – izberite pravega.
+4. Če predmeta ni v evidenci, kliknite **Ustvari nov gasilnik** oziroma **Ustvari novo opremo**. Obrazec se odpre z izpolnjenimi podatki, ki jih preverite in po potrebi dopolnite.
+
+Kaj se uporabi za iskanje: najprej **serijska številka** (edini zadetek odpre kartico takoj). Če se serijska številka ne ujema ali je ni mogoče prebrati, se poiščejo kandidati po **modelu in proizvajalcu** in prikaže seznam za izbiro. Lokalna inventarna številka se za iskanje ne uporablja.
+
+Fotografija ostane na voljo tudi po branju, zato lahko isti posnetek preizkusite še z drugim gumbom (**Preberi gasilnik** / **Preberi opremo**), ne da bi znova fotografirali.
+
+!!! note "Razlika med QR in AI skeniranjem"
+    QR koda je natančna in takojšnja. AI branje tipke traja nekaj sekund in je odvisno od kakovosti fotografije, zato vedno preverite prebrane podatke, preden shranite nov zapis.
 
 Podrobnosti: [AI funkcije](manual-sl/ai-funkcije.md).
 
 ---
 
-## 9. Povezana navodila
+## 9. Varnost in zasebnost
+
+- Uporabljajte samo naslov, ki vam ga je posredoval pooblaščeni skrbnik.
+- Preverite, da je povezava **HTTPS** in da brskalnik ne prikazuje opozorila o certifikatu.
+- Ne namestite aplikacije s povezave, ki je prejela po e-pošti ali sporočilu, če je ne pričakujete.
+- QR koda zaposlenega in prijavna QR koda e-testa sta osebna podatka; ne delite ju.
+- QR nalepka gasilnega aparata vodi v mobilno evidence in ni javna stran. Za ogled kartice in pregledov morate biti prijavljeni ter imeti dovoljenje **view_vpp**. Stari javni ROA prikaz gasilnikov ni več na voljo; obstoječe nalepke z staro povezavo je treba nadomestiti z novimi.
+- Dostop do kamere in lokacije uporabljajte samo med skeniranjem oziroma vnosom pregleda.
+- Za delo brez povezave aplikacija ni namenjena; podatki se shranijo šele, ko je povezava vzpostavljena.
+- Fotografije za AI branje se ne shranjujejo v aplikaciji; pošljejo se ponudniku AI za branje in se po obdelavi ne hranijo.
+
+---
+
+## 10. Povezana navodila
 
 - [Prijava v spletni sistem](manual-sl/prijava.md)
 - [Požarna varnost in gasilni aparati](manual-sl/pozarna-varnost.md)

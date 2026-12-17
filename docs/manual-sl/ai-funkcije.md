@@ -122,7 +122,7 @@ Pravila:
 - Pri novem gasilniku in opremi se dopolnijo **samo prazna polja**; obstoječih vrednosti AI ne prepiše.
 - Pri pregledu gasilnika se **datum in rezultat pregleda prepišeta** iz preglednega lista. Veljavnost v mesecih se izpolni, kadar je izbrana vrsta pregleda in je mogoče izračunati naslednji datum.
 - Fotografija se pošlje ponudniku AI samo za branje podatkov in se v aplikaciji ne shrani.
-- Skeniranje je omejeno na 20 poskusov na posamezno vrsto skeniranja na uporabnika na uro (nalepka gasilnika, pregledni list, tipska ploščica opreme).
+- Skeniranje je omejeno na 40 poskusov na posamezno vrsto skeniranja na uporabnika na uro (nalepka gasilnika, pregledni list, tipska ploščica opreme, iskanje po tipski ploščici).
 - Priporočena je ostra fotografija pri dobri svetlobi. Formati JPEG, PNG in WebP so podprti; HEIC je odvisen od podpore strežnika.
 
 ---
