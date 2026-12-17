@@ -85,9 +85,16 @@ Po odprtju aplikacije izberite eno od treh področij:
 
 | Področje | Barva | Namen |
 |---|---|---|
-| **Inšpektor / administrator** | modra | prijava, skeniranje QR, pregled objektov požarne varnosti in opreme ter vnos pregledov |
+| **Inšpektor / administrator** | modra | prijava, pregled požarne varnosti in delovne opreme ter vnos pregledov na terenu |
 | **Zaposleni e-test** | zelena | prijava z e-test podatki in reševanje kviza |
 | **HRM prisotnost** | jantarna | beleženje prihodov in odhodov zaposlenih |
+
+Na kartici **Inšpektor / administrator** so našteta vsa področja, ki jih pokriva:
+
+- **Požarna varnost:** objekti, hidranti in APZ,
+- **Gasilniki:** pregledi in tiskanje nalepk,
+- **Delovna oprema** in njeni pregledi,
+- **Rok veljavnosti** in opozorila.
 
 Izbira področja ne spremeni vaših pravic. Dostop do posameznih funkcij je odvisen od uporabniškega računa in dodeljenih dovoljenj. Kartica **HRM prisotnost** je prikazana na vstopni strani skupaj z ostalima. Če še niste prijavljeni, vas klik nanjo popelje na prijavo in nato na evidentiranje prisotnosti; dostop je odvisen od dovoljenja za HRM.
 
@@ -115,6 +122,9 @@ Nadzorna plošča je namenjena izbiri področja. Seznami zapisov, statusi in pod
     Seznami **Požarna varnost → VPP objekti**, **Delovna oprema** in **Gasilni aparati** imajo na vrhu izbirnik stranke. Privzeto je izbrana aktivna stranka iz prijave. Z izbiro **Vse stranke** prikažete zapise vseh strank; sprememba filtrira samo ta seznam in ne spremeni aktivne stranke v spletnem sistemu. Izbira stranke se za ta seznam zapomni v seji, zato ob vrnitvi z kartice zapisa ni treba znova izbirati. Gumb **Nova oprema** na seznamu **Delovna oprema** in gumb **Nov gasilnik** na seznamu **Gasilni aparati** samodejno upoštevata izbrano stranko. Prikažeta se samo uporabnikom z ustreznim dovoljenjem za urejanje.
 
 Seznami so dosegljivi na `/mobile/vpp`, `/mobile/device` in `/mobile/extin`.
+
+!!! note "Oznaka seznama"
+    Vsak seznam ima na vrhu oznako s sličico, ki pove, kaj prikazuje: **Seznam objektov** (modra), **Seznam gasilnikov** (rdeča) in **Seznam pregledov** (turkizna). Ista barva je tudi kot leva črta na vsaki kartici, zato je že med drsenjem jasno, ali gledate objekte, gasilnike oziroma opremo ali preglede.
 
 ### 4.2. Skeniranje QR kode
 
@@ -212,8 +222,8 @@ Pri prvem pregledu novega gasilnika je v obrazcu privzeto izbrana vrsta **Prvi p
 2. Preverite podatke o aparatu, lokacijo, zadnji pregled in zgodovino pregledov.
 3. Kliknite **Dodaj pregled**.
 4. Izberite vrsto pregleda. Vrstni red določa polje **Zap.št.** v šifrantu **Tipi pregledov** (Seznami → Tipi pregledov); privzeto so najprej **periodični** (pregled), **prvi** (prodaja) in **kontrolni**, nato **tlačni preizkus** (dovoljen le za aparate CO₂) in **polnitev gasilnika**.
-5. Vnesite datum, izberite rezultat **Ustreza / Ne ustreza** in veljavnost s seznama (**12**, **24** ali **36 mesecev**), nato izberite izvajalca.
-6. Po potrebi odprite **Podroben pregled** in izpolnite kontrolne postavke, če so za kategorijo aparata nastavljene.
+5. Vnesite datum, izberite rezultat **Ustreza / Ne ustreza** in veljavnost s seznama (**12**, **24** ali **36 mesecev**); privzeto je izbranih **12 mesecev**, nato izberite izvajalca.
+6. Po potrebi odprite **Podroben pregled**. Kontrolne postavke so privzeto označene kot **Ustreza**; spremenite samo tiste, ki ne ustrezajo.
 7. Kliknite **Shrani**.
 
 Po shranjevanju se odprejo podrobnosti aparata. Za zadnji ali izbrani pregled lahko uporabite:
